@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:26:21.723Z",
+  "generatedAt": "2026-12-04T04:23:40.788Z",
   "sources": {
     "anthropic": {
       "marketplace": "omnimind-ext-anthropic",
       "inspected": 316,
       "inspectedUnit": "marketplace_entries",
       "candidates": 316,
-      "accepted": 296,
-      "dropped": 20,
+      "accepted": 295,
+      "dropped": 21,
       "rejectedRepositories": 0,
       "reasons": {
         "archived": 2,
         "duplicate_name_within_source": 5,
         "invalid_manifest_name": 1,
         "non_github": 1,
-        "unsupported_manifest": 11
+        "unsupported_manifest": 12
       },
       "repositoryReasons": {},
       "upstream": {
@@ -147,10 +147,10 @@
       "marketplace": "omnimind-ext-community",
       "inspected": 121,
       "inspectedUnit": "repositories",
-      "candidates": 192,
-      "accepted": 177,
+      "candidates": 193,
+      "accepted": 178,
       "dropped": 15,
-      "rejectedRepositories": 22,
+      "rejectedRepositories": 21,
       "reasons": {
         "duplicate_name_within_source": 15
       },
@@ -158,7 +158,6 @@
         "aggregator_over_20": 4,
         "awesome_list": 3,
         "missing_license": 4,
-        "too_young": 1,
         "unsupported_manifest": 10
       },
       "searches": [
@@ -197,8 +196,8 @@
   },
   "totalSourceEntries": 620,
   "mergedEntries": 585,
-  "droppedPlugins": 35,
-  "rejectedRepositories": 34,
+  "droppedPlugins": 36,
+  "rejectedRepositories": 33,
   "duplicates": {
     "upstreamDeclaredNameCount": 27,
     "upstreamDeclaredNames": [
@@ -294,7 +293,7 @@
               "source": "github",
               "repo": "ChatCut-Inc/agent-plugin",
               "path": "claude",
-              "sha": "2ac72e86c0b5cb9521ed5282f849d57886283b4a"
+              "sha": "ac9169407484e0d79c90619a68ac52677f9e8f57"
             }
           }
         ]
@@ -382,7 +381,7 @@
               "source": "github",
               "repo": "CrowdStrike/foundry-skills",
               "path": "",
-              "sha": "ffe60519e5415116aff755d36564d397aef1fcf8"
+              "sha": "5838a86e311d54f1fba0e41397216411f237bb4a"
             }
           }
         ]
@@ -404,7 +403,7 @@
               "source": "github",
               "repo": "CrowdStrike/fusion-skills",
               "path": "",
-              "sha": "c4861f0f5ea31aeda997863ef7864f3301ece5df"
+              "sha": "a199a374bd215a9cff92495040cda94199252ec1"
             }
           }
         ]
@@ -744,7 +743,7 @@
               "source": "github",
               "repo": "microsoft/power-platform-skills",
               "path": "plugins/mcp-apps",
-              "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+              "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
             }
           }
         ]
@@ -788,7 +787,7 @@
               "source": "github",
               "repo": "qodo-ai/qodo-skills",
               "path": "codex-packages/qodo",
-              "sha": "5fcf3ee43d2b17a82901280d2926170789dd81bf"
+              "sha": "6be86b6a6bbc451d0194b80c99bdceb98e04d39a"
             }
           }
         ]
@@ -1255,6 +1254,21 @@
     },
     {
       "id": "anthropic",
+      "name": "crowdsec",
+      "source": {
+        "source": "github",
+        "repo": "crowdsecurity/crowdsec-skill",
+        "path": "",
+        "sha": "9bca8a76de2cbf5e6b70a8b2cfeadeffe53512da"
+      },
+      "reason": "unsupported_manifest",
+      "status": "removed",
+      "details": [
+        "unsupported_manifest"
+      ]
+    },
+    {
+      "id": "anthropic",
       "name": "grafana-assistant",
       "source": {
         "source": "github",
@@ -1549,7 +1563,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "claude-directory",
-        "sha": "e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40"
+        "sha": "e1054ec5ba6c41ae4930c0ba4e21645bd6e660f4"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1569,7 +1583,7 @@
         "source": "github",
         "repo": "ChatCut-Inc/agent-plugin",
         "path": "codex",
-        "sha": "2ac72e86c0b5cb9521ed5282f849d57886283b4a"
+        "sha": "ac9169407484e0d79c90619a68ac52677f9e8f57"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1589,7 +1603,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "plugin",
-        "sha": "09f100c2b428451f40825ee34d482ed892d01634"
+        "sha": "1b4532d11b65b351926c961118ac7188641bcc7b"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1801,15 +1815,6 @@
     {
       "id": "community",
       "scope": "repository",
-      "repo": "Sunghwan0112/spritecast",
-      "reason": "too_young",
-      "details": [
-        "too_young"
-      ]
-    },
-    {
-      "id": "community",
-      "scope": "repository",
       "repo": "timescale/pg-aiguide",
       "reason": "unsupported_manifest",
       "details": [
@@ -1863,7 +1868,7 @@
         "source": "github",
         "repo": "unbrowse-ai/unbrowse",
         "path": "integrations/codex/plugins/unbrowse",
-        "sha": "98461450fcfee862e817c5226113e684380d473c"
+        "sha": "9777f8833c5e9df49834bf7691b2d0b6ad5e8155"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1874,7 +1879,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin",
-        "sha": "50053b3c6eb59c62df5ae8fff3f6fea1cb1a58a3"
+        "sha": "74efef9d125681827b4d6ecd0cbdf06b0797e8d2"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1889,10 +1894,10 @@
     }
   ],
   "decay": {
-    "checked": 634,
+    "checked": 635,
     "healthy": 625,
     "hidden": 0,
-    "removed": 9,
+    "removed": 10,
     "recovered": 0,
     "findings": [
       {
@@ -1909,6 +1914,21 @@
           "unsupported_manifest"
         ],
         "removedSince": "2026-11-10T07:20:30.753Z"
+      },
+      {
+        "id": "anthropic",
+        "name": "crowdsec",
+        "source": {
+          "source": "github",
+          "repo": "crowdsecurity/crowdsec-skill",
+          "path": "",
+          "sha": "9bca8a76de2cbf5e6b70a8b2cfeadeffe53512da"
+        },
+        "status": "removed",
+        "reasons": [
+          "unsupported_manifest"
+        ],
+        "removedSince": "2026-12-04T04:23:40.788Z"
       },
       {
         "id": "anthropic",
@@ -2068,7 +2088,7 @@
       },
       "anthropic": {
         "office": 67,
-        "coding": 166,
+        "coding": 165,
         "design": 8,
         "data": 40,
         "science": 4,
@@ -2106,28 +2126,28 @@
         "office": 8,
         "coding": 62,
         "design": 21,
-        "data": 7,
-        "science": 4,
+        "data": 6,
+        "science": 5,
         "collaboration": 21,
-        "enhancement": 54
+        "enhancement": 55
       }
     },
     "mergedDistribution": {
       "office": 102,
-      "coding": 253,
+      "coding": 252,
       "design": 51,
-      "data": 66,
-      "science": 13,
+      "data": 65,
+      "science": 14,
       "collaboration": 32,
-      "enhancement": 68
+      "enhancement": 69
     },
     "methods": {
-      "upstream": 436,
+      "upstream": 435,
       "keywords": 160,
-      "fallback": 24
+      "fallback": 25
     },
-    "fallbackCount": 24,
-    "mergedFallbackCount": 24,
+    "fallbackCount": 25,
+    "mergedFallbackCount": 25,
     "assignments": [
       {
         "id": "self-hosted",
@@ -3814,21 +3834,6 @@
         "category": "coding",
         "method": "upstream",
         "inputCategory": "development",
-        "matches": []
-      },
-      {
-        "id": "anthropic",
-        "name": "crowdsec",
-        "source": {
-          "source": "github",
-          "repo": "crowdsecurity/crowdsec-skill",
-          "path": "",
-          "sha": "9bca8a76de2cbf5e6b70a8b2cfeadeffe53512da"
-        },
-        "merged": true,
-        "category": "coding",
-        "method": "upstream",
-        "inputCategory": "security",
         "matches": []
       },
       {
@@ -7374,7 +7379,7 @@
           "source": "github",
           "repo": "CrowdStrike/foundry-skills",
           "path": "",
-          "sha": "ffe60519e5415116aff755d36564d397aef1fcf8"
+          "sha": "5838a86e311d54f1fba0e41397216411f237bb4a"
         },
         "merged": false,
         "category": "coding",
@@ -7389,7 +7394,7 @@
           "source": "github",
           "repo": "CrowdStrike/fusion-skills",
           "path": "",
-          "sha": "c4861f0f5ea31aeda997863ef7864f3301ece5df"
+          "sha": "a199a374bd215a9cff92495040cda94199252ec1"
         },
         "merged": false,
         "category": "coding",
@@ -7854,7 +7859,7 @@
           "source": "github",
           "repo": "qodo-ai/qodo-skills",
           "path": "codex-packages/qodo",
-          "sha": "5fcf3ee43d2b17a82901280d2926170789dd81bf"
+          "sha": "6be86b6a6bbc451d0194b80c99bdceb98e04d39a"
         },
         "merged": false,
         "category": "coding",
@@ -8964,7 +8969,7 @@
           "source": "github",
           "repo": "Innei/artideck",
           "path": "",
-          "sha": "44a399ef715b09d4a7d89c8509e2fb224988a083"
+          "sha": "42532c760aaafc53613d55979456f996ab3ebc82"
         },
         "merged": true,
         "category": "office",
@@ -9111,7 +9116,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq",
-          "sha": "1d23e8b935c96ddb0b32d7fa0f002ec53cc1acdb"
+          "sha": "79af621cec78574e924c655bbdfcc76b4ffcadf3"
         },
         "merged": true,
         "category": "collaboration",
@@ -9162,7 +9167,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-custom-supervisor",
-          "sha": "1d23e8b935c96ddb0b32d7fa0f002ec53cc1acdb"
+          "sha": "79af621cec78574e924c655bbdfcc76b4ffcadf3"
         },
         "merged": true,
         "category": "collaboration",
@@ -9221,7 +9226,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-workspace",
-          "sha": "1d23e8b935c96ddb0b32d7fa0f002ec53cc1acdb"
+          "sha": "79af621cec78574e924c655bbdfcc76b4ffcadf3"
         },
         "merged": true,
         "category": "collaboration",
@@ -9697,7 +9702,7 @@
           "source": "github",
           "repo": "tigerless-labs/autoharness",
           "path": "",
-          "sha": "33eeb0bce0f5b5cf2958797edcc90024f5f285eb"
+          "sha": "71fcdae83c2ccfeac90dba5bd71ec6ef48eafde4"
         },
         "merged": true,
         "category": "enhancement",
@@ -10049,7 +10054,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/canvas-apps",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "design",
@@ -10165,7 +10170,7 @@
           "source": "github",
           "repo": "career-ops-hq/career-ops",
           "path": "",
-          "sha": "e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40"
+          "sha": "e1054ec5ba6c41ae4930c0ba4e21645bd6e660f4"
         },
         "merged": true,
         "category": "enhancement",
@@ -10291,7 +10296,7 @@
           "source": "github",
           "repo": "kenryu42/cc-safety-net",
           "path": "",
-          "sha": "dca2a22eac5a3a5f7418f50504f207aaaabb2b26"
+          "sha": "267e8d083eccd0512da3652c6b632bb20b33d2fd"
         },
         "merged": true,
         "category": "enhancement",
@@ -10307,7 +10312,7 @@
           "source": "github",
           "repo": "ChatCut-Inc/agent-plugin",
           "path": "claude",
-          "sha": "2ac72e86c0b5cb9521ed5282f849d57886283b4a"
+          "sha": "ac9169407484e0d79c90619a68ac52677f9e8f57"
         },
         "merged": false,
         "category": "design",
@@ -10350,7 +10355,7 @@
           "source": "github",
           "repo": "ChatCut-Inc/agent-plugin",
           "path": "chatcut-desktop-codex-plugin",
-          "sha": "2ac72e86c0b5cb9521ed5282f849d57886283b4a"
+          "sha": "ac9169407484e0d79c90619a68ac52677f9e8f57"
         },
         "merged": true,
         "category": "design",
@@ -10365,7 +10370,7 @@
           "source": "github",
           "repo": "ChatCut-Inc/agent-plugin",
           "path": "claude-directory",
-          "sha": "2ac72e86c0b5cb9521ed5282f849d57886283b4a"
+          "sha": "ac9169407484e0d79c90619a68ac52677f9e8f57"
         },
         "merged": true,
         "category": "coding",
@@ -10673,7 +10678,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "",
-          "sha": "09f100c2b428451f40825ee34d482ed892d01634"
+          "sha": "1b4532d11b65b351926c961118ac7188641bcc7b"
         },
         "merged": true,
         "category": "coding",
@@ -10728,7 +10733,7 @@
           "source": "github",
           "repo": "AgriciDaniel/claude-obsidian",
           "path": "",
-          "sha": "2e545563172f97f02ecaaaab376ceea1246a0583"
+          "sha": "c4caf861f34bb53a6ee427b3722775e9a6122334"
         },
         "merged": true,
         "category": "office",
@@ -10793,7 +10798,7 @@
           "source": "github",
           "repo": "ReflexioAI/claude-smart",
           "path": "plugin",
-          "sha": "0ca4edc6ff704f073b0c4514319ea958ffa15e39"
+          "sha": "6a41fd474cae879c58777701135c057b5af65be6"
         },
         "merged": true,
         "category": "coding",
@@ -10926,7 +10931,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "cowork",
-          "sha": "09f100c2b428451f40825ee34d482ed892d01634"
+          "sha": "1b4532d11b65b351926c961118ac7188641bcc7b"
         },
         "merged": true,
         "category": "enhancement",
@@ -10967,7 +10972,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/code-apps",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "coding",
@@ -11123,7 +11128,7 @@
           "source": "github",
           "repo": "Ark0N/Codeman",
           "path": "plugins/codeman",
-          "sha": "6db166f3f8be0a2f6d0b5cae7dd6284e7af882b0"
+          "sha": "14e5320762563766cec0c71d414e87f3e87f42b5"
         },
         "merged": true,
         "category": "coding",
@@ -11606,7 +11611,7 @@
           "source": "github",
           "repo": "Lifecycle-Innovations-Limited/claude-ops",
           "path": "desktop-act",
-          "sha": "027c42cdf5957d330323b8daabf247da4120f2c6"
+          "sha": "91a8a9607294ad3c0a34f0e5736f56d0cdfbfa1b"
         },
         "merged": true,
         "category": "coding",
@@ -12086,7 +12091,7 @@
           "source": "github",
           "repo": "google/elephant-goldfish-model",
           "path": "",
-          "sha": "41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf"
+          "sha": "2ed43dcb6afb4f5e26fa8b1c73f93ca3c1ec4057"
         },
         "merged": true,
         "category": "office",
@@ -12864,7 +12869,7 @@
           "source": "github",
           "repo": "jordan-gibbs/hyperresearch",
           "path": "",
-          "sha": "faa947470b22b51c3b670267be61f34f550dda80"
+          "sha": "397ef0b2fe9f5770d71a500a2931fab61e802222"
         },
         "merged": true,
         "category": "coding",
@@ -13083,7 +13088,7 @@
           "source": "github",
           "repo": "Lifecycle-Innovations-Limited/claude-ops",
           "path": "claude-ops/skills/ops-jdi/plugin",
-          "sha": "027c42cdf5957d330323b8daabf247da4120f2c6"
+          "sha": "91a8a9607294ad3c0a34f0e5736f56d0cdfbfa1b"
         },
         "merged": true,
         "category": "enhancement",
@@ -13385,7 +13390,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/mcp-apps",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": false,
         "category": "enhancement",
@@ -13564,7 +13569,7 @@
           "source": "github",
           "repo": "zilliztech/memsearch",
           "path": "plugins/claude-code",
-          "sha": "b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf"
+          "sha": "8ec6d1a4d5b8788953fcc681510e8390f6fed961"
         },
         "merged": true,
         "category": "coding",
@@ -13678,7 +13683,7 @@
           "source": "github",
           "repo": "Ikalus1988/MisakaNet",
           "path": "",
-          "sha": "41f8843c181dfd428a1e6e47e17834d9bb4c2ad9"
+          "sha": "8d0517f4224682f2e42a9357ddd0035670d825f7"
         },
         "merged": true,
         "category": "enhancement",
@@ -13741,7 +13746,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/mobile-apps",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "coding",
@@ -13782,7 +13787,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/model-apps",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "coding",
@@ -14142,14 +14147,14 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "",
-          "sha": "2bf8539c3ba31c8a3d32b759fc9c0ddc228672ff"
+          "sha": "0a2bbbd5228c110418ccd0757315c02f99a946d7"
         },
         "merged": true,
-        "category": "data",
+        "category": "science",
         "score": 1,
         "matches": [
           {
-            "keyword": "data",
+            "keyword": "research",
             "field": "description"
           }
         ],
@@ -14157,11 +14162,11 @@
         "inputCategory": null,
         "candidates": [
           {
-            "category": "data",
+            "category": "science",
             "score": 1,
             "matches": [
               {
-                "keyword": "data",
+                "keyword": "research",
                 "field": "description"
               }
             ]
@@ -14466,7 +14471,7 @@
           "source": "github",
           "repo": "Lifecycle-Innovations-Limited/claude-ops",
           "path": "claude-ops",
-          "sha": "027c42cdf5957d330323b8daabf247da4120f2c6"
+          "sha": "91a8a9607294ad3c0a34f0e5736f56d0cdfbfa1b"
         },
         "merged": true,
         "category": "collaboration",
@@ -14593,7 +14598,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/pcf",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "coding",
@@ -14938,7 +14943,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-apps-mobile-extension",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "enhancement",
@@ -14954,7 +14959,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-automate",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "enhancement",
@@ -15013,7 +15018,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-pages",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "coding",
@@ -15101,7 +15106,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/process-intelligence",
-          "sha": "d1aa1c10259ac30ba4af6ad6439adf8e86e61910"
+          "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
         },
         "merged": true,
         "category": "enhancement",
@@ -15277,7 +15282,7 @@
           "source": "github",
           "repo": "michael-denyer/pstack-claude",
           "path": "plugins/pstack",
-          "sha": "659af623a39f8265119e79eff784bf9338f39d58"
+          "sha": "46aeee2de99972fe3ca6b977f9804c648e40d2e3"
         },
         "merged": true,
         "category": "coding",
@@ -16070,6 +16075,22 @@
       },
       {
         "id": "community",
+        "name": "spritecast",
+        "source": {
+          "source": "github",
+          "repo": "Sunghwan0112/spritecast",
+          "path": "",
+          "sha": "e07fe2082d59af3dfa3c1006c4b4011378efc634"
+        },
+        "merged": true,
+        "category": "enhancement",
+        "method": "fallback",
+        "inputCategory": null,
+        "matches": [],
+        "reason": "No name or description keywords matched"
+      },
+      {
+        "id": "community",
         "name": "start",
         "source": {
           "source": "github",
@@ -16452,7 +16473,7 @@
           "source": "github",
           "repo": "zenbu-labs/terminal-browser",
           "path": "claude-code-plugin",
-          "sha": "10d324b361baa18bdb148c9f0e343f57ae2b465c"
+          "sha": "60696b7d3322959b1e634794f90f3280d7400d33"
         },
         "merged": true,
         "category": "enhancement",
@@ -16832,7 +16853,7 @@
           "source": "github",
           "repo": "quant-sentiment-ai/claude-equity-research",
           "path": "commands/trading-ideas",
-          "sha": "90373bd795c6444f05e8e889b2783c0be9ccc7f4"
+          "sha": "724a12a78fe2cfdd7cc1d780482825a498f66cb1"
         },
         "merged": true,
         "category": "science",
@@ -16865,7 +16886,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "vendors/ui-ux-pro-max-skill",
-          "sha": "2bf8539c3ba31c8a3d32b759fc9c0ddc228672ff"
+          "sha": "0a2bbbd5228c110418ccd0757315c02f99a946d7"
         },
         "merged": true,
         "category": "design",
@@ -16974,7 +16995,7 @@
           "source": "github",
           "repo": "unbrowse-ai/unbrowse",
           "path": "integrations/claude-code",
-          "sha": "98461450fcfee862e817c5226113e684380d473c"
+          "sha": "9777f8833c5e9df49834bf7691b2d0b6ad5e8155"
         },
         "merged": true,
         "category": "enhancement",
@@ -17289,7 +17310,7 @@
           "source": "github",
           "repo": "mhfed/vn-law-check",
           "path": "plugins/vn-law-check",
-          "sha": "eb28d477596013872a12f40c7c55b8ed4807ac84"
+          "sha": "9aebaac37035aafdc22b5788b08fb396239b1c4a"
         },
         "merged": true,
         "category": "enhancement",
@@ -17305,7 +17326,7 @@
           "source": "github",
           "repo": "wenlan-app/wenlan",
           "path": "plugin-codex",
-          "sha": "50053b3c6eb59c62df5ae8fff3f6fea1cb1a58a3"
+          "sha": "74efef9d125681827b4d6ecd0cbdf06b0797e8d2"
         },
         "merged": true,
         "category": "office",
@@ -17361,7 +17382,7 @@
           "source": "github",
           "repo": "nirholas/XActions",
           "path": "plugins/xactions",
-          "sha": "46b5fdfe1b46c6b46df677f3ebb49b9a839a69dd"
+          "sha": "becf0cfd1d124b7fa917f0b641e89956d1d6c831"
         },
         "merged": true,
         "category": "enhancement",
@@ -17615,9 +17636,9 @@
     "Referenced website revision contains 9 external entries; requested 10. Missing entry requires a source; no placeholder was invented."
   ],
   "github": {
-    "requests": 241,
-    "cacheHits": 511,
-    "graphqlBatches": 60,
+    "requests": 240,
+    "cacheHits": 510,
+    "graphqlBatches": 61,
     "detailFallbacks": 0,
     "detailPartial": 0,
     "admissionUnavailable": 9
