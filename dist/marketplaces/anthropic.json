@@ -35,11 +35,11 @@
         "issues": "https://github.com/ActiveCampaign/activecampaign-plugin/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T02:39:47.000Z",
+      "updatedAt": "2026-12-05T18:42:26.000Z",
       "github": {
         "stars": 6,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -77,11 +77,11 @@
         "contributing": "https://github.com/adobe/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T01:56:29.000Z",
+      "updatedAt": "2026-12-06T10:30:51.000Z",
       "github": {
-        "stars": 343,
+        "stars": 346,
         "forks": 107,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -95,7 +95,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/agent-sdk-dev",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -112,11 +112,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -128,17 +128,18 @@
       "name": "agentforce-adlc",
       "source": {
         "source": "github",
-        "repo": "SalesforceAIResearch/agentforce-adlc",
-        "path": "",
-        "sha": "09bf1539d41f9ff355ba3eb5d05d4a75813423bb"
+        "repo": "forcedotcom/sf-skills",
+        "path": "plugins/builder/agentforce-adlc",
+        "sha": "4bbae5c421e51b40e4169afa72c4496372a602a7"
       },
       "category": "coding",
       "strict": true,
       "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
-      "version": "0.12.0",
-      "homepage": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+      "version": "0.13.0",
+      "displayName": "Agentforce ADLC",
+      "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
       "author": {
-        "name": "SalesforceAIResearch"
+        "name": "Salesforce"
       },
       "tags": [
         "agentforce",
@@ -146,24 +147,25 @@
         "salesforce",
         "adlc"
       ],
-      "repository": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+      "repository": "https://github.com/forcedotcom/sf-skills",
       "links": {
-        "docs": "https://github.com/SalesforceAIResearch/agentforce-adlc",
-        "releases": "https://github.com/SalesforceAIResearch/agentforce-adlc/releases",
-        "issues": "https://github.com/SalesforceAIResearch/agentforce-adlc/issues",
-        "contributing": "https://github.com/SalesforceAIResearch/agentforce-adlc/blob/main/CONTRIBUTING.md"
+        "docs": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
+        "releases": "https://github.com/forcedotcom/sf-skills/releases",
+        "issues": "https://github.com/forcedotcom/sf-skills/issues",
+        "contributing": "https://github.com/forcedotcom/sf-skills/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-09-12T23:48:39.000Z",
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-04T19:40:27.000Z",
       "github": {
-        "stars": 124,
-        "forks": 44,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 1213,
+        "forks": 417,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
-        "manifestPath": ".claude-plugin/plugin.json"
+        "manifestPath": "plugins/builder/agentforce-adlc/.claude-plugin/plugin.json"
       },
-      "icon": "https://github.com/SalesforceAIResearch.png"
+      "icon": "https://github.com/forcedotcom.png"
     },
     {
       "name": "ai",
@@ -191,9 +193,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-24T16:35:16.000Z",
       "github": {
-        "stars": 162,
+        "stars": 163,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -242,7 +244,7 @@
       "github": {
         "stars": 10,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -308,7 +310,7 @@
       "github": {
         "stars": 56,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -355,7 +357,7 @@
       "github": {
         "stars": 8,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -404,7 +406,7 @@
       "github": {
         "stars": 1,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -440,7 +442,7 @@
       "github": {
         "stars": 25,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -476,7 +478,7 @@
       "github": {
         "stars": 4,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -519,11 +521,11 @@
         "contributing": "https://github.com/AltimateAI/altimate-claude-plugin/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T02:15:12.000Z",
+      "updatedAt": "2026-12-05T16:28:44.000Z",
       "github": {
         "stars": 5,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -571,9 +573,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -618,9 +620,9 @@
       },
       "updatedAt": "2026-11-11T21:22:57.000Z",
       "github": {
-        "stars": 58,
-        "forks": 10,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 59,
+        "forks": 11,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -651,11 +653,11 @@
         "contributing": "https://github.com/amd/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T03:44:28.000Z",
+      "updatedAt": "2026-12-06T06:31:18.000Z",
       "github": {
         "stars": 525,
         "forks": 50,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -686,11 +688,11 @@
         "issues": "https://github.com/amplitude/mcp-marketplace/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T11:00:42.000Z",
+      "updatedAt": "2026-12-05T02:08:24.000Z",
       "github": {
         "stars": 50,
-        "forks": 12,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 13,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -739,7 +741,7 @@
       "github": {
         "stars": 1,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -781,11 +783,11 @@
         "issues": "https://github.com/apolloio/apollo-mcp-plugin/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T18:01:23.000Z",
+      "updatedAt": "2026-12-04T19:14:18.000Z",
       "github": {
         "stars": 45,
         "forks": 15,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -837,7 +839,7 @@
       "github": {
         "stars": 139,
         "forks": 15,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -879,7 +881,7 @@
       "github": {
         "stars": 11,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -893,7 +895,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/asana",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -909,11 +911,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -947,7 +949,7 @@
       "github": {
         "stars": 466,
         "forks": 71,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -997,7 +999,7 @@
       "github": {
         "stars": 43,
         "forks": 31,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1031,9 +1033,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-01T23:49:43.000Z",
       "github": {
-        "stars": 1204,
-        "forks": 162,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 1205,
+        "forks": 166,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1090,7 +1092,7 @@
       "github": {
         "stars": 5,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1129,8 +1131,8 @@
       "updatedAt": "2026-11-22T09:45:24.000Z",
       "github": {
         "stars": 6354,
-        "forks": 586,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 588,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1163,11 +1165,11 @@
         "contributing": "https://github.com/auth0/agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T21:06:51.000Z",
+      "updatedAt": "2026-12-04T07:42:12.000Z",
       "github": {
         "stars": 60,
         "forks": 32,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1239,11 +1241,11 @@
         "contributing": "https://github.com/aws/agent-toolkit-for-aws/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:01:57.000Z",
+      "updatedAt": "2026-12-05T21:22:34.000Z",
       "github": {
-        "stars": 3761,
-        "forks": 511,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3774,
+        "forks": 515,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1313,11 +1315,11 @@
         "contributing": "https://github.com/aws/agent-toolkit-for-aws/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:01:57.000Z",
+      "updatedAt": "2026-12-05T21:22:34.000Z",
       "github": {
-        "stars": 3761,
-        "forks": 511,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3774,
+        "forks": 515,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1362,9 +1364,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1505,11 +1507,11 @@
         "contributing": "https://github.com/aws/agent-toolkit-for-aws/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:01:57.000Z",
+      "updatedAt": "2026-12-05T21:22:34.000Z",
       "github": {
-        "stars": 3761,
-        "forks": 511,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3774,
+        "forks": 515,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1590,11 +1592,11 @@
         "contributing": "https://github.com/aws/agent-toolkit-for-aws/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:01:57.000Z",
+      "updatedAt": "2026-12-05T21:22:34.000Z",
       "github": {
-        "stars": 3761,
-        "forks": 511,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3774,
+        "forks": 515,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1644,9 +1646,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1767,11 +1769,11 @@
         "contributing": "https://github.com/aws/agent-toolkit-for-aws/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:01:57.000Z",
+      "updatedAt": "2026-12-05T21:22:34.000Z",
       "github": {
-        "stars": 3761,
-        "forks": 511,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3774,
+        "forks": 515,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1830,9 +1832,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1874,11 +1876,11 @@
         "issues": "https://github.com/microsoft/azure-skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T01:50:52.000Z",
+      "updatedAt": "2026-12-04T16:26:27.000Z",
       "github": {
-        "stars": 1692,
-        "forks": 282,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 1694,
+        "forks": 283,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1924,7 +1926,7 @@
       "github": {
         "stars": 2,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -1970,7 +1972,7 @@
       "github": {
         "stars": 36,
         "forks": 11,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2017,9 +2019,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T15:18:29.000Z",
       "github": {
-        "stars": 98,
+        "stars": 99,
         "forks": 25,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2080,7 +2082,7 @@
       "github": {
         "stars": 2,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2115,9 +2117,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-24T03:04:36.000Z",
       "github": {
-        "stars": 54,
+        "stars": 55,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2157,9 +2159,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-12T16:17:11.000Z",
       "github": {
-        "stars": 6,
+        "stars": 11,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2207,7 +2209,7 @@
       "github": {
         "stars": 5,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2245,11 +2247,11 @@
         "issues": "https://github.com/box/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-01T23:46:35.000Z",
+      "updatedAt": "2026-12-04T19:26:56.000Z",
       "github": {
         "stars": 10,
         "forks": 10,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2280,9 +2282,9 @@
       },
       "updatedAt": "2026-10-17T20:03:00.000Z",
       "github": {
-        "stars": 35,
+        "stars": 36,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2317,7 +2319,7 @@
       "github": {
         "stars": 55,
         "forks": 10,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2352,7 +2354,7 @@
       "github": {
         "stars": 22,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2397,9 +2399,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T03:54:46.000Z",
       "github": {
-        "stars": 188,
+        "stars": 190,
         "forks": 51,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2431,11 +2433,11 @@
         "contributing": "https://github.com/carboneio/carbone-agent-plugin/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-12T10:36:17.000Z",
+      "updatedAt": "2026-12-04T16:22:43.000Z",
       "github": {
         "stars": 6,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2473,11 +2475,11 @@
         "issues": "https://github.com/carta/plugins/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T00:07:55.000Z",
+      "updatedAt": "2026-12-04T23:12:00.000Z",
       "github": {
         "stars": 16,
         "forks": 17,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2524,11 +2526,11 @@
         "issues": "https://github.com/carta/plugins/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T00:07:55.000Z",
+      "updatedAt": "2026-12-04T23:12:00.000Z",
       "github": {
         "stars": 16,
         "forks": 17,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2574,11 +2576,11 @@
         "issues": "https://github.com/carta/plugins/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T00:07:55.000Z",
+      "updatedAt": "2026-12-04T23:12:00.000Z",
       "github": {
         "stars": 16,
         "forks": 17,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2625,7 +2627,7 @@
       "github": {
         "stars": 4,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2668,7 +2670,7 @@
       "github": {
         "stars": 120,
         "forks": 19,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2682,7 +2684,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/champion-kit",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -2706,11 +2708,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2742,9 +2744,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T15:55:33.000Z",
       "github": {
-        "stars": 60397,
-        "forks": 4858,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 61171,
+        "forks": 5058,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2787,7 +2789,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2830,7 +2832,7 @@
       "github": {
         "stars": 1,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2873,9 +2875,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-18T17:30:35.000Z",
       "github": {
-        "stars": 171,
+        "stars": 172,
         "forks": 63,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2910,7 +2912,7 @@
       "github": {
         "stars": 3,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2963,11 +2965,11 @@
         "issues": "https://github.com/ckeditor/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T12:46:42.000Z",
+      "updatedAt": "2026-12-04T11:05:57.000Z",
       "github": {
         "stars": 4,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -2981,7 +2983,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/clangd-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -2998,11 +3000,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3016,12 +3018,12 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/claude-code-setup",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
       "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
       "author": {
         "name": "Anthropic"
@@ -3033,11 +3035,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3052,7 +3054,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/claude-md-management",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -3069,11 +3071,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3088,7 +3090,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/claude-security",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -3116,11 +3118,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3151,11 +3153,11 @@
         "issues": "https://github.com/clay-run/agent-plugins/issues",
         "contributing": "https://github.com/clay-run/agent-plugins/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-12-03T18:51:00.000Z",
+      "updatedAt": "2026-12-04T19:29:49.000Z",
       "github": {
         "stars": 160,
         "forks": 27,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3197,7 +3199,7 @@
       "github": {
         "stars": 8,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3240,7 +3242,7 @@
       "github": {
         "stars": 582,
         "forks": 39,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3276,7 +3278,7 @@
       "github": {
         "stars": 12,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3312,7 +3314,7 @@
       "github": {
         "stars": 42,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3348,7 +3350,7 @@
       "github": {
         "stars": 10,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3395,9 +3397,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-02T22:39:47.000Z",
       "github": {
-        "stars": 3593,
+        "stars": 3606,
         "forks": 385,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3441,7 +3443,7 @@
       "github": {
         "stars": 2,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3489,7 +3491,7 @@
       "github": {
         "stars": 5,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3503,7 +3505,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/code-modernization",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -3520,11 +3522,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3538,7 +3540,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/code-review",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -3555,11 +3557,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3573,7 +3575,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/code-simplifier",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -3590,11 +3592,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3635,11 +3637,11 @@
         "contributing": "https://github.com/coderabbitai/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T10:51:33.000Z",
+      "updatedAt": "2026-12-04T06:36:02.000Z",
       "github": {
-        "stars": 231,
-        "forks": 31,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 236,
+        "forks": 32,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3678,11 +3680,11 @@
         "contributing": "https://github.com/CodSpeedHQ/codspeed/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T16:56:46.000Z",
+      "updatedAt": "2026-12-04T20:45:06.000Z",
       "github": {
-        "stars": 396,
+        "stars": 401,
         "forks": 35,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3696,7 +3698,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/commit-commands",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -3713,11 +3715,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3759,7 +3761,7 @@
       "github": {
         "stars": 10,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3773,7 +3775,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/context7",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -3792,11 +3794,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3840,11 +3842,11 @@
         "contributing": "https://github.com/CrowdStrike/foundry-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T02:01:06.000Z",
+      "updatedAt": "2026-12-04T23:47:35.000Z",
       "github": {
-        "stars": 38,
+        "stars": 40,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3885,11 +3887,11 @@
         "contributing": "https://github.com/CrowdStrike/fusion-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T00:18:07.000Z",
+      "updatedAt": "2026-12-05T01:07:04.000Z",
       "github": {
-        "stars": 32,
+        "stars": 34,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3903,7 +3905,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/csharp-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -3920,11 +3922,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -3938,7 +3940,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/cwc-makers",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -3964,11 +3966,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4000,11 +4002,11 @@
         "contributing": "https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T02:31:08.000Z",
+      "updatedAt": "2026-12-06T06:29:01.000Z",
       "github": {
         "stars": 258,
-        "forks": 83,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 84,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4047,7 +4049,7 @@
       "github": {
         "stars": 7,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4098,9 +4100,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4141,9 +4143,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-20T17:22:16.000Z",
       "github": {
-        "stars": 21,
+        "stars": 22,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4179,7 +4181,7 @@
       "github": {
         "stars": 46,
         "forks": 98,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4215,7 +4217,7 @@
       "github": {
         "stars": 1,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4248,11 +4250,11 @@
         "contributing": "https://github.com/datarobot-oss/datarobot-agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-02T15:49:51.000Z",
+      "updatedAt": "2026-12-05T08:56:04.000Z",
       "github": {
         "stars": 34,
         "forks": 27,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4291,11 +4293,11 @@
         "contributing": "https://github.com/microsoft/Dataverse-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T22:47:55.000Z",
+      "updatedAt": "2026-12-05T00:32:48.000Z",
       "github": {
         "stars": 270,
         "forks": 69,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4337,11 +4339,11 @@
         "contributing": "https://github.com/confident-ai/deepeval/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T17:45:25.000Z",
+      "updatedAt": "2026-12-04T21:34:49.000Z",
       "github": {
-        "stars": 19884,
-        "forks": 2322,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 19916,
+        "forks": 2344,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4387,9 +4389,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4432,11 +4434,11 @@
         "discussions": "https://github.com/wonderwhy-er/DesktopCommanderMCP/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T21:48:51.000Z",
+      "updatedAt": "2026-12-04T22:53:28.000Z",
       "github": {
-        "stars": 10519,
-        "forks": 1317,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 10544,
+        "forks": 1318,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4450,7 +4452,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/discord",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -4470,11 +4472,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4522,7 +4524,7 @@
       "github": {
         "stars": 7,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4583,7 +4585,7 @@
       "github": {
         "stars": 14,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4637,7 +4639,7 @@
       "github": {
         "stars": 628,
         "forks": 41,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4671,7 +4673,7 @@
       "github": {
         "stars": 9,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4708,7 +4710,7 @@
       "github": {
         "stars": 191,
         "forks": 49,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4741,9 +4743,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T01:44:22.000Z",
       "github": {
-        "stars": 5297,
-        "forks": 417,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 5303,
+        "forks": 418,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4757,7 +4759,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/explanatory-output-style",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "science",
       "strict": true,
@@ -4774,11 +4776,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4811,11 +4813,11 @@
         "contributing": "https://github.com/expo/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T00:13:51.000Z",
+      "updatedAt": "2026-12-04T23:50:20.000Z",
       "github": {
-        "stars": 4290,
-        "forks": 287,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 4302,
+        "forks": 289,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4829,7 +4831,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/fakechat",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -4851,11 +4853,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4898,7 +4900,7 @@
       "github": {
         "stars": 38,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4912,7 +4914,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/feature-dev",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -4929,11 +4931,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -4969,7 +4971,7 @@
       "github": {
         "stars": 49,
         "forks": 11,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5001,9 +5003,9 @@
       },
       "updatedAt": "2026-12-03T14:28:26.000Z",
       "github": {
-        "stars": 2265,
-        "forks": 227,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 2474,
+        "forks": 309,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5017,7 +5019,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/firebase",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "data",
       "strict": true,
@@ -5033,11 +5035,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5071,9 +5073,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T15:09:27.000Z",
       "github": {
-        "stars": 276,
+        "stars": 277,
         "forks": 42,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5109,7 +5111,7 @@
       "github": {
         "stars": 31,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5143,9 +5145,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T17:47:21.000Z",
       "github": {
-        "stars": 37,
-        "forks": 17,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 39,
+        "forks": 18,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5159,7 +5161,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/frontend-design",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -5176,11 +5178,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5222,7 +5224,7 @@
       "github": {
         "stars": 11,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5265,7 +5267,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5279,7 +5281,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/github",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -5295,11 +5297,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5334,7 +5336,7 @@
       "github": {
         "stars": 0,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5348,7 +5350,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/gitlab",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -5364,11 +5366,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5404,7 +5406,7 @@
       "github": {
         "stars": 36,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5418,7 +5420,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/gopls-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -5435,11 +5437,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5476,7 +5478,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5517,11 +5519,11 @@
         "issues": "https://github.com/grafana/ai-marketplace/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T22:06:46.000Z",
+      "updatedAt": "2026-12-05T04:09:07.000Z",
       "github": {
         "stars": 21,
-        "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 9,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5560,11 +5562,11 @@
         "issues": "https://github.com/grafana/ai-marketplace/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T22:06:46.000Z",
+      "updatedAt": "2026-12-05T04:09:07.000Z",
       "github": {
         "stars": 21,
-        "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 9,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5606,9 +5608,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-04T03:10:07.000Z",
       "github": {
-        "stars": 449,
+        "stars": 451,
         "forks": 50,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5645,11 +5647,11 @@
         "issues": "https://github.com/growthbook/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T03:45:35.000Z",
+      "updatedAt": "2026-12-04T18:57:55.000Z",
       "github": {
         "stars": 31,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5698,7 +5700,7 @@
       "github": {
         "stars": 6,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5739,11 +5741,11 @@
         "issues": "https://github.com/stackhawk/agent-skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-30T23:25:43.000Z",
+      "updatedAt": "2026-12-06T00:16:35.000Z",
       "github": {
         "stars": 17,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5786,11 +5788,11 @@
         "contributing": "https://github.com/honeycombio/.github/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-20T09:27:23.000Z",
+      "updatedAt": "2026-12-04T23:08:10.000Z",
       "github": {
         "stars": 28,
         "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5804,7 +5806,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/hookify",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -5821,11 +5823,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5856,11 +5858,11 @@
         "releases": "https://github.com/hostinger/claude-plugin/releases",
         "issues": "https://github.com/hostinger/claude-plugin/issues"
       },
-      "updatedAt": "2026-12-03T06:16:53.000Z",
+      "updatedAt": "2026-12-05T06:11:09.000Z",
       "github": {
         "stars": 13,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5907,7 +5909,7 @@
       "github": {
         "stars": 5,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5947,11 +5949,11 @@
         "issues": "https://github.com/huggingface/skills/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-02T11:39:32.000Z",
+      "updatedAt": "2026-12-04T13:41:25.000Z",
       "github": {
-        "stars": 11469,
-        "forks": 817,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 11476,
+        "forks": 819,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -5999,7 +6001,7 @@
       "github": {
         "stars": 10,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6032,11 +6034,11 @@
         "contributing": "https://github.com/heygen-com/hyperframes/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T04:18:45.000Z",
+      "updatedAt": "2026-12-06T11:44:58.000Z",
       "github": {
-        "stars": 95466,
-        "forks": 9012,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 96464,
+        "forks": 9167,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6088,7 +6090,7 @@
       "github": {
         "stars": 2,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6102,7 +6104,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/imessage",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -6122,11 +6124,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6166,11 +6168,11 @@
         "issues": "https://github.com/incident-io/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T14:09:05.000Z",
+      "updatedAt": "2026-12-04T13:46:11.000Z",
       "github": {
         "stars": 3,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6202,11 +6204,11 @@
         "contributing": "https://github.com/forcedotcom/informatica-claude-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-09-15T17:51:30.000Z",
+      "updatedAt": "2026-12-04T15:58:37.000Z",
       "github": {
         "stars": 1,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6251,7 +6253,7 @@
       "github": {
         "stars": 3,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6296,11 +6298,11 @@
         "issues": "https://github.com/intuit/quickbooks-claude-plugin/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T23:02:11.000Z",
+      "updatedAt": "2026-12-05T04:03:57.000Z",
       "github": {
-        "stars": 1,
+        "stars": 2,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6314,7 +6316,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/jdtls-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -6331,11 +6333,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6386,7 +6388,7 @@
       "github": {
         "stars": 6,
         "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6422,7 +6424,7 @@
       "github": {
         "stars": 36,
         "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6436,7 +6438,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/kotlin-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -6453,11 +6455,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6498,11 +6500,11 @@
         "contributing": "https://github.com/langfuse/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-01T11:01:36.000Z",
+      "updatedAt": "2026-12-04T13:53:10.000Z",
       "github": {
         "stars": 352,
         "forks": 47,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6537,8 +6539,8 @@
       "updatedAt": "2026-10-26T16:56:45.000Z",
       "github": {
         "stars": 32,
-        "forks": 58,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 60,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6552,7 +6554,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/laravel-boost",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -6568,11 +6570,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6619,7 +6621,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6633,7 +6635,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/learning-output-style",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "science",
       "strict": true,
@@ -6650,11 +6652,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6669,7 +6671,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/linear",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -6685,11 +6687,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6725,7 +6727,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6759,9 +6761,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-24T16:35:16.000Z",
       "github": {
-        "stars": 162,
+        "stars": 163,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6801,7 +6803,7 @@
       "github": {
         "stars": 2,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6835,9 +6837,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-22T19:35:55.000Z",
       "github": {
-        "stars": 58,
+        "stars": 59,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6879,7 +6881,7 @@
       "github": {
         "stars": 16,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6893,7 +6895,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/lua-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -6910,11 +6912,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -6956,7 +6958,7 @@
       "github": {
         "stars": 319,
         "forks": 37,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7006,7 +7008,7 @@
       "github": {
         "stars": 4,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7046,11 +7048,11 @@
         "contributing": "https://github.com/mapbox/mapbox-agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T14:20:41.000Z",
+      "updatedAt": "2026-12-04T19:24:32.000Z",
       "github": {
-        "stars": 91,
+        "stars": 92,
         "forks": 19,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7064,7 +7066,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/math-olympiad",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "science",
       "strict": true,
@@ -7080,11 +7082,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7099,7 +7101,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/math-proof",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "science",
       "strict": true,
@@ -7115,11 +7117,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7161,11 +7163,11 @@
         "contributing": "https://github.com/mattpocock/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T17:58:20.000Z",
+      "updatedAt": "2026-12-05T12:05:08.000Z",
       "github": {
-        "stars": 338697,
-        "forks": 28573,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 340887,
+        "forks": 28924,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7207,9 +7209,9 @@
       },
       "updatedAt": "2026-11-30T13:35:33.000Z",
       "github": {
-        "stars": 3190,
-        "forks": 454,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 3203,
+        "forks": 456,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7223,7 +7225,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/mcp-server-dev",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -7239,11 +7241,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7257,7 +7259,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/mcp-tunnels",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -7273,11 +7275,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7315,11 +7317,11 @@
         "contributing": "https://github.com/SAP/mdk-mcp-server/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T03:31:05.000Z",
+      "updatedAt": "2026-12-04T18:06:01.000Z",
       "github": {
         "stars": 38,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7368,11 +7370,11 @@
         "releases": "https://github.com/Mergifyio/mergify-cli/releases",
         "issues": "https://github.com/Mergifyio/mergify-cli/issues"
       },
-      "updatedAt": "2026-12-03T10:26:56.000Z",
+      "updatedAt": "2026-12-04T12:50:26.000Z",
       "github": {
         "stars": 32,
         "forks": 13,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7419,9 +7421,9 @@
       "license": "CC-BY-4.0",
       "updatedAt": "2026-11-13T13:11:55.000Z",
       "github": {
-        "stars": 2033,
+        "stars": 2034,
         "forks": 297,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7510,7 +7512,7 @@
       "github": {
         "stars": 32,
         "forks": 42,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7537,11 +7539,11 @@
         "issues": "https://github.com/mintlify/mintlify-claude-plugin/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T19:23:15.000Z",
+      "updatedAt": "2026-12-04T22:10:45.000Z",
       "github": {
         "stars": 7,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7615,7 +7617,7 @@
       "github": {
         "stars": 175,
         "forks": 25,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7651,7 +7653,7 @@
       "github": {
         "stars": 93,
         "forks": 31,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7685,9 +7687,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-02T19:52:33.000Z",
       "github": {
-        "stars": 28971,
-        "forks": 1265,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 29315,
+        "forks": 1293,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7701,12 +7703,12 @@
         "source": "github",
         "repo": "mondaycom/mcp",
         "path": "plugins/monday-crm",
-        "sha": "8fdc0b4af07a4b7e1059ca3f8320d64968737b8e"
+        "sha": "1261f96cd447d814107ef3496341502c9486d53d"
       },
       "category": "office",
       "strict": true,
       "description": "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector.",
-      "version": "0.5.0",
+      "version": "0.6.3",
       "displayName": "monday CRM",
       "homepage": "https://monday.com",
       "author": {
@@ -7727,7 +7729,8 @@
         "automation",
         "activity",
         "timeline",
-        "activity-insights"
+        "activity-insights",
+        "win-loss"
       ],
       "repository": "https://github.com/mondaycom/mcp",
       "links": {
@@ -7736,17 +7739,17 @@
         "issues": "https://github.com/mondaycom/mcp/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T12:18:02.000Z",
+      "updatedAt": "2026-12-06T09:04:17.000Z",
       "github": {
         "stars": 442,
         "forks": 109,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/monday-crm/.claude-plugin/plugin.json"
       },
-      "icon": "https://github.com/mondaycom.png"
+      "icon": "https://raw.githubusercontent.com/mondaycom/mcp/1261f96cd447d814107ef3496341502c9486d53d/plugins/monday-crm/assets/icon.png"
     },
     {
       "name": "mongodb",
@@ -7780,11 +7783,11 @@
         "contributing": "https://github.com/mongodb/agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T16:20:08.000Z",
+      "updatedAt": "2026-12-04T13:57:00.000Z",
       "github": {
         "stars": 212,
         "forks": 47,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7824,11 +7827,11 @@
         "contributing": "https://github.com/mongodb/agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T16:20:08.000Z",
+      "updatedAt": "2026-12-04T13:57:00.000Z",
       "github": {
         "stars": 212,
         "forks": 47,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7862,9 +7865,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T11:32:48.000Z",
       "github": {
-        "stars": 58,
+        "stars": 59,
         "forks": 21,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7899,7 +7902,7 @@
       "github": {
         "stars": 7,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7943,7 +7946,7 @@
       "github": {
         "stars": 3,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -7996,7 +7999,7 @@
       "github": {
         "stars": 77,
         "forks": 19,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8026,11 +8029,11 @@
         "issues": "https://github.com/Noibu/ai-plugin/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-30T22:31:00.000Z",
+      "updatedAt": "2026-12-04T14:41:07.000Z",
       "github": {
         "stars": 5,
         "forks": 14,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8081,11 +8084,11 @@
         "contributing": "https://github.com/NVIDIA/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T18:41:59.000Z",
+      "updatedAt": "2026-12-05T10:09:23.000Z",
       "github": {
-        "stars": 4326,
-        "forks": 591,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 4358,
+        "forks": 595,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8150,11 +8153,11 @@
         "contributing": "https://github.com/oracle-samples/oracle-aidp-samples/blob/main/CONTRIBUTING.md"
       },
       "license": "UPL-1.0",
-      "updatedAt": "2026-12-03T22:36:10.000Z",
+      "updatedAt": "2026-12-04T16:30:47.000Z",
       "github": {
         "stars": 63,
-        "forks": 46,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 47,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8225,11 +8228,11 @@
         "contributing": "https://github.com/oracle-samples/oracle-aidp-samples/blob/main/CONTRIBUTING.md"
       },
       "license": "UPL-1.0",
-      "updatedAt": "2026-12-03T22:36:10.000Z",
+      "updatedAt": "2026-12-04T16:30:47.000Z",
       "github": {
         "stars": 63,
-        "forks": 46,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 47,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8296,11 +8299,11 @@
         "contributing": "https://github.com/oracle-samples/oracle-aidp-samples/blob/main/CONTRIBUTING.md"
       },
       "license": "UPL-1.0",
-      "updatedAt": "2026-12-03T22:36:10.000Z",
+      "updatedAt": "2026-12-04T16:30:47.000Z",
       "github": {
         "stars": 63,
-        "forks": 46,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 47,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8336,7 +8339,7 @@
       "github": {
         "stars": 12,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8369,11 +8372,11 @@
         "contributing": "https://github.com/growthxai/output/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T22:28:23.000Z",
+      "updatedAt": "2026-12-04T23:14:21.000Z",
       "github": {
-        "stars": 445,
+        "stars": 444,
         "forks": 16,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8409,7 +8412,7 @@
       "github": {
         "stars": 7,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8455,7 +8458,7 @@
       "github": {
         "stars": 47,
         "forks": 14,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8497,7 +8500,7 @@
       "github": {
         "stars": 2,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8540,7 +8543,7 @@
       "github": {
         "stars": 2,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8584,7 +8587,7 @@
       "github": {
         "stars": 2,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8598,7 +8601,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/php-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -8615,11 +8618,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8649,11 +8652,11 @@
         "releases": "https://github.com/gopigment/ai-plugins/releases",
         "issues": "https://github.com/gopigment/ai-plugins/issues"
       },
-      "updatedAt": "2026-11-27T07:54:10.000Z",
+      "updatedAt": "2026-12-04T14:11:38.000Z",
       "github": {
         "stars": 23,
         "forks": 11,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8705,7 +8708,7 @@
       "github": {
         "stars": 69,
         "forks": 12,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8757,7 +8760,7 @@
       "github": {
         "stars": 6,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8789,11 +8792,11 @@
         "contributing": "https://github.com/planetscale/claude-plugin/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:33:40.000Z",
+      "updatedAt": "2026-12-04T21:24:53.000Z",
       "github": {
         "stars": 5,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8807,7 +8810,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/playground",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -8823,11 +8826,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8841,7 +8844,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/playwright",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -8857,11 +8860,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8875,7 +8878,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/plugin-dev",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -8892,11 +8895,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8938,11 +8941,11 @@
         "issues": "https://github.com/PostHog/ai-plugin/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T13:28:39.000Z",
+      "updatedAt": "2026-12-05T12:15:15.000Z",
       "github": {
-        "stars": 103,
+        "stars": 105,
         "forks": 22,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -8990,9 +8993,9 @@
       },
       "updatedAt": "2026-11-18T08:27:00.000Z",
       "github": {
-        "stars": 605,
-        "forks": 133,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 607,
+        "forks": 135,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9036,11 +9039,11 @@
         "contributing": "https://github.com/postmanlabs/postman-plugin/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T16:34:58.000Z",
+      "updatedAt": "2026-12-04T12:58:39.000Z",
       "github": {
-        "stars": 49,
+        "stars": 51,
         "forks": 21,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9054,7 +9057,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/pr-review-toolkit",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -9071,11 +9074,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9121,7 +9124,7 @@
       "github": {
         "stars": 15,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9154,7 +9157,7 @@
       "github": {
         "stars": 0,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9168,7 +9171,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/project-artifact",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -9184,11 +9187,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9202,7 +9205,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/pyright-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -9219,11 +9222,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9255,11 +9258,11 @@
         "contributing": "https://github.com/qdrant/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T09:53:52.000Z",
+      "updatedAt": "2026-12-04T14:25:15.000Z",
       "github": {
         "stars": 271,
         "forks": 33,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9300,11 +9303,11 @@
         "contributing": "https://github.com/qodo-ai/qodo-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T12:03:13.000Z",
+      "updatedAt": "2026-12-06T11:49:37.000Z",
       "github": {
         "stars": 60,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9344,11 +9347,11 @@
         "contributing": "https://github.com/qodo-ai/qodo-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T12:03:13.000Z",
+      "updatedAt": "2026-12-06T11:49:37.000Z",
       "github": {
         "stars": 60,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9381,9 +9384,9 @@
       },
       "updatedAt": "2026-12-01T12:26:55.000Z",
       "github": {
-        "stars": 585,
+        "stars": 586,
         "forks": 62,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9425,7 +9428,7 @@
       "github": {
         "stars": 61,
         "forks": 25,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9458,9 +9461,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T15:12:07.000Z",
       "github": {
-        "stars": 346,
-        "forks": 54,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 347,
+        "forks": 53,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9474,7 +9477,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/ralph-loop",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -9491,11 +9494,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9509,7 +9512,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/receipts",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -9525,11 +9528,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9573,7 +9576,7 @@
       "github": {
         "stars": 178,
         "forks": 36,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9611,11 +9614,11 @@
         "discussions": "https://github.com/Digital-Process-Tools/claude-remember/discussions",
         "contributing": "https://github.com/Digital-Process-Tools/claude-remember/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-12-04T04:23:37.000Z",
+      "updatedAt": "2026-12-06T11:59:53.000Z",
       "github": {
-        "stars": 219,
-        "forks": 64,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 221,
+        "forks": 63,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9654,11 +9657,11 @@
         "issues": "https://github.com/render-oss/render-plugin-claude-code/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T16:59:24.000Z",
+      "updatedAt": "2026-12-04T17:56:55.000Z",
       "github": {
         "stars": 1,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9700,7 +9703,7 @@
       "github": {
         "stars": 220,
         "forks": 37,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9742,11 +9745,11 @@
         "contributing": "https://github.com/RevenueCat/ai-toolkit/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T13:11:56.000Z",
+      "updatedAt": "2026-12-04T14:49:17.000Z",
       "github": {
         "stars": 82,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9778,11 +9781,11 @@
         "issues": "https://github.com/rilldata/agent-skills/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T08:01:12.000Z",
+      "updatedAt": "2026-12-04T08:00:54.000Z",
       "github": {
         "stars": 0,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9791,12 +9794,56 @@
       "icon": "https://github.com/rilldata.png"
     },
     {
+      "name": "rootly",
+      "source": {
+        "source": "github",
+        "repo": "Rootly-AI-Labs/rootly-claude-plugin",
+        "path": "",
+        "sha": "65832aa6ff7a7b39c6bd64899a7a64646e3948ed"
+      },
+      "category": "coding",
+      "strict": true,
+      "description": "Full-lifecycle incident management: deploy safety, incident response, on-call management, and retrospectives.",
+      "version": "2.2.0",
+      "homepage": "https://rootly.com",
+      "author": {
+        "name": "Rootly"
+      },
+      "tags": [
+        "incident-management",
+        "on-call",
+        "sre",
+        "devops",
+        "deploy-safety",
+        "retrospectives",
+        "rootly"
+      ],
+      "repository": "https://github.com/Rootly-AI-Labs/rootly-claude-plugin",
+      "links": {
+        "docs": "https://rootly.com/",
+        "releases": "https://github.com/Rootly-AI-Labs/rootly-claude-plugin/releases",
+        "issues": "https://github.com/Rootly-AI-Labs/rootly-claude-plugin/issues"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-04T17:20:36.000Z",
+      "github": {
+        "stars": 1,
+        "forks": 0,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
+      },
+      "x-omnimind": {
+        "sourceId": "anthropic",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/Rootly-AI-Labs.png"
+    },
+    {
       "name": "ruby-lsp",
       "source": {
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/ruby-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -9813,11 +9860,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9863,9 +9910,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T16:39:56.000Z",
       "github": {
-        "stars": 79,
+        "stars": 80,
         "forks": 20,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9879,7 +9926,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/rust-analyzer-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -9896,11 +9943,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9946,9 +9993,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-03T14:34:05.000Z",
       "github": {
-        "stars": 958,
-        "forks": 180,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 959,
+        "forks": 182,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -9989,11 +10036,11 @@
         "contributing": "https://github.com/forcedotcom/sf-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T10:21:16.000Z",
+      "updatedAt": "2026-12-04T19:40:27.000Z",
       "github": {
-        "stars": 1209,
-        "forks": 416,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 1213,
+        "forks": 417,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10034,11 +10081,11 @@
         "contributing": "https://github.com/sanity-io/agent-toolkit/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T23:19:11.000Z",
+      "updatedAt": "2026-12-04T20:11:38.000Z",
       "github": {
         "stars": 203,
-        "forks": 32,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 33,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10080,11 +10127,11 @@
         "contributing": "https://github.com/SAP/open-ux-tools/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T16:44:24.000Z",
+      "updatedAt": "2026-12-04T18:16:22.000Z",
       "github": {
         "stars": 162,
         "forks": 72,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10127,7 +10174,7 @@
       "github": {
         "stars": 412,
         "forks": 29,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10191,7 +10238,7 @@
       "github": {
         "stars": 22,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10205,12 +10252,12 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/security-guidance",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
       "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25+ other vulnerability classes.",
-      "version": "2.0.21",
+      "version": "2.0.23",
       "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance",
       "author": {
         "name": "Anthropic"
@@ -10222,11 +10269,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10262,7 +10309,7 @@
       "github": {
         "stars": 24,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10303,7 +10350,7 @@
       "github": {
         "stars": 4,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10317,7 +10364,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/serena",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -10336,11 +10383,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10377,11 +10424,11 @@
         "issues": "https://github.com/ServiceNow/sdk/issues",
         "discussions": "https://github.com/ServiceNow/sdk/discussions"
       },
-      "updatedAt": "2026-11-25T17:57:00.000Z",
+      "updatedAt": "2026-12-04T21:08:43.000Z",
       "github": {
         "stars": 149,
         "forks": 36,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10395,7 +10442,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/session-report",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -10411,11 +10458,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10457,7 +10504,7 @@
       "github": {
         "stars": 2,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10499,7 +10546,7 @@
       "github": {
         "stars": 2,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10546,7 +10593,7 @@
       "github": {
         "stars": 3,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10560,7 +10607,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/skill-creator",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -10576,11 +10623,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10613,11 +10660,11 @@
         "contributing": "https://github.com/slackapi/slack-skills-plugin/blob/main/.github/contributing.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T04:46:22.000Z",
+      "updatedAt": "2026-12-04T21:40:45.000Z",
       "github": {
         "stars": 177,
         "forks": 47,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10659,7 +10706,7 @@
       "github": {
         "stars": 50,
         "forks": 29,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10696,11 +10743,11 @@
         "releases": "https://github.com/SonarSource/sonarqube-agent-plugins/releases",
         "issues": "https://github.com/SonarSource/sonarqube-agent-plugins/issues"
       },
-      "updatedAt": "2026-12-03T16:23:37.000Z",
+      "updatedAt": "2026-12-04T16:00:50.000Z",
       "github": {
         "stars": 119,
         "forks": 8,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10734,7 +10781,7 @@
       "github": {
         "stars": 4,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10768,7 +10815,7 @@
       "github": {
         "stars": 4,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10804,7 +10851,7 @@
       "github": {
         "stars": 20,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10848,7 +10895,7 @@
       "github": {
         "stars": 21,
         "forks": 22,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10889,11 +10936,11 @@
         "issues": "https://github.com/stackhawk/agent-skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-30T23:25:43.000Z",
+      "updatedAt": "2026-12-06T00:16:35.000Z",
       "github": {
         "stars": 17,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -10934,53 +10981,17 @@
         "contributing": "https://github.com/stripe/ai/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T23:16:54.000Z",
+      "updatedAt": "2026-12-04T21:32:46.000Z",
       "github": {
-        "stars": 2113,
-        "forks": 397,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 2115,
+        "forks": 400,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
         "manifestPath": "providers/claude/plugin/.claude-plugin/plugin.json"
       },
       "icon": "https://github.com/stripe.png"
-    },
-    {
-      "name": "sumup",
-      "source": {
-        "source": "github",
-        "repo": "sumup/sumup-skills",
-        "path": "",
-        "sha": "6922c7052ae9d0be834f27361b785bd80e0829cc"
-      },
-      "category": "coding",
-      "strict": true,
-      "description": "SumUp payment integrations across terminal and online checkout flows. Build Android and iOS POS apps with SumUp card readers, online checkout with server SDKs and the checkout widget, and control card readers remotely via Cloud API.",
-      "version": "1.0.0",
-      "homepage": "https://www.sumup.com/",
-      "author": {
-        "name": "SumUp"
-      },
-      "repository": "https://github.com/sumup/sumup-skills",
-      "links": {
-        "docs": "https://www.sumup.com/",
-        "releases": "https://github.com/sumup/sumup-skills/releases",
-        "issues": "https://github.com/sumup/sumup-skills/issues",
-        "contributing": "https://github.com/sumup/sumup-skills/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-28T11:22:42.000Z",
-      "github": {
-        "stars": 7,
-        "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
-      },
-      "x-omnimind": {
-        "sourceId": "anthropic",
-        "manifestPath": ".claude-plugin/plugin.json"
-      },
-      "icon": "https://github.com/sumup.png"
     },
     {
       "name": "supabase",
@@ -11022,8 +11033,8 @@
       "updatedAt": "2026-10-16T09:17:28.000Z",
       "github": {
         "stars": 65,
-        "forks": 27,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "forks": 28,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11076,9 +11087,9 @@
       "license": "MIT",
       "updatedAt": "2026-08-21T05:23:23.000Z",
       "github": {
-        "stars": 1116,
+        "stars": 1118,
         "forks": 92,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11119,9 +11130,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-28T05:13:56.000Z",
       "github": {
-        "stars": 332361,
-        "forks": 29740,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 333583,
+        "forks": 29915,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11136,7 +11147,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/swift-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -11153,11 +11164,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11201,7 +11212,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11246,7 +11257,7 @@
       "github": {
         "stars": 500,
         "forks": 44,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11260,7 +11271,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/telegram",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "office",
       "strict": true,
@@ -11280,11 +11291,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11298,7 +11309,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "external_plugins/terraform",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -11314,11 +11325,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11332,7 +11343,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/theme-examples",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "design",
       "strict": true,
@@ -11349,11 +11360,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11399,7 +11410,7 @@
       "github": {
         "stars": 43,
         "forks": 9,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11435,7 +11446,7 @@
       "github": {
         "stars": 44,
         "forks": 18,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11449,7 +11460,7 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official",
         "path": "plugins/typescript-lsp",
-        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       },
       "category": "coding",
       "strict": true,
@@ -11466,11 +11477,11 @@
         "issues": "https://github.com/anthropics/claude-plugins-official/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T20:50:22.000Z",
+      "updatedAt": "2026-12-06T02:37:26.000Z",
       "github": {
-        "stars": 49095,
-        "forks": 5194,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 49264,
+        "forks": 5219,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11515,11 +11526,11 @@
         "releases": "https://github.com/Unity-Technologies/unity-agent-plugin/releases",
         "issues": "https://github.com/Unity-Technologies/unity-agent-plugin/issues"
       },
-      "updatedAt": "2026-12-03T22:18:51.000Z",
+      "updatedAt": "2026-12-04T20:08:52.000Z",
       "github": {
-        "stars": 700,
-        "forks": 77,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 704,
+        "forks": 76,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11552,9 +11563,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-27T21:36:42.000Z",
       "github": {
-        "stars": 2065,
-        "forks": 220,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 2102,
+        "forks": 225,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11596,7 +11607,7 @@
       "github": {
         "stars": 11,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11639,7 +11650,7 @@
       "github": {
         "stars": 6,
         "forks": 1,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11680,11 +11691,11 @@
         "releases": "https://github.com/vercel/vercel-plugin/releases",
         "issues": "https://github.com/vercel/vercel-plugin/issues"
       },
-      "updatedAt": "2026-12-03T15:39:08.000Z",
+      "updatedAt": "2026-12-04T18:29:29.000Z",
       "github": {
-        "stars": 358,
-        "forks": 87,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "stars": 361,
+        "forks": 88,
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11714,11 +11725,11 @@
         "releases": "https://github.com/villagesql/villagesql-skills/releases",
         "issues": "https://github.com/villagesql/villagesql-skills/issues"
       },
-      "updatedAt": "2026-12-03T15:54:36.000Z",
+      "updatedAt": "2026-12-04T22:02:47.000Z",
       "github": {
         "stars": 5,
         "forks": 3,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11769,9 +11780,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-01T14:35:20.000Z",
       "github": {
-        "stars": 300,
+        "stars": 302,
         "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11821,9 +11832,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T02:59:02.000Z",
       "github": {
-        "stars": 1,
+        "stars": 2,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11868,7 +11879,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -11995,11 +12006,11 @@
         "contributing": "https://github.com/wix/skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T13:08:55.000Z",
+      "updatedAt": "2026-12-06T08:59:07.000Z",
       "github": {
         "stars": 40,
         "forks": 43,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12034,7 +12045,7 @@
       "github": {
         "stars": 48,
         "forks": 7,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12084,7 +12095,7 @@
       "github": {
         "stars": 113,
         "forks": 18,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12135,7 +12146,7 @@
       "github": {
         "stars": 467,
         "forks": 83,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12177,7 +12188,7 @@
       "github": {
         "stars": 3,
         "forks": 4,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12222,7 +12233,7 @@
       "github": {
         "stars": 0,
         "forks": 0,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12275,7 +12286,7 @@
       "github": {
         "stars": 9,
         "forks": 2,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12377,7 +12388,7 @@
       "github": {
         "stars": 10,
         "forks": 6,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12413,7 +12424,7 @@
       "github": {
         "stars": 56,
         "forks": 34,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
@@ -12447,7 +12458,7 @@
       "github": {
         "stars": 34,
         "forks": 5,
-        "fetchedAt": "2026-12-04T04:23:41.509Z"
+        "fetchedAt": "2026-12-06T12:00:01.911Z"
       },
       "x-omnimind": {
         "sourceId": "anthropic",
