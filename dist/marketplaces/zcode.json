@@ -3,65 +3,12 @@
   "description": "OmniMind 公开插件目录：zcode",
   "plugins": [
     {
-      "name": "accounting-and-reporting",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/accounting-and-reporting",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Accounting close and statutory reporting off the company's own ledger: month-end close checks, ledger reconciliation to transaction-level root cause, account mapping for consolidation, and statutory statements delivered as review-ready drafts",
-      "version": "0.1.1",
-      "displayName": "核算与报告",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Accounting & Reporting",
-        "zh-CN": "核算与报告"
-      },
-      "description_i18n": {
-        "en": "Accounting close and statutory reporting off the company's own ledger: month-end close checks, ledger reconciliation to transaction-level root cause, account mapping for consolidation, and statutory statements delivered as review-ready drafts",
-        "zh-CN": "【企业财务】核算与报告:月结关账检查与阻断项、总账与明细账勾稽及交易级差异归因、科目映射与重分类、内部管理报表编制、三表勾稽复核"
-      },
-      "tags": [
-        "accounting",
-        "month-end-close",
-        "reconciliation",
-        "statutory-reporting",
-        "consolidation"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/accounting-and-reporting/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/accounting-reporting/icon.png"
-    },
-    {
       "name": "alibaba-cloud-cli",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/alibaba-cloud-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -98,11 +45,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -116,7 +63,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/anet",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -153,11 +100,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -166,65 +113,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/anet/icon.png"
     },
     {
-      "name": "assess-credit",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/assess-credit",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Fixed-income and credit research: bond profiles with valuation and duration/convexity/spread, issuer credit assessment, yield-curve and credit-spread analysis, and credit-risk watchlists for onshore bonds",
-      "version": "0.1.2",
-      "displayName": "固收研究",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Fixed Income & Credit",
-        "zh-CN": "固收研究"
-      },
-      "description_i18n": {
-        "en": "Fixed-income and credit research: bond profiles with valuation and duration/convexity/spread, issuer credit assessment, yield-curve and credit-spread analysis, and credit-risk watchlists for onshore bonds",
-        "zh-CN": "【二级市场】固收研究:债券档案与估值、发行主体信用、收益率曲线与信用利差、信用风险跟踪"
-      },
-      "tags": [
-        "fixed-income",
-        "credit-research",
-        "bonds",
-        "yield-curve",
-        "credit-spread"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/assess-credit/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/fixed-income-research/icon.png"
-    },
-    {
       "name": "autoresearch",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/autoresearch",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -259,11 +153,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -277,7 +171,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/blender",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -315,11 +209,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -333,7 +227,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/cadcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -366,11 +260,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -384,7 +278,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/cloudbase-skills",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -413,11 +307,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -431,7 +325,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/deckcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -464,11 +358,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -482,7 +376,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/designcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -515,11 +409,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -533,7 +427,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/dingtalk-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -570,11 +464,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -588,7 +482,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/excalidraw",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -615,11 +509,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -628,34 +522,94 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/excalidraw/icon.png"
     },
     {
-      "name": "finance-search",
+      "name": "finance",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
-        "path": "plugins/finance-search",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "path": "plugins/finance",
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "data",
       "strict": true,
-      "description": "MCP services for SEC EDGAR filing search and financial web and news search.",
-      "version": "0.1.0",
-      "displayName": "金融聚合搜索",
+      "description": "Financial research and modeling with 11 Skills, five independent data sources, and local source capture/readback.",
+      "version": "0.4.3",
+      "displayName": "Finance",
       "homepage": "https://github.com/zai-org/zcode-plugins",
       "author": {
         "name": "Z.ai",
         "url": "https://z.ai"
       },
       "displayName_i18n": {
-        "en": "Financial Aggregated Search",
-        "zh-CN": "金融聚合搜索"
+        "en": "Finance",
+        "zh-CN": "金融分析"
       },
       "description_i18n": {
-        "en": "MCP services for SEC EDGAR filing search and financial web and news search.",
-        "zh-CN": "SEC EDGAR 文件检索与财经网页、新闻搜索 MCP 服务。"
+        "en": "Financial research and modeling with 11 Skills, five independent data sources, and local source capture/readback.",
+        "zh-CN": "金融研究与建模：11 个 Skill、五类独立数据源，以及查询来源的本地保存与回读。"
+      },
+      "tags": [
+        "finance",
+        "research",
+        "modeling",
+        "sources"
+      ],
+      "dependencies": [
+        "hexin",
+        "wind",
+        "tianyancha",
+        "sec-search",
+        "finance-search"
+      ],
+      "repository": "https://github.com/zai-org/zcode-plugins",
+      "links": {
+        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
+        "releases": "https://github.com/zai-org/zcode-plugins/releases",
+        "issues": "https://github.com/zai-org/zcode-plugins/issues",
+        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
+      "github": {
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "zcode",
+        "manifestPath": "plugins/finance/.zcode-plugin/plugin.json"
+      },
+      "icon": "https://github.com/zai-org.png"
+    },
+    {
+      "name": "finance-search",
+      "source": {
+        "source": "github",
+        "repo": "zai-org/zcode-plugins",
+        "path": "plugins/finance-search",
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
+      },
+      "category": "data",
+      "strict": true,
+      "description": "MCP service for financial web, news, and research-material search.",
+      "version": "0.2.2",
+      "displayName": "金融垂搜",
+      "homepage": "https://github.com/zai-org/zcode-plugins",
+      "author": {
+        "name": "Z.ai",
+        "url": "https://z.ai"
+      },
+      "displayName_i18n": {
+        "en": "Financial Search",
+        "zh-CN": "金融垂搜"
+      },
+      "description_i18n": {
+        "en": "MCP service for financial web, news, and research-material search.",
+        "zh-CN": "金融网页、新闻与研究材料的垂直搜索 MCP 服务。"
       },
       "tags": [
         "finance-search",
         "finance",
+        "search",
         "mcp"
       ],
       "repository": "https://github.com/zai-org/zcode-plugins",
@@ -666,11 +620,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -679,65 +633,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/finance-search/icon.png"
     },
     {
-      "name": "find-clients",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/find-clients",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Corporate-banking client acquisition: prospect screening by region, industry chain, park and cluster, business-opportunity scanning, and full client portraits combining registry, relationships, opportunity signals and risk",
-      "version": "0.1.2",
-      "displayName": "对公获客",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Corporate Client Acquisition",
-        "zh-CN": "对公获客"
-      },
-      "description_i18n": {
-        "en": "Corporate-banking client acquisition: prospect screening by region, industry chain, park and cluster, business-opportunity scanning, and full client portraits combining registry, relationships, opportunity signals and risk",
-        "zh-CN": "【一级市场与银行】对公营销:按区域/产业链/园区筛选目标客户、园区与集群扫描、商机线索、客户全景画像"
-      },
-      "tags": [
-        "corporate-banking",
-        "prospecting",
-        "client-acquisition",
-        "industry-chain",
-        "kyc"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/find-clients/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/corporate-client-acquisition/icon.png"
-    },
-    {
       "name": "github",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/github",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -770,11 +671,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -788,7 +689,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/gitlab",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -819,11 +720,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -837,7 +738,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/godot",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -872,11 +773,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -890,7 +791,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/gridcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -923,11 +824,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -941,7 +842,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/happyhorse-video",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "enhancement",
       "strict": true,
@@ -976,11 +877,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -994,12 +895,12 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hexin",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "data",
       "strict": true,
       "description": "MCP services for RoyalFlush iFinD stock, global stock, index, fund, and bond data.",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "displayName": "同花顺",
       "homepage": "https://github.com/zai-org/zcode-plugins",
       "author": {
@@ -1027,11 +928,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1045,7 +946,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hi3d-3d",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -1086,11 +987,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1104,7 +1005,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hyper3d-3d",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -1146,11 +1047,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1164,7 +1065,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hyper3d-rodin",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -1201,11 +1102,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1219,7 +1120,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/image-generation",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "enhancement",
       "strict": true,
@@ -1253,11 +1154,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1271,7 +1172,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/jev-decisions",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -1302,11 +1203,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1320,7 +1221,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/jupyter-notebook",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -1347,11 +1248,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1365,7 +1266,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/kicad",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -1400,11 +1301,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1418,7 +1319,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/lark-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -1456,11 +1357,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1474,7 +1375,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/libtv-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -1507,11 +1408,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1525,7 +1426,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/meshy-3d",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -1569,11 +1470,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1587,7 +1488,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/mimosa",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -1621,11 +1522,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1634,65 +1535,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/mimosa/icon.png"
     },
     {
-      "name": "model-deals",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/model-deals",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Transaction structuring and modeling: accretion/dilution analysis, sources and uses with pro-forma capital structure, precedent-transaction comps, and capital-raise dilution modeling for M&A, IPO, placements, and rights issues",
-      "version": "0.1.1",
-      "displayName": "交易测算",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Deal Modeling",
-        "zh-CN": "交易测算"
-      },
-      "description_i18n": {
-        "en": "Transaction structuring and modeling: accretion/dilution analysis, sources and uses with pro-forma capital structure, precedent-transaction comps, and capital-raise dilution modeling for M&A, IPO, placements, and rights issues",
-        "zh-CN": "【一级市场与银行】交易测算:并购增厚/摊薄、资金来源与用途及形式资本结构、可比交易、募投与摊薄"
-      },
-      "tags": [
-        "m-and-a",
-        "deal-modeling",
-        "accretion-dilution",
-        "ipo",
-        "capital-structure"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/model-deals/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/trade-calculator/icon.png"
-    },
-    {
       "name": "obsidian",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/obsidian",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -1732,11 +1580,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1750,7 +1598,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/pdfcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -1783,11 +1631,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1801,7 +1649,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/photocraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -1834,11 +1682,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -1847,118 +1695,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/photocraft/icon.png"
     },
     {
-      "name": "pick-funds",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/pick-funds",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Fund and fund-manager research: multi-criteria fund screening, fund and manager profiles, holdings and style analysis, and shortlist comparisons for funds, ETFs, and LOFs",
-      "version": "0.1.1",
-      "displayName": "基金研究",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Fund Research",
-        "zh-CN": "基金研究"
-      },
-      "description_i18n": {
-        "en": "Fund and fund-manager research: multi-criteria fund screening, fund and manager profiles, holdings and style analysis, and shortlist comparisons for funds, ETFs, and LOFs",
-        "zh-CN": "【二级市场】基金选品:多条件筛选、基金与经理画像、持仓风格与重合度分析"
-      },
-      "tags": [
-        "funds",
-        "etf",
-        "fund-screening",
-        "manager-research",
-        "holdings-analysis"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/pick-funds/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/fund-research/icon.png"
-    },
-    {
-      "name": "read-macro",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/read-macro",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Top-down macro and strategy work: macro dashboards across growth/inflation/liquidity/credit, index valuation percentiles and earnings attribution, cross-asset allocation views, and policy and industrial-plan tracking",
-      "version": "0.1.1",
-      "displayName": "宏观策略",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Macro & Strategy",
-        "zh-CN": "宏观策略"
-      },
-      "description_i18n": {
-        "en": "Top-down macro and strategy work: macro dashboards across growth/inflation/liquidity/credit, index valuation percentiles and earnings attribution, cross-asset allocation views, and policy and industrial-plan tracking",
-        "zh-CN": "【二级市场】自上而下:宏观仪表盘、指数估值分位与盈利归因、大类资产配置观点、政策与产业规划跟踪"
-      },
-      "tags": [
-        "macro",
-        "strategy",
-        "asset-allocation",
-        "index-valuation",
-        "policy-tracking"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/read-macro/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/macro-strategy/icon.png"
-    },
-    {
       "name": "rfauto",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/rfauto",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -1994,11 +1736,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2012,7 +1754,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/ruic-card",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -2047,11 +1789,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2060,37 +1802,37 @@
       "icon": "https://github.com/zai-org.png"
     },
     {
-      "name": "run-fpa",
+      "name": "sec-search",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
-        "path": "plugins/run-fpa",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "path": "plugins/sec-search",
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "data",
       "strict": true,
-      "description": "Corporate finance and FP&A: management reporting off a closed ledger, rolling cash-flow forecasts, budget-versus-actual variance analysis, scenario and break-even analysis, and peer benchmarking against listed comparables",
+      "description": "MCP service for SEC EDGAR filing search and public-company disclosures.",
       "version": "0.1.1",
-      "displayName": "经营分析",
+      "displayName": "SEC",
       "homepage": "https://github.com/zai-org/zcode-plugins",
       "author": {
         "name": "Z.ai",
         "url": "https://z.ai"
       },
       "displayName_i18n": {
-        "en": "Corporate FP&A",
-        "zh-CN": "经营分析"
+        "en": "SEC",
+        "zh-CN": "SEC"
       },
       "description_i18n": {
-        "en": "Corporate finance and FP&A: management reporting off a closed ledger, rolling cash-flow forecasts, budget-versus-actual variance analysis, scenario and break-even analysis, and peer benchmarking against listed comparables",
-        "zh-CN": "【企业财务】财务部与FP&A:管理报表、13周滚动现金流预测、预算差异分析、情景与盈亏平衡、投入决策测算、上市同业对标"
+        "en": "MCP service for SEC EDGAR filing search and public-company disclosures.",
+        "zh-CN": "SEC EDGAR 美股申报文件与上市公司披露检索 MCP 服务。"
       },
       "tags": [
-        "fpa",
-        "corporate-finance",
-        "budgeting",
-        "cash-forecast",
-        "management-reporting"
+        "sec-search",
+        "sec",
+        "edgar",
+        "finance",
+        "mcp"
       ],
       "repository": "https://github.com/zai-org/zcode-plugins",
       "links": {
@@ -2100,17 +1842,17 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
-        "manifestPath": "plugins/run-fpa/.claude-plugin/plugin.json"
+        "manifestPath": "plugins/sec-search/.zcode-plugin/plugin.json"
       },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/business-analysis/icon.png"
+      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/sec-search/icon.png"
     },
     {
       "name": "soundcraft",
@@ -2118,7 +1860,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/soundcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2151,11 +1893,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2169,7 +1911,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/tencent-meeting-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2204,11 +1946,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2222,12 +1964,12 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/tianyancha",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "data",
       "strict": true,
       "description": "MCP service for Tianyancha company information queries.",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "displayName": "天眼查",
       "homepage": "https://github.com/zai-org/zcode-plugins",
       "author": {
@@ -2255,11 +1997,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2273,7 +2015,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/tripo-3d",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -2318,11 +2060,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2336,7 +2078,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/typst-workbench",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2363,11 +2105,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2381,7 +2123,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/unity",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -2409,11 +2151,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2427,7 +2169,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/unreal-engine",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "design",
       "strict": true,
@@ -2456,11 +2198,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2474,7 +2216,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/vectorcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2507,11 +2249,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2520,65 +2262,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/vectorcraft/icon.png"
     },
     {
-      "name": "vet-companies",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/vet-companies",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Counterparty and company due diligence: structured DD reports, related-party and supply-chain mapping, and risk scans (litigation, dishonesty records, pledges, penalties) for Chinese enterprises",
-      "version": "0.1.2",
-      "displayName": "企业尽调",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Company Due Diligence",
-        "zh-CN": "企业尽调"
-      },
-      "description_i18n": {
-        "en": "Counterparty and company due diligence: structured DD reports, related-party and supply-chain mapping, and risk scans (litigation, dishonesty records, pledges, penalties) for Chinese enterprises",
-        "zh-CN": "【一级市场与银行】企业排查:尽调报告、关联方与供应链图谱、失信涉诉质押风险快扫"
-      },
-      "tags": [
-        "due-diligence",
-        "kyc",
-        "risk-screening",
-        "related-parties",
-        "counterparty"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/vet-companies/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/corporate-due-diligence/icon.png"
-    },
-    {
       "name": "video-agent-kit",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/video-agent-kit",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2613,11 +2302,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2631,7 +2320,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/video-generation",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "enhancement",
       "strict": true,
@@ -2665,11 +2354,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2678,65 +2367,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/video-generation/icon.png"
     },
     {
-      "name": "watch-positions",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/watch-positions",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "Watchlist and portfolio monitoring: after-close recaps, position event alerts (announcements, pledges, lockup expiries), and intraday move attribution for A/H/US names",
-      "version": "0.1.1",
-      "displayName": "持仓跟踪",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Position Monitoring",
-        "zh-CN": "持仓跟踪"
-      },
-      "description_i18n": {
-        "en": "Watchlist and portfolio monitoring: after-close recaps, position event alerts (announcements, pledges, lockup expiries), and intraday move attribution for A/H/US names",
-        "zh-CN": "【二级市场】持仓跟踪:自选股清单、带异动归因的盘后复盘、持仓事件分级提醒"
-      },
-      "tags": [
-        "portfolio-monitoring",
-        "watchlist",
-        "market-recap",
-        "event-alerts",
-        "attribution"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/watch-positions/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/portfolio-tracking/icon.png"
-    },
-    {
       "name": "wecom-cli",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/wecom-cli",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2774,11 +2410,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2792,12 +2428,12 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/wind",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "data",
       "strict": true,
-      "description": "MCP services for Wind stock, global stock, index, fund, bond, economic, and document data.",
-      "version": "0.1.0",
+      "description": "MCP services for Wind stock, index, fund, bond, economic, document, and analytics data.",
+      "version": "0.2.2",
       "displayName": "Wind 万得",
       "homepage": "https://github.com/zai-org/zcode-plugins",
       "author": {
@@ -2809,8 +2445,8 @@
         "zh-CN": "Wind 万得"
       },
       "description_i18n": {
-        "en": "MCP services for Wind stock, global stock, index, fund, bond, economic, and document data.",
-        "zh-CN": "万得股票、海外股票、指数、基金、债券、宏观经济与公告研报数据 MCP 服务。"
+        "en": "MCP services for Wind stock, index, fund, bond, economic, document, and analytics data.",
+        "zh-CN": "万得股票、指数、基金、债券、宏观经济、公告研报与分析指标 MCP 服务。"
       },
       "tags": [
         "wind",
@@ -2825,11 +2461,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2843,7 +2479,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/wordcraft",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -2876,11 +2512,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2889,65 +2525,12 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/wordcraft/icon.png"
     },
     {
-      "name": "write-research",
-      "source": {
-        "source": "github",
-        "repo": "zai-org/zcode-plugins",
-        "path": "plugins/write-research",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
-      },
-      "category": "data",
-      "strict": true,
-      "description": "End-to-end investment research reports, sector analysis, earnings updates, and valuation models",
-      "version": "0.1.1",
-      "displayName": "权益研究",
-      "homepage": "https://github.com/zai-org/zcode-plugins",
-      "author": {
-        "name": "Z.ai",
-        "url": "https://z.ai"
-      },
-      "displayName_i18n": {
-        "en": "Equity Research",
-        "zh-CN": "权益研究"
-      },
-      "description_i18n": {
-        "en": "End-to-end investment research reports, sector analysis, earnings updates, and valuation models",
-        "zh-CN": "【二级市场】研究产出:深度研报、行业分析、财报点评、DCF/LBO/三表估值模型"
-      },
-      "tags": [
-        "equity-research",
-        "valuation",
-        "dcf",
-        "lbo",
-        "earnings"
-      ],
-      "repository": "https://github.com/zai-org/zcode-plugins",
-      "links": {
-        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
-        "releases": "https://github.com/zai-org/zcode-plugins/releases",
-        "issues": "https://github.com/zai-org/zcode-plugins/issues",
-        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
-      "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "zcode",
-        "manifestPath": "plugins/write-research/.claude-plugin/plugin.json"
-      },
-      "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/equity-research/icon.png"
-    },
-    {
       "name": "zcode-mcp-app-dev",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/zcode-mcp-app-dev",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "coding",
       "strict": true,
@@ -2969,11 +2552,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",
@@ -2987,7 +2570,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/zotero",
-        "sha": "7c976c66f8c35e55810fac3684172f5ec96d2d68"
+        "sha": "dc93a9a12402ccf8f184bd956b9e785521473be9"
       },
       "category": "office",
       "strict": true,
@@ -3014,11 +2597,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-24T07:04:58.000Z",
+      "updatedAt": "2026-12-08T12:29:46.000Z",
       "github": {
-        "stars": 170,
-        "forks": 171,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 171,
+        "forks": 174,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "zcode",

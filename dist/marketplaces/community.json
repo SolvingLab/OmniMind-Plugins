@@ -8,12 +8,12 @@
         "source": "github",
         "repo": "Innei/artideck",
         "path": "",
-        "sha": "b14ea3f5d089e9bce972b8e8efc38edfb20e71a9"
+        "sha": "b0f5e47d3613bfd8f523859a6f6382e05d07e0a9"
       },
       "category": "office",
       "strict": true,
       "description": "Artideck skills for coding agents, plus the artifacts workbench they design in: brainstorming, artboards, documents and TDD.",
-      "version": "1.128.0",
+      "version": "1.137.0",
       "homepage": "https://artideck.dev",
       "author": {
         "name": "Innei"
@@ -32,11 +32,11 @@
         "issues": "https://github.com/Innei/artideck/issues",
         "contributing": "https://github.com/Innei/.github/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-12-06T11:39:19.000Z",
+      "updatedAt": "2026-12-08T09:35:56.000Z",
       "github": {
-        "stars": 1161,
-        "forks": 52,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1183,
+        "forks": 57,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -69,9 +69,9 @@
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-26T08:38:38.000Z",
       "github": {
-        "stars": 533,
+        "stars": 534,
         "forks": 20,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -85,7 +85,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "agent-profiler",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -102,11 +102,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -120,7 +120,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq",
-        "sha": "e6d05b20dbc5fe7fe61cb326ad544b35516ccca8"
+        "sha": "b835d8daf0f5e7d2693a9077703c91f3c2d10c38"
       },
       "category": "collaboration",
       "strict": true,
@@ -139,17 +139,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-06T07:54:23.000Z",
+      "updatedAt": "2026-12-08T09:39:57.000Z",
       "github": {
-        "stars": 1201,
-        "forks": 86,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1205,
+        "forks": 87,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/e6d05b20dbc5fe7fe61cb326ad544b35516ccca8/plugins/claude/agentrq/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/b835d8daf0f5e7d2693a9077703c91f3c2d10c38/plugins/claude/agentrq/.claude-plugin/icon.png"
     },
     {
       "name": "agentrq-custom-supervisor",
@@ -157,7 +157,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq-custom-supervisor",
-        "sha": "e6d05b20dbc5fe7fe61cb326ad544b35516ccca8"
+        "sha": "b835d8daf0f5e7d2693a9077703c91f3c2d10c38"
       },
       "category": "collaboration",
       "strict": true,
@@ -176,17 +176,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-06T07:54:23.000Z",
+      "updatedAt": "2026-12-08T09:39:57.000Z",
       "github": {
-        "stars": 1201,
-        "forks": 86,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1205,
+        "forks": 87,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-custom-supervisor/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/e6d05b20dbc5fe7fe61cb326ad544b35516ccca8/plugins/claude/agentrq-custom-supervisor/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/b835d8daf0f5e7d2693a9077703c91f3c2d10c38/plugins/claude/agentrq-custom-supervisor/.claude-plugin/icon.png"
     },
     {
       "name": "agentrq-workspace",
@@ -194,7 +194,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq-workspace",
-        "sha": "e6d05b20dbc5fe7fe61cb326ad544b35516ccca8"
+        "sha": "b835d8daf0f5e7d2693a9077703c91f3c2d10c38"
       },
       "category": "collaboration",
       "strict": true,
@@ -213,17 +213,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-06T07:54:23.000Z",
+      "updatedAt": "2026-12-08T09:39:57.000Z",
       "github": {
-        "stars": 1201,
-        "forks": 86,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1205,
+        "forks": 87,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-workspace/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/e6d05b20dbc5fe7fe61cb326ad544b35516ccca8/plugins/claude/agentrq-workspace/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/b835d8daf0f5e7d2693a9077703c91f3c2d10c38/plugins/claude/agentrq-workspace/.claude-plugin/icon.png"
     },
     {
       "name": "agy",
@@ -262,9 +262,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-03T15:53:49.000Z",
       "github": {
-        "stars": 959,
+        "stars": 961,
         "forks": 66,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -299,9 +299,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-05T03:22:33.000Z",
       "github": {
-        "stars": 734,
+        "stars": 737,
         "forks": 243,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -343,9 +343,9 @@
       "license": "MIT",
       "updatedAt": "2026-07-21T13:38:14.000Z",
       "github": {
-        "stars": 771,
-        "forks": 80,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 773,
+        "forks": 81,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -359,12 +359,12 @@
         "source": "github",
         "repo": "alexgreensh/anidoodle",
         "path": "",
-        "sha": "4ae27d2c281fcfd01bce87ab13dc5ad4df81a795"
+        "sha": "4c782c89199ed27ab6394b9b1a744eb61e9fc159"
       },
       "category": "coding",
       "strict": true,
       "description": "Code-drawn stills, drawing timelapses, films, explainers and interactive web animations in 32 styles, with scores composed in code.",
-      "version": "0.10.1",
+      "version": "0.10.2",
       "displayName": "anidoodle",
       "homepage": "https://github.com/alexgreensh/anidoodle",
       "author": {
@@ -389,17 +389,17 @@
         "issues": "https://github.com/alexgreensh/anidoodle/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-05T20:35:49.000Z",
+      "updatedAt": "2026-12-07T17:40:48.000Z",
       "github": {
-        "stars": 2812,
-        "forks": 251,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2943,
+        "forks": 262,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/alexgreensh/anidoodle/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/alexgreensh/anidoodle/4c782c89199ed27ab6394b9b1a744eb61e9fc159/assets/icon.png"
     },
     {
       "name": "animate",
@@ -437,9 +437,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-05T20:31:48.000Z",
       "github": {
-        "stars": 2801,
-        "forks": 337,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2862,
+        "forks": 344,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -483,11 +483,11 @@
         "contributing": "https://github.com/yuting0624/antigravity-for-claude-code/blob/master/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-01T05:51:09.000Z",
+      "updatedAt": "2026-12-07T00:12:48.000Z",
       "github": {
-        "stars": 567,
-        "forks": 62,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 573,
+        "forks": 63,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -533,9 +533,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-13T08:43:41.000Z",
       "github": {
-        "stars": 711,
+        "stars": 716,
         "forks": 74,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -544,12 +544,75 @@
       "icon": "https://github.com/patch-gg.png"
     },
     {
+      "name": "article2media",
+      "source": {
+        "source": "github",
+        "repo": "threerocks/article2media",
+        "path": "",
+        "sha": "c84b9b91244298e9f71571b5912f212547cc6e23"
+      },
+      "category": "design",
+      "strict": true,
+      "description": "article2media：把文章或视频做成中文视觉内容的一组 skill。10 个能力各自独立、可以自由组合——文章抓取、视频转文字（抖音、YouTube、B 站、本地视频）、改写（总结）、全文翻译、长图、小红书等比例卡片、公众号排版、口播视频、白板论证、漫画——另有总入口提供一键组合（原文→改写→长图、原文→公众号排版、外文→翻译→公众号、视频→逐字稿→小红书……）。原文排版一字不改并逐块校验；13 套主推主题，每种产出自动验收，零 npm 依赖。",
+      "version": "2.4.0",
+      "displayName": "Article2Media",
+      "homepage": "https://github.com/threerocks/article2media",
+      "author": {
+        "name": "LeiLiu"
+      },
+      "tags": [
+        "claude-code-skill",
+        "codex-skill",
+        "xiaohongshu",
+        "rednote",
+        "wechat",
+        "article-to-video",
+        "text-to-video",
+        "infographic",
+        "short-video",
+        "tts",
+        "voxcpm",
+        "chinese",
+        "content-repurposing",
+        "themes",
+        "cards",
+        "long-image",
+        "video-to-text",
+        "transcript",
+        "douyin",
+        "bilibili",
+        "youtube",
+        "whisper",
+        "translation",
+        "markdown-to-wechat",
+        "skills-collection"
+      ],
+      "repository": "https://github.com/threerocks/article2media",
+      "links": {
+        "docs": "https://github.com/threerocks/article2media",
+        "releases": "https://github.com/threerocks/article2media/releases",
+        "issues": "https://github.com/threerocks/article2media/issues"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-11-23T05:33:49.000Z",
+      "github": {
+        "stars": 654,
+        "forks": 106,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "community",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/threerocks.png"
+    },
+    {
       "name": "assumption-tracker",
       "source": {
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "assumption-tracker",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -566,11 +629,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -584,12 +647,12 @@
         "source": "github",
         "repo": "alexgreensh/attention-span",
         "path": "plugins/attention-span",
-        "sha": "39c6b46b24dddecc4cef4e3ab8dc36d3fbffeb42"
+        "sha": "0a5b7387b1f4d16a36f238d8d55a54ee3fac7f68"
       },
       "category": "enhancement",
       "strict": true,
       "description": "ADHD-friendly output styles. Claude gets straight to the point, so you can pay attention, not tokens.",
-      "version": "0.12.0",
+      "version": "0.14.0",
       "homepage": "https://github.com/alexgreensh/attention-span",
       "author": {
         "name": "Alex Greenshpun",
@@ -610,11 +673,11 @@
         "issues": "https://github.com/alexgreensh/attention-span/issues"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-10-30T19:05:02.000Z",
+      "updatedAt": "2026-12-06T20:46:44.000Z",
       "github": {
-        "stars": 1642,
+        "stars": 1647,
         "forks": 63,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -649,9 +712,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-03T16:08:33.000Z",
       "github": {
-        "stars": 10482,
-        "forks": 669,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 10500,
+        "forks": 671,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -704,9 +767,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-05T13:09:56.000Z",
       "github": {
-        "stars": 2136,
-        "forks": 256,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2209,
+        "forks": 259,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -752,9 +815,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-08T17:21:11.000Z",
       "github": {
-        "stars": 2229,
+        "stars": 2238,
         "forks": 108,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -807,11 +870,11 @@
         "contributing": "https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "CC0-1.0",
-      "updatedAt": "2026-12-03T03:06:05.000Z",
+      "updatedAt": "2026-12-08T12:31:47.000Z",
       "github": {
-        "stars": 745,
-        "forks": 156,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 749,
+        "forks": 155,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -825,7 +888,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "blast-radius",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -842,11 +905,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -879,9 +942,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -915,7 +978,7 @@
       "github": {
         "stars": 1956,
         "forks": 125,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -929,7 +992,7 @@
         "source": "github",
         "repo": "hyhmrright/brooks-lint",
         "path": "",
-        "sha": "7aa782271b4f9cf9bfafe7d9c70c4f650c23c042"
+        "sha": "4785c582127c704cba95c3fd58d3e98306ec0998"
       },
       "category": "coding",
       "strict": true,
@@ -957,11 +1020,11 @@
         "contributing": "https://github.com/hyhmrright/brooks-lint/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T02:54:02.000Z",
+      "updatedAt": "2026-12-07T13:30:27.000Z",
       "github": {
-        "stars": 1605,
+        "stars": 1607,
         "forks": 77,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -970,12 +1033,100 @@
       "icon": "https://github.com/hyhmrright.png"
     },
     {
+      "name": "bug-bounty-hunting",
+      "source": {
+        "source": "github",
+        "repo": "mdpsec/bug-bounty-hunting-prompts",
+        "path": "",
+        "sha": "ae64f40d05299cb2dd3fe5f731434e9ff5efc99d"
+      },
+      "category": "collaboration",
+      "strict": true,
+      "description": "Evidence-first web bug bounty hunting workflow as phase skills: recon, access, sweep, critical hunt, triage, escalation, a standalone submit-or-not triage gate, and duplicate checks.",
+      "version": "1.0.0",
+      "homepage": "https://github.com/mdpsec/bug-bounty-hunting-prompts",
+      "author": {
+        "name": "mdpsec"
+      },
+      "tags": [
+        "bug-bounty",
+        "security",
+        "pentest",
+        "triage",
+        "skills"
+      ],
+      "repository": "https://github.com/mdpsec/bug-bounty-hunting-prompts",
+      "links": {
+        "docs": "https://github.com/mdpsec/bug-bounty-hunting-prompts",
+        "releases": "https://github.com/mdpsec/bug-bounty-hunting-prompts/releases",
+        "issues": "https://github.com/mdpsec/bug-bounty-hunting-prompts/issues"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-07T07:36:34.000Z",
+      "github": {
+        "stars": 1020,
+        "forks": 213,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "community",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/mdpsec.png"
+    },
+    {
+      "name": "cache-tax",
+      "source": {
+        "source": "github",
+        "repo": "karanb192/cache-tax",
+        "path": "",
+        "sha": "e9446e02127edb7bd038faa8247ac6e1af5bba14"
+      },
+      "category": "coding",
+      "strict": true,
+      "description": "A Claude Code mod that keeps the one-hour prompt cache warm during breaks and asks before a cold send, showing its estimated rewrite cost. Warming uses model requests and costs tokens. Requires Claude Code 2.1.287+.",
+      "version": "2.5.1",
+      "homepage": "https://cachetax.aidojo.si/",
+      "author": {
+        "name": "Karan Bansal",
+        "url": "https://karanbansal.in/"
+      },
+      "tags": [
+        "claude-code",
+        "claude-mods",
+        "prompt-caching",
+        "prompt-cache",
+        "keepwarm",
+        "cache-cost",
+        "cost-visibility"
+      ],
+      "repository": "https://github.com/karanb192/cache-tax",
+      "links": {
+        "docs": "https://cachetax.aidojo.si/",
+        "releases": "https://github.com/karanb192/cache-tax/releases",
+        "issues": "https://github.com/karanb192/cache-tax/issues",
+        "contributing": "https://github.com/karanb192/cache-tax/blob/main/CONTRIBUTING.md"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-06T15:36:53.000Z",
+      "github": {
+        "stars": 501,
+        "forks": 68,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "community",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/karanb192.png"
+    },
+    {
       "name": "canvas-apps",
       "source": {
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/canvas-apps",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "design",
       "strict": true,
@@ -1001,11 +1152,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1053,11 +1204,11 @@
         "contributing": "https://github.com/renezander030/capcut-cli/blob/master/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T01:55:34.000Z",
+      "updatedAt": "2026-12-07T16:06:24.000Z",
       "github": {
-        "stars": 1307,
-        "forks": 168,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1327,
+        "forks": 170,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1071,7 +1222,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "",
-        "sha": "3f152242c4eab5430696cd3b65c62a9eb26f5c02"
+        "sha": "f98f544f46711d41180df2ebcebb74cfb568fd6c"
       },
       "category": "enhancement",
       "strict": true,
@@ -1101,11 +1252,11 @@
         "contributing": "https://github.com/career-ops-hq/career-ops/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T11:58:06.000Z",
+      "updatedAt": "2026-12-08T14:31:18.000Z",
       "github": {
-        "stars": 86679,
-        "forks": 15833,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 87332,
+        "forks": 15942,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1119,7 +1270,7 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "plugins/catchup",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "coding",
       "strict": true,
@@ -1146,11 +1297,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1164,12 +1315,12 @@
         "source": "github",
         "repo": "kenryu42/cc-safety-net",
         "path": "",
-        "sha": "267e8d083eccd0512da3652c6b632bb20b33d2fd"
+        "sha": "d5bd1522190d2700da4192eae7456ff3d539d9a2"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Block destructive commands and secret access",
-      "version": "2.9.1",
+      "version": "2.9.2",
       "displayName": "CC Safety Net",
       "homepage": "https://github.com/kenryu42/cc-safety-net",
       "author": {
@@ -1195,11 +1346,11 @@
         "contributing": "https://github.com/kenryu42/cc-safety-net/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T11:02:07.000Z",
+      "updatedAt": "2026-12-08T14:32:09.000Z",
       "github": {
-        "stars": 2181,
-        "forks": 103,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2200,
+        "forks": 106,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1213,7 +1364,7 @@
         "source": "github",
         "repo": "ChatCut-Inc/agent-plugin",
         "path": "claude",
-        "sha": "790213591e321b9d776444cd832114c52bf35e46"
+        "sha": "eeb65a45f812dce8ef2d4249ff9b888dafddefbd"
       },
       "category": "design",
       "strict": true,
@@ -1254,11 +1405,11 @@
         "issues": "https://github.com/ChatCut-Inc/agent-plugin/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T16:40:38.000Z",
+      "updatedAt": "2026-12-08T14:29:17.000Z",
       "github": {
-        "stars": 1136,
-        "forks": 93,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1156,
+        "forks": 95,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1272,7 +1423,7 @@
         "source": "github",
         "repo": "ChatCut-Inc/agent-plugin",
         "path": "chatcut-desktop-codex-plugin",
-        "sha": "790213591e321b9d776444cd832114c52bf35e46"
+        "sha": "eeb65a45f812dce8ef2d4249ff9b888dafddefbd"
       },
       "category": "design",
       "strict": true,
@@ -1318,11 +1469,11 @@
         "issues": "https://github.com/ChatCut-Inc/agent-plugin/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T16:40:38.000Z",
+      "updatedAt": "2026-12-08T14:29:17.000Z",
       "github": {
-        "stars": 1136,
-        "forks": 93,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1156,
+        "forks": 95,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1336,7 +1487,7 @@
         "source": "github",
         "repo": "ChatCut-Inc/agent-plugin",
         "path": "claude-directory",
-        "sha": "790213591e321b9d776444cd832114c52bf35e46"
+        "sha": "eeb65a45f812dce8ef2d4249ff9b888dafddefbd"
       },
       "category": "coding",
       "strict": true,
@@ -1368,17 +1519,17 @@
         "issues": "https://github.com/ChatCut-Inc/agent-plugin/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-04T16:40:38.000Z",
+      "updatedAt": "2026-12-08T14:29:17.000Z",
       "github": {
-        "stars": 1136,
-        "forks": 93,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1156,
+        "forks": 95,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "claude-directory/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/ChatCut-Inc/agent-plugin/790213591e321b9d776444cd832114c52bf35e46/claude-directory/assets/logo-light.png"
+      "icon": "https://raw.githubusercontent.com/ChatCut-Inc/agent-plugin/eeb65a45f812dce8ef2d4249ff9b888dafddefbd/claude-directory/assets/logo-light.png"
     },
     {
       "name": "chisle",
@@ -1408,9 +1559,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-27T10:34:26.000Z",
       "github": {
-        "stars": 1322,
-        "forks": 89,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1332,
+        "forks": 90,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1453,9 +1604,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-03T18:04:38.000Z",
       "github": {
-        "stars": 942,
+        "stars": 943,
         "forks": 85,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1529,9 +1680,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-03T01:29:39.000Z",
       "github": {
-        "stars": 3001,
+        "stars": 3039,
         "forks": 514,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1572,9 +1723,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-05T12:22:19.000Z",
       "github": {
-        "stars": 873,
-        "forks": 42,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 874,
+        "forks": 43,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1632,7 +1783,7 @@
       "github": {
         "stars": 975,
         "forks": 111,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1646,12 +1797,12 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "",
-        "sha": "b1887292f0eb8026d74f7c23f32c1ca879291e70"
+        "sha": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27"
       },
       "category": "coding",
       "strict": true,
       "description": "Persistent memory for AI coding agents: the next session starts where the last one left off. Works with Claude Code, Codex, Cursor, OpenCode and more.",
-      "version": "17.2.4",
+      "version": "17.3.0",
       "homepage": "https://github.com/thedotmack/claude-mem#readme",
       "author": {
         "name": "Alex Newman"
@@ -1677,11 +1828,11 @@
         "discussions": "https://github.com/thedotmack/claude-mem/discussions"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T04:29:30.000Z",
+      "updatedAt": "2026-12-08T05:32:22.000Z",
       "github": {
-        "stars": 121930,
-        "forks": 10636,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 122216,
+        "forks": 10665,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1731,11 +1882,11 @@
         "contributing": "https://github.com/AgriciDaniel/claude-obsidian/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T20:27:23.000Z",
+      "updatedAt": "2026-12-06T22:22:13.000Z",
       "github": {
-        "stars": 16991,
-        "forks": 1661,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 17030,
+        "forks": 1665,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1791,7 +1942,7 @@
       "github": {
         "stars": 799,
         "forks": 87,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1836,9 +1987,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-14T21:23:24.000Z",
       "github": {
-        "stars": 1562,
-        "forks": 187,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1569,
+        "forks": 188,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1883,9 +2034,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-29T04:35:59.000Z",
       "github": {
-        "stars": 727,
+        "stars": 731,
         "forks": 88,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1899,7 +2050,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "cowork",
-        "sha": "b1887292f0eb8026d74f7c23f32c1ca879291e70"
+        "sha": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27"
       },
       "category": "enhancement",
       "strict": true,
@@ -1926,11 +2077,11 @@
         "discussions": "https://github.com/thedotmack/claude-mem/discussions"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T04:29:30.000Z",
+      "updatedAt": "2026-12-08T05:32:22.000Z",
       "github": {
-        "stars": 121930,
-        "forks": 10636,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 122216,
+        "forks": 10665,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -1944,7 +2095,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/code-apps",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "coding",
       "strict": true,
@@ -1973,11 +2124,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2034,9 +2185,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2083,8 +2234,8 @@
       "updatedAt": "2026-12-03T10:20:36.000Z",
       "github": {
         "stars": 864,
-        "forks": 137,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 140,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2130,9 +2281,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-04T13:24:56.000Z",
       "github": {
-        "stars": 842,
+        "stars": 846,
         "forks": 86,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2184,9 +2335,9 @@
       "license": "MIT",
       "updatedAt": "2026-07-21T08:59:12.000Z",
       "github": {
-        "stars": 1011,
+        "stars": 1012,
         "forks": 88,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2225,11 +2376,11 @@
         "contributing": "https://github.com/artokun/comfyui-mcp/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-30T20:22:08.000Z",
+      "updatedAt": "2026-12-07T09:25:56.000Z",
       "github": {
-        "stars": 981,
+        "stars": 989,
         "forks": 158,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2243,7 +2394,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "command-shelf",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -2260,11 +2411,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2278,7 +2429,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "context-inspector",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -2295,11 +2446,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2341,15 +2492,59 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugins/corporate-strategy/.claude-plugin/plugin.json"
       },
       "icon": "https://github.com/cbrock84.png"
+    },
+    {
+      "name": "court-skill",
+      "source": {
+        "source": "github",
+        "repo": "alexyc9381/court-skill",
+        "path": "",
+        "sha": "2abd32db25783720faf2589b456de944534f611d"
+      },
+      "category": "coding",
+      "strict": true,
+      "description": "When Claude agrees with everything you say, put your idea on trial in front of a jury of 12 Claudes. Free Claude Code skill.",
+      "version": "1.0.0",
+      "homepage": "https://chen.media/guides/put-your-idea-on-trial-in-front-of-a-jury-of-12-claudes-how-to-install-the-free-skill",
+      "author": {
+        "name": "Alex Chen",
+        "url": "https://chen.media"
+      },
+      "tags": [
+        "claude-code",
+        "subagents",
+        "multi-agent",
+        "jury",
+        "decision-making",
+        "feedback"
+      ],
+      "repository": "https://github.com/alexyc9381/court-skill",
+      "links": {
+        "docs": "https://chen.media/guides/put-your-idea-on-trial-in-front-of-a-jury-of-12-claudes-how-to-install-the-free-skill",
+        "releases": "https://github.com/alexyc9381/court-skill/releases",
+        "issues": "https://github.com/alexyc9381/court-skill/issues"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-10-04T00:49:54.000Z",
+      "github": {
+        "stars": 505,
+        "forks": 50,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "community",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/alexyc9381.png"
     },
     {
       "name": "customer-experience",
@@ -2385,9 +2580,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2430,9 +2625,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2446,7 +2641,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "decision-ledger",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -2463,11 +2658,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2510,9 +2705,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2526,7 +2721,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "dependency-lens",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -2543,11 +2738,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2561,7 +2756,7 @@
         "source": "github",
         "repo": "Manavarya09/design-extract",
         "path": "",
-        "sha": "19a8b53c09c2e9dbc1f69c488b6bb14db4797a23"
+        "sha": "795aac2f28ae9a7957307f22f8181997edc73ea6"
       },
       "category": "design",
       "strict": true,
@@ -2605,11 +2800,11 @@
         "contributing": "https://github.com/Manavarya09/design-extract/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T07:23:35.000Z",
+      "updatedAt": "2026-12-08T10:20:15.000Z",
       "github": {
-        "stars": 5278,
+        "stars": 5294,
         "forks": 438,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2623,7 +2818,7 @@
         "source": "github",
         "repo": "Lifecycle-Innovations-Limited/claude-ops",
         "path": "desktop-act",
-        "sha": "0e77e04fe1ad61f5e4bd12a64759e1d328660515"
+        "sha": "2c66f6d9f78175cc4e6bd369d7be6cf9a1ab897c"
       },
       "category": "coding",
       "strict": true,
@@ -2653,11 +2848,11 @@
         "contributing": "https://github.com/Lifecycle-Innovations-Limited/claude-ops/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T07:05:59.000Z",
+      "updatedAt": "2026-12-08T00:31:14.000Z",
       "github": {
-        "stars": 566,
+        "stars": 567,
         "forks": 65,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2700,9 +2895,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T01:54:13.000Z",
       "github": {
-        "stars": 725,
+        "stars": 726,
         "forks": 107,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2747,9 +2942,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T01:54:13.000Z",
       "github": {
-        "stars": 725,
+        "stars": 726,
         "forks": 107,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2794,9 +2989,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T01:54:13.000Z",
       "github": {
-        "stars": 725,
+        "stars": 726,
         "forks": 107,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2845,9 +3040,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T01:54:13.000Z",
       "github": {
-        "stars": 725,
+        "stars": 726,
         "forks": 107,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2946,9 +3141,9 @@
       "license": "AGPL-3.0",
       "updatedAt": "2026-12-02T20:12:54.000Z",
       "github": {
-        "stars": 1006,
-        "forks": 170,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1014,
+        "forks": 171,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -2962,12 +3157,12 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "plugins/ecto",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Compatibility namespace for the Elixir/Phoenix plugin's /ecto:* commands",
-      "version": "3.2.3",
+      "version": "3.3.0",
       "displayName": "Elixir/Phoenix: Ecto",
       "homepage": "https://github.com/oliver-kriska/claude-elixir-phoenix",
       "author": {
@@ -2986,11 +3181,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3004,7 +3199,7 @@
         "source": "github",
         "repo": "google/elephant-goldfish-model",
         "path": "",
-        "sha": "d35a61db814c81aa8714aee0087464867e1b9981"
+        "sha": "91dd99f155635f29bbd2949831006dc01feabdb5"
       },
       "category": "office",
       "strict": true,
@@ -3029,17 +3224,17 @@
         "contributing": "https://github.com/google/elephant-goldfish-model/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-05T17:54:16.000Z",
+      "updatedAt": "2026-12-08T01:04:39.000Z",
       "github": {
-        "stars": 25401,
-        "forks": 1883,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 26108,
+        "forks": 1943,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/google/elephant-goldfish-model/d35a61db814c81aa8714aee0087464867e1b9981/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/google/elephant-goldfish-model/91dd99f155635f29bbd2949831006dc01feabdb5/.claude-plugin/icon.png"
     },
     {
       "name": "elixir-phoenix",
@@ -3047,12 +3242,12 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "targets/codex",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "coding",
       "strict": true,
       "description": "Generated Elixir, Phoenix, LiveView, Ecto, Oban, testing, and security skills for Codex",
-      "version": "3.2.3",
+      "version": "3.3.0",
       "displayName": "Elixir/Phoenix Skills",
       "homepage": "https://github.com/oliver-kriska/claude-elixir-phoenix",
       "repository": "https://github.com/oliver-kriska/claude-elixir-phoenix",
@@ -3063,11 +3258,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3108,9 +3303,9 @@
       "license": "MIT",
       "updatedAt": "2026-08-27T09:29:10.000Z",
       "github": {
-        "stars": 1495,
+        "stars": 1497,
         "forks": 110,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3124,7 +3319,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "env-doctor",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -3141,11 +3336,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3185,9 +3380,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3201,12 +3396,12 @@
         "source": "github",
         "repo": "data-goblin/claude-code-filetree",
         "path": "",
-        "sha": "ed9ef590ccbeda26515eafa2309ab036dc971a7b"
+        "sha": "d7f49f9f4093ae4aca78ce33941a62e5a0cf42c1"
       },
       "category": "coding",
       "strict": true,
       "description": "An IDE-style file tree for Claude Code that shows what Claude is doing and where in files",
-      "version": "0.9.2",
+      "version": "0.10.0",
       "homepage": "https://github.com/data-goblin/claude-code-filetree",
       "author": {
         "name": "Kurt Buhler"
@@ -3224,11 +3419,11 @@
         "issues": "https://github.com/data-goblin/claude-code-filetree/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-02T13:29:22.000Z",
+      "updatedAt": "2026-12-08T09:12:04.000Z",
       "github": {
-        "stars": 531,
-        "forks": 90,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 538,
+        "forks": 92,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3269,9 +3464,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3315,9 +3510,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-16T16:57:59.000Z",
       "github": {
-        "stars": 7673,
-        "forks": 710,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 7764,
+        "forks": 718,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3331,12 +3526,12 @@
         "source": "github",
         "repo": "gmickel/flow-next",
         "path": "plugins/flow",
-        "sha": "0b81e524a15a5c9ae7e17a377a5c832a7fe91f5e"
+        "sha": "829654c66c38cd61b3f383217a6d60661643b57c"
       },
       "category": "coding",
       "strict": true,
       "description": "Flow-Next One: spec-driven agentic development with one router, cross-model review, and git-native state.",
-      "version": "0.2.5",
+      "version": "0.3.0",
       "homepage": "https://flow-next.dev",
       "author": {
         "name": "Gordon Mickel",
@@ -3351,11 +3546,11 @@
         "contributing": "https://github.com/gmickel/flow-next/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T14:43:57.000Z",
+      "updatedAt": "2026-12-08T14:07:14.000Z",
       "github": {
-        "stars": 737,
+        "stars": 738,
         "forks": 64,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3369,7 +3564,7 @@
         "source": "github",
         "repo": "gmickel/flow-next",
         "path": "plugins/flow-next",
-        "sha": "0b81e524a15a5c9ae7e17a377a5c832a7fe91f5e"
+        "sha": "829654c66c38cd61b3f383217a6d60661643b57c"
       },
       "category": "enhancement",
       "strict": true,
@@ -3396,11 +3591,11 @@
         "contributing": "https://github.com/gmickel/flow-next/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T14:43:57.000Z",
+      "updatedAt": "2026-12-08T14:07:14.000Z",
       "github": {
-        "stars": 737,
+        "stars": 738,
         "forks": 64,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3441,9 +3636,9 @@
       "license": "MIT",
       "updatedAt": "2026-08-23T01:09:21.000Z",
       "github": {
-        "stars": 1557,
+        "stars": 1561,
         "forks": 99,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3486,9 +3681,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-04T06:29:45.000Z",
       "github": {
-        "stars": 989,
-        "forks": 86,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 999,
+        "forks": 89,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3536,11 +3731,11 @@
         "discussions": "https://github.com/AThevon/genjutsu/discussions",
         "contributing": "https://github.com/AThevon/genjutsu/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-11-16T01:50:46.000Z",
+      "updatedAt": "2026-12-07T15:15:30.000Z",
       "github": {
-        "stars": 950,
-        "forks": 69,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 971,
+        "forks": 71,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3586,9 +3781,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-30T12:50:51.000Z",
       "github": {
-        "stars": 977,
+        "stars": 979,
         "forks": 4,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3602,7 +3797,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "handoff-pack",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -3619,11 +3814,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3680,9 +3875,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-09-28T05:19:20.000Z",
       "github": {
-        "stars": 9433,
-        "forks": 1349,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 9439,
+        "forks": 1351,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3696,7 +3891,7 @@
         "source": "github",
         "repo": "kitfunso/hippo-memory",
         "path": "extensions/claude-code-plugin",
-        "sha": "e03e4dd4e3e19006118a3a85967732f80f3a1c09"
+        "sha": "1a671cb6b59708d66f5072c441ab81e70f61abb2"
       },
       "category": "enhancement",
       "strict": true,
@@ -3715,11 +3910,11 @@
         "contributing": "https://github.com/kitfunso/hippo-memory/blob/master/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:02:36.000Z",
+      "updatedAt": "2026-12-08T14:07:34.000Z",
       "github": {
-        "stars": 803,
+        "stars": 807,
         "forks": 49,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3760,9 +3955,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-11T13:39:16.000Z",
       "github": {
-        "stars": 1665,
+        "stars": 1668,
         "forks": 112,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3805,9 +4000,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T14:28:31.000Z",
       "github": {
-        "stars": 672,
-        "forks": 152,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 682,
+        "forks": 154,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3821,7 +4016,7 @@
         "source": "github",
         "repo": "jordan-gibbs/hyperresearch",
         "path": "",
-        "sha": "397ef0b2fe9f5770d71a500a2931fab61e802222"
+        "sha": "b268f51d40fc0a65fece34a40550a7a9c3870f40"
       },
       "category": "coding",
       "strict": true,
@@ -3851,11 +4046,11 @@
         "contributing": "https://github.com/jordan-gibbs/hyperresearch/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T18:56:13.000Z",
+      "updatedAt": "2026-12-08T01:32:58.000Z",
       "github": {
-        "stars": 5259,
-        "forks": 535,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 5294,
+        "forks": 538,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3869,7 +4064,7 @@
         "source": "github",
         "repo": "ayghri/i-have-adhd",
         "path": "",
-        "sha": "cac5dd3efd9edbc241056c5059e0d7cf6da89311"
+        "sha": "a4335cffce3664fbbd2731f6f7f376972641a3d8"
       },
       "category": "coding",
       "strict": true,
@@ -3889,11 +4084,11 @@
         "contributing": "https://github.com/ayghri/i-have-adhd/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T05:07:25.000Z",
+      "updatedAt": "2026-12-08T03:05:57.000Z",
       "github": {
-        "stars": 64795,
-        "forks": 3812,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 65452,
+        "forks": 3853,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3907,12 +4102,12 @@
         "source": "github",
         "repo": "internet-court/internet-court-skill",
         "path": "",
-        "sha": "96967eaff3d1bc253d544a835b449e753aa96d7d"
+        "sha": "0cf23bbc3bdffe73da3602ad92ccc0d2604021a5"
       },
       "category": "enhancement",
       "strict": true,
-      "description": "Entry point for Internet Court — the trust layer for agent-to-agent commerce. Use whenever an agent needs to transact with another agent or a paid service, or a user mentions agent payments, paid APIs (HTTP 402/x402), wallet custody or trust concerns, spending mandates, delegated permissions (ERC-7710/7715), escrow, agent identity or reputation (ERC-8004), negotiation between agents (A2A), agent jobs (ERC-8183), machine payments (MPP, AP2), supervision of agent behavior, revocation, verification, or dispute resolution (GenLayer) — even if they never say \"Internet Court\". Routes to the vendored protocol skills and connector skills in this package.",
-      "version": "0.2.0",
+      "description": "Entry point for Internet Court, the trust layer for agent-to-agent commerce. Use whenever an agent needs to transact with another agent or a paid service, or a user mentions agent payments, paid APIs (HTTP 402/x402), wallet custody or trust concerns, spending mandates, delegated permissions (ERC-7710/7715), escrow, agent identity or reputation (ERC-8004), negotiation between agents (A2A), agent jobs (ERC-8183), machine payments (MPP, AP2), supervision of agent behavior, revocation, verification, or dispute resolution by the judge the parties pick (GenLayer, Kleros, UMA, or whatever they choose), even if they never say \"Internet Court\". Routes to the vendored protocol skills and connector skills in this package.",
+      "version": "0.3.0",
       "homepage": "https://internetcourt.org",
       "author": {
         "name": "Internet Court Consortium",
@@ -3926,6 +4121,8 @@
         "escrow",
         "genlayer",
         "dispute-resolution",
+        "kleros",
+        "uma",
         "a2a",
         "agentic-commerce"
       ],
@@ -3935,11 +4132,11 @@
         "releases": "https://github.com/internet-court/internet-court-skill/releases",
         "issues": "https://github.com/internet-court/internet-court-skill/issues"
       },
-      "updatedAt": "2026-11-24T13:40:11.000Z",
+      "updatedAt": "2026-12-07T19:30:17.000Z",
       "github": {
-        "stars": 7248,
-        "forks": 132,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 7261,
+        "forks": 133,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -3983,9 +4180,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-24T15:16:44.000Z",
       "github": {
-        "stars": 694,
+        "stars": 695,
         "forks": 79,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4030,9 +4227,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4046,7 +4243,7 @@
         "source": "github",
         "repo": "Lifecycle-Innovations-Limited/claude-ops",
         "path": "claude-ops/skills/ops-jdi/plugin",
-        "sha": "0e77e04fe1ad61f5e4bd12a64759e1d328660515"
+        "sha": "2c66f6d9f78175cc4e6bd369d7be6cf9a1ab897c"
       },
       "category": "enhancement",
       "strict": true,
@@ -4062,11 +4259,11 @@
         "contributing": "https://github.com/Lifecycle-Innovations-Limited/claude-ops/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T07:05:59.000Z",
+      "updatedAt": "2026-12-08T00:31:14.000Z",
       "github": {
-        "stars": 566,
+        "stars": 567,
         "forks": 65,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4109,9 +4306,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-01T22:28:37.000Z",
       "github": {
-        "stars": 1794,
+        "stars": 1797,
         "forks": 151,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4153,9 +4350,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4187,9 +4384,9 @@
       },
       "updatedAt": "2026-11-26T09:48:06.000Z",
       "github": {
-        "stars": 26127,
-        "forks": 3478,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 27000,
+        "forks": 3588,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4203,7 +4400,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "loop-detective",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -4220,11 +4417,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4238,12 +4435,12 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "plugins/lv",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Compatibility namespace for the Elixir/Phoenix plugin's /lv:* commands",
-      "version": "3.2.3",
+      "version": "3.3.0",
       "displayName": "Elixir/Phoenix: LiveView",
       "homepage": "https://github.com/oliver-kriska/claude-elixir-phoenix",
       "author": {
@@ -4262,11 +4459,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4308,9 +4505,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4354,9 +4551,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4370,12 +4567,12 @@
         "source": "github",
         "repo": "coreyhaines31/marketingskills",
         "path": "",
-        "sha": "7f27586ad939437a79600c5643278073cdbc089d"
+        "sha": "b985a4d730746020a35e0cc5b40b41ce09b296d4"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth",
-      "version": "2.14.31",
+      "version": "2.14.47",
       "homepage": "https://github.com/coreyhaines31/marketingskills",
       "author": {
         "name": "Corey Haines"
@@ -4389,11 +4586,11 @@
         "contributing": "https://github.com/coreyhaines31/marketingskills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T11:04:09.000Z",
+      "updatedAt": "2026-12-06T21:58:19.000Z",
       "github": {
-        "stars": 64663,
-        "forks": 9575,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 65144,
+        "forks": 9675,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4408,7 +4605,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/mcp-apps",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "enhancement",
       "strict": true,
@@ -4439,11 +4636,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4487,9 +4684,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-22T07:11:22.000Z",
       "github": {
-        "stars": 508,
+        "stars": 510,
         "forks": 93,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4531,48 +4728,15 @@
       "license": "MIT",
       "updatedAt": "2026-11-20T18:31:10.000Z",
       "github": {
-        "stars": 2352,
+        "stars": 2365,
         "forks": 302,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
       "icon": "https://github.com/AminForou.png"
-    },
-    {
-      "name": "memsearch",
-      "source": {
-        "source": "github",
-        "repo": "zilliztech/memsearch",
-        "path": "plugins/claude-code",
-        "sha": "8ec6d1a4d5b8788953fcc681510e8390f6fed961"
-      },
-      "category": "coding",
-      "strict": true,
-      "description": "Automatic semantic memory for Claude Code — remembers what you worked on across sessions",
-      "version": "0.4.27",
-      "homepage": "https://github.com/zilliztech/memsearch",
-      "repository": "https://github.com/zilliztech/memsearch",
-      "links": {
-        "docs": "https://zilliztech.github.io/memsearch/",
-        "releases": "https://github.com/zilliztech/memsearch/releases",
-        "issues": "https://github.com/zilliztech/memsearch/issues",
-        "contributing": "https://github.com/zilliztech/memsearch/blob/main/CONTRIBUTING.md"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-03T11:24:13.000Z",
-      "github": {
-        "stars": 3005,
-        "forks": 303,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
-      },
-      "x-omnimind": {
-        "sourceId": "community",
-        "manifestPath": "plugins/claude-code/.claude-plugin/plugin.json"
-      },
-      "icon": "https://github.com/zilliztech.png"
     },
     {
       "name": "metaskills",
@@ -4618,9 +4782,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4634,12 +4798,12 @@
         "source": "github",
         "repo": "Ikalus1988/MisakaNet",
         "path": "",
-        "sha": "57c6e1a75a5761b7a566712bfe29ef1d47e63da0"
+        "sha": "966fa92454db36c96f32dfa1ce01eb27541efdcd"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Failure-memory network for AI coding agents: search evidence-rated failure lessons before re-debugging, and turn new failures into shared knowledge.",
-      "version": "3.25.0",
+      "version": "3.26.0",
       "homepage": "https://misakanet.org",
       "author": {
         "name": "Ikalus1988",
@@ -4664,11 +4828,11 @@
         "contributing": "https://github.com/Ikalus1988/MisakaNet/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T11:20:13.000Z",
+      "updatedAt": "2026-12-08T14:31:28.000Z",
       "github": {
         "stars": 569,
-        "forks": 239,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 237,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4682,7 +4846,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/mobile-apps",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "coding",
       "strict": true,
@@ -4712,11 +4876,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4730,12 +4894,12 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/model-apps",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "coding",
       "strict": true,
       "description": "Build model-driven Power Apps end to end: /app-builder authors whole apps (tables, relationships, forms, views, charts, security roles, app + sitemap) from a natural-language intent, and /genpage builds generative pages with specialist agents for planning, entity creation, and parallel code generation. Requires PAC CLI > 2.10.0 and Azure CLI (`az`). See CHANGELOG.md for v1.x -> v2.x migration.",
-      "version": "2.28.0",
+      "version": "2.30.0",
       "homepage": "https://github.com/microsoft/power-platform-skills/",
       "author": {
         "name": "Microsoft",
@@ -4761,11 +4925,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4779,7 +4943,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "model-effort-band",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -4796,11 +4960,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4832,9 +4996,9 @@
       },
       "updatedAt": "2026-08-31T14:44:51.000Z",
       "github": {
-        "stars": 700,
+        "stars": 707,
         "forks": 43,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4867,9 +5031,9 @@
       "license": "MIT",
       "updatedAt": "2026-09-30T13:31:42.000Z",
       "github": {
-        "stars": 5769,
-        "forks": 802,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 5813,
+        "forks": 807,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4905,9 +5069,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T18:31:56.000Z",
       "github": {
-        "stars": 4372,
-        "forks": 547,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 4382,
+        "forks": 550,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4921,7 +5085,7 @@
         "source": "github",
         "repo": "eugeniughelbur/obsidian-second-brain",
         "path": "",
-        "sha": "1d87080604f7126f285acb73e20aa5c6819e9855"
+        "sha": "5df352de49544e38ab10c27d462ff7a7b1872c7a"
       },
       "category": "office",
       "strict": true,
@@ -4941,11 +5105,11 @@
         "contributing": "https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T23:07:44.000Z",
+      "updatedAt": "2026-12-06T23:03:18.000Z",
       "github": {
-        "stars": 5579,
-        "forks": 678,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 5609,
+        "forks": 677,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -4959,12 +5123,12 @@
         "source": "github",
         "repo": "nyldn/claude-octopus",
         "path": "",
-        "sha": "78e7fd6118ab41adafa8f0fe0d4e17db7d25d69a"
+        "sha": "63c63794c578a02cbd07a492adb9fd8bcadefc41"
       },
       "category": "enhancement",
       "strict": true,
-      "description": "v11.32.8 — Use the declared Parallel packages and show evidence from the current Factory run. Run /octo:setup.",
-      "version": "11.32.8",
+      "description": "v11.33.0 — Codex defaults to GPT-6.2 Sol ahead of the GPT-5.6 Sol and Terra retirement. Run /octo:setup.",
+      "version": "11.33.0",
       "homepage": "https://github.com/nyldn/claude-octopus",
       "author": {
         "name": "nyldn",
@@ -4993,11 +5157,11 @@
         "contributing": "https://github.com/nyldn/claude-octopus/blob/main/docs/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T11:53:33.000Z",
+      "updatedAt": "2026-12-08T13:25:53.000Z",
       "github": {
-        "stars": 4544,
+        "stars": 4555,
         "forks": 423,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5040,9 +5204,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T19:53:30.000Z",
       "github": {
-        "stars": 796,
+        "stars": 795,
         "forks": 91,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5056,7 +5220,7 @@
         "source": "github",
         "repo": "OpenOSINT/OpenOSINT",
         "path": "",
-        "sha": "ea1649d08d1cec70bf1a9482a2c7b8cd90b8c511"
+        "sha": "dd75bf3c39a4c9c9dd16f357ea9032b34af16e2c"
       },
       "category": "enhancement",
       "strict": true,
@@ -5084,11 +5248,11 @@
         "contributing": "https://github.com/OpenOSINT/OpenOSINT/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-27T17:40:40.000Z",
+      "updatedAt": "2026-12-07T19:02:57.000Z",
       "github": {
-        "stars": 2067,
-        "forks": 319,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2072,
+        "forks": 320,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5102,12 +5266,12 @@
         "source": "github",
         "repo": "openqodex/openqodex",
         "path": "plugins/claude-code",
-        "sha": "da75005953810991827b5451b226080caa10dbc5"
+        "sha": "8ea523ec210c319a91f35c9638eb7679abdb788d"
       },
       "category": "coding",
       "strict": true,
       "description": "Code review before you push, inside Claude Code. One command runs the scanners that fit your change (Semgrep, Gitleaks, OSV-Scanner, ShellCheck, Ruff and more) on the lines you changed for security vulnerabilities, hardcoded secrets, vulnerable dependencies and lint errors. It then starts a separate reviewer, a fresh Claude Code or Codex process that checks every scanner finding and is given every changed line, and scripts check the reviewer's answer. Use after writing or changing code and before git push. Free and open source, on your own Claude Code or Codex login, with no other key or account.",
-      "version": "0.27.0",
+      "version": "0.29.1",
       "displayName": "OpenQodex",
       "homepage": "https://openqodex.com",
       "author": {
@@ -5135,17 +5299,17 @@
         "contributing": "https://github.com/openqodex/openqodex/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T11:00:03.000Z",
+      "updatedAt": "2026-12-08T10:00:09.000Z",
       "github": {
-        "stars": 1535,
-        "forks": 99,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1592,
+        "forks": 102,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugins/claude-code/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/openqodex/openqodex/da75005953810991827b5451b226080caa10dbc5/plugins/claude-code/assets/avatar-1024.png"
+      "icon": "https://raw.githubusercontent.com/openqodex/openqodex/8ea523ec210c319a91f35c9638eb7679abdb788d/plugins/claude-code/assets/avatar-1024.png"
     },
     {
       "name": "operations",
@@ -5180,9 +5344,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5217,9 +5381,9 @@
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-26T08:38:38.000Z",
       "github": {
-        "stars": 533,
+        "stars": 534,
         "forks": 20,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5233,12 +5397,12 @@
         "source": "github",
         "repo": "Lifecycle-Innovations-Limited/claude-ops",
         "path": "claude-ops",
-        "sha": "0e77e04fe1ad61f5e4bd12a64759e1d328660515"
+        "sha": "2c66f6d9f78175cc4e6bd369d7be6cf9a1ab897c"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Business operations command center for Claude Code — 71 skills, 22 agents, and a smart background daemon that manage communications (WhatsApp/Email/Slack/Telegram), projects, infrastructure (all AWS services), revenue (Stripe + RevenueCat), e-commerce (Shopify), marketing (Klaviyo/Meta/GA4/GSC), monitoring (Datadog/New Relic/OTEL), and voice (Bland AI/ElevenLabs/Whisper). Includes /ops:ops-ar A&R (audio analysis + demo verdict cards), /gtm go-to-market planner, /ops:projects portfolio dashboard, /ops:ops-mac macOS diagnose-and-fix (bundles the macos-toolkit CLI suite — security, launchd, network, disk, system health), YOLO mode for autonomous operation with 4 parallel C-suite agents, /ops:ops-home smart home control via Homey Pro, /ops:ops-unifi UniFi network control (Site Manager + Network + Protect APIs), and /ops:ops-feature-dev overlay for the feature-dev companion plugin.",
-      "version": "3.14.0",
+      "version": "3.15.1",
       "homepage": "https://github.com/Lifecycle-Innovations-Limited/claude-ops",
       "author": {
         "name": "Lifecycle Innovations Limited",
@@ -5300,11 +5464,11 @@
         "contributing": "https://github.com/Lifecycle-Innovations-Limited/claude-ops/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T07:05:59.000Z",
+      "updatedAt": "2026-12-08T00:31:14.000Z",
       "github": {
-        "stars": 566,
+        "stars": 567,
         "forks": 65,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5318,12 +5482,12 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/pcf",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "coding",
       "strict": true,
       "description": "Preview. Build, test, diagnose, upgrade, deploy, verify and inventory Power Apps component framework (PCF) code components for model-driven apps, with guided setup for Power Pages standard field controls and canvas apps, from Microsoft-maintained templates and recipes pinned to a tested version matrix. Requires Node.js 20+; PAC CLI and the .NET SDK to deploy; Azure CLI (az) to verify and inventory.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "homepage": "https://github.com/microsoft/power-platform-skills/",
       "author": {
         "name": "Microsoft",
@@ -5349,11 +5513,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5395,9 +5559,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5411,12 +5575,12 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "plugins/elixir-phoenix",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Elixir/Phoenix/LiveView development with specialist agents, Iron Laws, and Tidewave MCP integration",
-      "version": "3.2.3",
+      "version": "3.3.0",
       "displayName": "Elixir/Phoenix",
       "homepage": "https://github.com/oliver-kriska/claude-elixir-phoenix",
       "author": {
@@ -5438,11 +5602,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5456,7 +5620,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "pin-memo",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "coding",
       "strict": true,
@@ -5473,11 +5637,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5524,9 +5688,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-13T08:43:39.000Z",
       "github": {
-        "stars": 11475,
-        "forks": 1434,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 11875,
+        "forks": 1478,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5559,9 +5723,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5603,9 +5767,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5643,9 +5807,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-22T02:31:58.000Z",
       "github": {
-        "stars": 205662,
-        "forks": 11855,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 207022,
+        "forks": 11966,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5661,7 +5825,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/power-apps-mobile-extension",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "enhancement",
       "strict": true,
@@ -5692,11 +5856,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5710,7 +5874,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/power-automate",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "enhancement",
       "strict": true,
@@ -5737,11 +5901,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5755,12 +5919,12 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/power-pages",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "coding",
       "strict": true,
       "description": "Create and deploy Power Pages sites using modern development approaches. Supports Enhanced-model non-SPA sites using Liquid and Web Templates, plus SPA sites with React, Angular, Vue, or Astro. Adds multilingual localization and safe runtime LTR/RTL switching for React, Vue, and Angular runtime sites; Astro and Angular static localization are temporarily unavailable. Includes ALM orchestration (plan-alm) with a solution-splitting decision tree, per-solution pipelines, Azure Blob asset advisory, manifest schema v2 for multi-solution deployments, and force-link remediation for cross-host pipeline migrations.",
-      "version": "3.1.1",
+      "version": "3.1.2",
       "homepage": "https://github.com/microsoft/power-platform-skills/",
       "author": {
         "name": "Microsoft",
@@ -5806,11 +5970,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5824,7 +5988,7 @@
         "source": "github",
         "repo": "NahumLitvin/prismantis",
         "path": "",
-        "sha": "a49aa81d41cc7df5cd389182ce0cdac03441db0b"
+        "sha": "aaa9096f95b65b2975df802b274e3db8480f578e"
       },
       "category": "coding",
       "strict": true,
@@ -5839,11 +6003,11 @@
         "contributing": "https://github.com/NahumLitvin/prismantis/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-01T08:23:53.000Z",
+      "updatedAt": "2026-12-07T14:05:48.000Z",
       "github": {
-        "stars": 547,
-        "forks": 85,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 554,
+        "forks": 84,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5857,7 +6021,7 @@
         "source": "github",
         "repo": "microsoft/power-platform-skills",
         "path": "plugins/process-intelligence",
-        "sha": "0ba28bb2e8f7ab25c42489c2910ef4d738888552"
+        "sha": "92d6b2c003b2cacc47b1eb386e6ccf1e815d9ac2"
       },
       "category": "enhancement",
       "strict": true,
@@ -5883,11 +6047,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T10:14:07.000Z",
+      "updatedAt": "2026-12-08T10:18:12.000Z",
       "github": {
-        "stars": 1214,
-        "forks": 245,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 1216,
+        "forks": 248,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5929,9 +6093,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -5973,9 +6137,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6022,9 +6186,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6038,12 +6202,12 @@
         "source": "github",
         "repo": "michael-denyer/pstack-claude",
         "path": "plugins/pstack",
-        "sha": "12c312016126ccb7243fb2e8103580ffbb1e0dde"
+        "sha": "dd13d7a8dd3fce3f477e57ecdd2e75775c8adbd4"
       },
       "category": "coding",
       "strict": true,
       "description": "If you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. Ported from cursor/plugins/pstack to Claude Code. Original pstack by Lauren Tan (poteto).",
-      "version": "0.9.177",
+      "version": "0.9.180",
       "displayName": "pstack (Claude Code port)",
       "homepage": "https://github.com/michael-denyer/pstack-claude",
       "author": {
@@ -6077,11 +6241,11 @@
         "contributing": "https://github.com/michael-denyer/pstack-claude/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T15:16:39.000Z",
+      "updatedAt": "2026-12-08T12:04:11.000Z",
       "github": {
-        "stars": 5300,
-        "forks": 511,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 5367,
+        "forks": 522,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6127,7 +6291,7 @@
       "github": {
         "stars": 567,
         "forks": 49,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6176,7 +6340,7 @@
       "github": {
         "stars": 567,
         "forks": 49,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6220,7 +6384,7 @@
       "github": {
         "stars": 771,
         "forks": 44,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6262,9 +6426,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T16:36:37.000Z",
       "github": {
-        "stars": 2294,
-        "forks": 114,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2346,
+        "forks": 120,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6297,9 +6461,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6341,9 +6505,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6376,9 +6540,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6392,7 +6556,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "review-queue",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -6409,11 +6573,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6427,7 +6591,7 @@
         "source": "github",
         "repo": "oliver-kriska/claude-elixir-phoenix",
         "path": "plugins/rewrite",
-        "sha": "3f8e2994d425c9d74e5bbd6ca0c68a7a1bd4dae1"
+        "sha": "91a0caaf2e4e1f67897338bc497e3a7322299cc7"
       },
       "category": "design",
       "strict": true,
@@ -6462,11 +6626,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T17:46:39.000Z",
+      "updatedAt": "2026-12-08T12:33:20.000Z",
       "github": {
-        "stars": 580,
-        "forks": 46,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 581,
+        "forks": 45,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6510,9 +6674,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6526,7 +6690,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "scope-guard",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -6543,11 +6707,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6590,9 +6754,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6636,9 +6800,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-30T19:51:51.000Z",
       "github": {
-        "stars": 1382,
+        "stars": 1400,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6671,9 +6835,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6687,7 +6851,7 @@
         "source": "github",
         "repo": "sno-ai/sno-station-skills",
         "path": "",
-        "sha": "85711ba8b0def78cd3dd228d6957d0f7256ca9c9"
+        "sha": "ef6fcebb922baa8435d2e8618a3ccf29e6162c2f"
       },
       "category": "coding",
       "strict": true,
@@ -6713,11 +6877,11 @@
         "contributing": "https://github.com/sno-ai/sno-station-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-05T16:07:57.000Z",
+      "updatedAt": "2026-12-07T16:18:59.000Z",
       "github": {
         "stars": 876,
-        "forks": 629,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 633,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6731,7 +6895,7 @@
         "source": "github",
         "repo": "sno-ai/sno-station-skills",
         "path": "plugins/sno-station-standalone",
-        "sha": "85711ba8b0def78cd3dd228d6957d0f7256ca9c9"
+        "sha": "ef6fcebb922baa8435d2e8618a3ccf29e6162c2f"
       },
       "category": "coding",
       "strict": true,
@@ -6759,11 +6923,11 @@
         "contributing": "https://github.com/sno-ai/sno-station-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-05T16:07:57.000Z",
+      "updatedAt": "2026-12-07T16:18:59.000Z",
       "github": {
         "stars": 876,
-        "forks": 629,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 633,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6809,9 +6973,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-06T06:27:33.000Z",
       "github": {
-        "stars": 632,
-        "forks": 72,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 645,
+        "forks": 73,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6854,9 +7018,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-26T22:43:25.000Z",
       "github": {
-        "stars": 589,
+        "stars": 590,
         "forks": 71,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6870,7 +7034,7 @@
         "source": "github",
         "repo": "lennney/stop-that-shit",
         "path": "",
-        "sha": "c21a6b2bdcb1818520fd36bbd2e01fa27ae38d85"
+        "sha": "a9b7f17e210fc3735b091b141ab47a78d2569084"
       },
       "category": "coding",
       "strict": true,
@@ -6897,17 +7061,63 @@
         "contributing": "https://github.com/lennney/stop-that-shit/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-03T05:08:52.000Z",
+      "updatedAt": "2026-12-08T00:37:51.000Z",
       "github": {
-        "stars": 4197,
-        "forks": 87,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 4220,
+        "forks": 88,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
       "icon": "https://github.com/lennney.png"
+    },
+    {
+      "name": "story-skills",
+      "source": {
+        "source": "github",
+        "repo": "danjdewhurst/story-skills",
+        "path": "",
+        "sha": "5176568c8e49c3b6c83f21ee1e6983970f6023ad"
+      },
+      "category": "office",
+      "strict": true,
+      "description": "A suite of cross-referenced skills and CLI maintenance tools for end-to-end fiction writing in markdown, in English or any other language. Covers premise development, story initialization, character management, worldbuilding, plot structure, theme, scene craft, outlined and discovery drafting, chapter writing, interactive fiction with branching paths, series and sequels, verse, genre craft, voice and style, line editing, revision passes, continuity, pacing and fair-play checks, beta-reader feedback and simulated reader panels, editorial review, research, query letters and submission tracking, publishing and print production, adaptation, validation, reporting, indexing, word counts, and manuscript export.",
+      "version": "0.26.0",
+      "homepage": "https://github.com/danjdewhurst/story-skills",
+      "author": {
+        "name": "Daniel Dewhurst"
+      },
+      "tags": [
+        "story",
+        "writing",
+        "fiction",
+        "characters",
+        "worldbuilding",
+        "chapters",
+        "revision"
+      ],
+      "repository": "https://github.com/danjdewhurst/story-skills",
+      "links": {
+        "docs": "https://github.com/danjdewhurst/story-skills",
+        "releases": "https://github.com/danjdewhurst/story-skills/releases",
+        "issues": "https://github.com/danjdewhurst/story-skills/issues",
+        "discussions": "https://github.com/danjdewhurst/story-skills/discussions",
+        "contributing": "https://github.com/danjdewhurst/story-skills/blob/main/CONTRIBUTING.md"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-05T22:00:49.000Z",
+      "github": {
+        "stars": 507,
+        "forks": 83,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
+      },
+      "x-omnimind": {
+        "sourceId": "community",
+        "manifestPath": ".claude-plugin/plugin.json"
+      },
+      "icon": "https://github.com/danjdewhurst.png"
     },
     {
       "name": "strategy-growth",
@@ -6948,9 +7158,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -6998,9 +7208,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7037,9 +7247,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-26T22:43:25.000Z",
       "github": {
-        "stars": 589,
+        "stars": 590,
         "forks": 71,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7085,9 +7295,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7129,9 +7339,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-01T00:50:02.000Z",
       "github": {
-        "stars": 2594,
-        "forks": 428,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 2613,
+        "forks": 433,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7145,7 +7355,7 @@
         "source": "github",
         "repo": "zenbu-labs/terminal-browser",
         "path": "claude-code-plugin",
-        "sha": "bad9fcfc20b7c8ece4258b27dea5c5c18083b090"
+        "sha": "0018f51167497e0b09b9dd31cecff4b4873555e7"
       },
       "category": "enhancement",
       "strict": true,
@@ -7166,11 +7376,11 @@
         "issues": "https://github.com/zenbu-labs/terminal-browser/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T06:34:07.000Z",
+      "updatedAt": "2026-12-08T04:41:44.000Z",
       "github": {
-        "stars": 5217,
-        "forks": 272,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 5299,
+        "forks": 274,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7220,8 +7430,8 @@
       "updatedAt": "2026-10-25T06:01:41.000Z",
       "github": {
         "stars": 599,
-        "forks": 108,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 109,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7254,9 +7464,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7270,7 +7480,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "time-machine",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "coding",
       "strict": true,
@@ -7287,11 +7497,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7327,11 +7537,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-05T15:55:02.000Z",
+      "updatedAt": "2026-12-07T20:03:21.000Z",
       "github": {
-        "stars": 3268,
+        "stars": 3289,
         "forks": 257,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7370,11 +7580,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-05T15:55:02.000Z",
+      "updatedAt": "2026-12-07T20:03:21.000Z",
       "github": {
-        "stars": 3268,
+        "stars": 3289,
         "forks": 257,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7413,11 +7623,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-05T15:55:02.000Z",
+      "updatedAt": "2026-12-07T20:03:21.000Z",
       "github": {
-        "stars": 3268,
+        "stars": 3289,
         "forks": 257,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7431,7 +7641,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "token-run",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "coding",
       "strict": true,
@@ -7448,11 +7658,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7466,7 +7676,7 @@
         "source": "github",
         "repo": "quant-sentiment-ai/claude-equity-research",
         "path": "commands/trading-ideas",
-        "sha": "b5843ccb70bbbf4d5c17136e919c6dc30a10bd19"
+        "sha": "dab1eccf6c5e4178b36d9842264e849237beb059"
       },
       "category": "science",
       "strict": true,
@@ -7480,11 +7690,11 @@
         "issues": "https://github.com/quant-sentiment-ai/claude-equity-research/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-04T05:18:43.000Z",
+      "updatedAt": "2026-12-06T13:37:40.000Z",
       "github": {
         "stars": 776,
         "forks": 93,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7498,7 +7708,7 @@
         "source": "github",
         "repo": "nyldn/claude-octopus",
         "path": "vendors/ui-ux-pro-max-skill",
-        "sha": "78e7fd6118ab41adafa8f0fe0d4e17db7d25d69a"
+        "sha": "63c63794c578a02cbd07a492adb9fd8bcadefc41"
       },
       "category": "design",
       "strict": true,
@@ -7528,11 +7738,11 @@
         "contributing": "https://github.com/nyldn/claude-octopus/blob/main/docs/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T11:53:33.000Z",
+      "updatedAt": "2026-12-08T13:25:53.000Z",
       "github": {
-        "stars": 4544,
+        "stars": 4555,
         "forks": 423,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7575,11 +7785,11 @@
         "contributing": "https://github.com/unbrowse-ai/unbrowse/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-05T02:26:42.000Z",
+      "updatedAt": "2026-12-08T07:02:43.000Z",
       "github": {
-        "stars": 963,
+        "stars": 967,
         "forks": 88,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7625,11 +7835,11 @@
         "contributing": "https://github.com/rehan-remade/universal-modder/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T06:26:13.000Z",
+      "updatedAt": "2026-12-08T12:26:03.000Z",
       "github": {
-        "stars": 10071,
+        "stars": 10104,
         "forks": 1147,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7681,9 +7891,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-30T18:38:27.000Z",
       "github": {
-        "stars": 3054,
-        "forks": 298,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 3164,
+        "forks": 311,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7697,7 +7907,7 @@
         "source": "github",
         "repo": "YeonwooSung/my-claude-code-mods",
         "path": "verify-board",
-        "sha": "fdcf4e2552e899b4184e21415620a391e2529e16"
+        "sha": "d01428f2e104f707bca5a4669729cd120a929b1b"
       },
       "category": "enhancement",
       "strict": true,
@@ -7714,11 +7924,11 @@
         "issues": "https://github.com/YeonwooSung/my-claude-code-mods/issues"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T11:08:42.000Z",
+      "updatedAt": "2026-12-07T06:06:10.000Z",
       "github": {
-        "stars": 772,
+        "stars": 770,
         "forks": 8,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7756,9 +7966,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-09T09:37:21.000Z",
       "github": {
-        "stars": 4505,
-        "forks": 178,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 4513,
+        "forks": 179,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7792,9 +8002,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-27T17:27:10.000Z",
       "github": {
-        "stars": 674,
-        "forks": 119,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 679,
+        "forks": 120,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7828,8 +8038,8 @@
       "updatedAt": "2026-12-03T12:12:27.000Z",
       "github": {
         "stars": 524,
-        "forks": 117,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "forks": 118,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7843,7 +8053,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin-codex",
-        "sha": "1b0e0456fdcdc717d4d8fdf2fbac3cdb66c1769d"
+        "sha": "bf74f08adfd9eab13d77f12616cfd6ebec57d628"
       },
       "category": "office",
       "strict": true,
@@ -7879,17 +8089,17 @@
         "contributing": "https://github.com/wenlan-app/wenlan/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T04:43:03.000Z",
+      "updatedAt": "2026-12-08T10:35:52.000Z",
       "github": {
         "stars": 502,
         "forks": 7,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
         "manifestPath": "plugin-codex/.codex-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wenlan-app/wenlan/1b0e0456fdcdc717d4d8fdf2fbac3cdb66c1769d/plugin-codex/assets/logo.svg"
+      "icon": "https://raw.githubusercontent.com/wenlan-app/wenlan/bf74f08adfd9eab13d77f12616cfd6ebec57d628/plugin-codex/assets/logo.svg"
     },
     {
       "name": "workflow",
@@ -7916,9 +8126,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T00:42:55.000Z",
       "github": {
-        "stars": 504,
-        "forks": 59,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 505,
+        "forks": 60,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
@@ -7932,7 +8142,7 @@
         "source": "github",
         "repo": "nirholas/XActions",
         "path": "plugins/xactions",
-        "sha": "25ded7cbf4a31c2ab1fc07364c0f383eb454fd17"
+        "sha": "3bd3c6bc954f80d18d25bbf3205c4882cade441d"
       },
       "category": "enhancement",
       "strict": true,
@@ -7958,11 +8168,11 @@
         "contributing": "https://github.com/nirholas/XActions/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T06:41:57.000Z",
+      "updatedAt": "2026-12-06T19:55:00.000Z",
       "github": {
-        "stars": 678,
-        "forks": 118,
-        "fetchedAt": "2026-12-06T12:00:01.911Z"
+        "stars": 680,
+        "forks": 117,
+        "fetchedAt": "2026-12-08T14:31:35.779Z"
       },
       "x-omnimind": {
         "sourceId": "community",
