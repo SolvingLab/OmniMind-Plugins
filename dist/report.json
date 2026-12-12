@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:42:19.434Z",
+  "generatedAt": "2026-12-12T18:21:21.869Z",
   "sources": {
     "anthropic": {
       "marketplace": "omnimind-ext-anthropic",
@@ -146,20 +146,19 @@
     },
     "community": {
       "marketplace": "omnimind-ext-community",
-      "inspected": 130,
+      "inspected": 128,
       "inspectedUnit": "repositories",
-      "candidates": 203,
+      "candidates": 201,
       "accepted": 183,
-      "dropped": 20,
-      "rejectedRepositories": 22,
+      "dropped": 18,
+      "rejectedRepositories": 21,
       "reasons": {
-        "duplicate_name_within_source": 20
+        "duplicate_name_within_source": 18
       },
       "repositoryReasons": {
         "aggregator_over_20": 4,
         "awesome_list": 3,
         "missing_license": 4,
-        "not_found": 1,
         "unsupported_manifest": 10
       },
       "searches": [
@@ -169,7 +168,7 @@
         },
         {
           "topic": "codex-plugin",
-          "repositories": 26
+          "repositories": 27
         },
         {
           "topic": "claude-plugin",
@@ -198,8 +197,8 @@
   },
   "totalSourceEntries": 617,
   "mergedEntries": 581,
-  "droppedPlugins": 41,
-  "rejectedRepositories": 34,
+  "droppedPlugins": 39,
+  "rejectedRepositories": 33,
   "duplicates": {
     "upstreamDeclaredNameCount": 27,
     "upstreamDeclaredNames": [
@@ -1598,7 +1597,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "claude-directory",
-        "sha": "5d23ea034ee6f4537800beb46cfde6907c7d463f"
+        "sha": "197422b016535dbb54def84ab527ae8261d4ff42"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1638,7 +1637,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "plugin",
-        "sha": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b"
+        "sha": "ab893657bfb100544d478895552490b9f8f52bcc"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1660,7 +1659,7 @@
         "source": "github",
         "repo": "chipfighter/context-attachment-manager",
         "path": "plugin",
-        "sha": "d9fab85fca48938a33814a6f14b5628358d974c3"
+        "sha": "811ba382bc315eca28ec843b86768ac1c1d3ed9a"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1773,15 +1772,6 @@
     {
       "id": "community",
       "scope": "repository",
-      "repo": "Lifecycle-Innovations-Limited/claude-ops",
-      "reason": "not_found",
-      "details": [
-        "not_found"
-      ]
-    },
-    {
-      "id": "community",
-      "scope": "repository",
       "repo": "matlab/matlab-agentic-toolkit",
       "reason": "unsupported_manifest",
       "details": [
@@ -1874,29 +1864,7 @@
         "source": "github",
         "repo": "lennney/stop-that-shit",
         "path": "codex-plugin",
-        "sha": "a9b7f17e210fc3735b091b141ab47a78d2569084"
-      },
-      "reason": "duplicate_name_within_source"
-    },
-    {
-      "id": "community",
-      "name": "the-architect",
-      "source": {
-        "source": "github",
-        "repo": "soyenriquerocha/the-architect",
-        "path": "",
-        "sha": "40b57bd3006f959ea9f395df8c1dc9ab5871b58e"
-      },
-      "reason": "duplicate_name_within_source"
-    },
-    {
-      "id": "community",
-      "name": "the-architect",
-      "source": {
-        "source": "github",
-        "repo": "soyenriquerocha/the-architect",
-        "path": "",
-        "sha": "40b57bd3006f959ea9f395df8c1dc9ab5871b58e"
+        "sha": "acbb267723452d3b0c94eb60784f3fa508403aed"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1967,7 +1935,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin",
-        "sha": "99eea59182a6cd1845bf2535eda5fcb1a42a9f83"
+        "sha": "64400c5cec71d9461abcba1ffd1c97489a07ff9f"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -2214,28 +2182,28 @@
         "office": 10,
         "coding": 63,
         "design": 22,
-        "data": 6,
+        "data": 7,
         "science": 5,
         "collaboration": 21,
-        "enhancement": 56
+        "enhancement": 55
       }
     },
     "mergedDistribution": {
       "office": 104,
       "coding": 253,
       "design": 52,
-      "data": 56,
+      "data": 57,
       "science": 14,
       "collaboration": 32,
-      "enhancement": 70
+      "enhancement": 69
     },
     "methods": {
       "upstream": 427,
-      "keywords": 165,
-      "fallback": 25
+      "keywords": 166,
+      "fallback": 24
     },
-    "fallbackCount": 25,
-    "mergedFallbackCount": 25,
+    "fallbackCount": 24,
+    "mergedFallbackCount": 24,
     "assignments": [
       {
         "id": "self-hosted",
@@ -8937,7 +8905,7 @@
           "source": "github",
           "repo": "Innei/artideck",
           "path": "",
-          "sha": "41ae146b4f6eb8b3cc40b3e6e9e13236537e94db"
+          "sha": "8180075f7acb6a2e5d96bfb9bb6646de3550b103"
         },
         "merged": true,
         "category": "office",
@@ -9084,7 +9052,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq",
-          "sha": "d252a8cdd5c18ac23b454366164f845110a2406f"
+          "sha": "e93f31d91e6e61faa256dd0f82d7c8dac013475c"
         },
         "merged": true,
         "category": "collaboration",
@@ -9135,7 +9103,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-custom-supervisor",
-          "sha": "d252a8cdd5c18ac23b454366164f845110a2406f"
+          "sha": "e93f31d91e6e61faa256dd0f82d7c8dac013475c"
         },
         "merged": true,
         "category": "collaboration",
@@ -9194,7 +9162,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-workspace",
-          "sha": "d252a8cdd5c18ac23b454366164f845110a2406f"
+          "sha": "e93f31d91e6e61faa256dd0f82d7c8dac013475c"
         },
         "merged": true,
         "category": "collaboration",
@@ -9532,7 +9500,7 @@
           "source": "github",
           "repo": "yuting0624/antigravity-for-claude-code",
           "path": "",
-          "sha": "401d65a9c2d80afec61b9eedba72cbbfaaead432"
+          "sha": "8c3f87845dc251bdf637d2724f031505796e8b07"
         },
         "merged": true,
         "category": "coding",
@@ -9974,7 +9942,7 @@
           "source": "github",
           "repo": "hyhmrright/brooks-lint",
           "path": "",
-          "sha": "4785c582127c704cba95c3fd58d3e98306ec0998"
+          "sha": "c343dd37e95edebaf740f4d98ad0ce0e13b616f9"
         },
         "merged": true,
         "category": "coding",
@@ -10247,7 +10215,7 @@
           "source": "github",
           "repo": "career-ops-hq/career-ops",
           "path": "",
-          "sha": "5d23ea034ee6f4537800beb46cfde6907c7d463f"
+          "sha": "197422b016535dbb54def84ab527ae8261d4ff42"
         },
         "merged": true,
         "category": "enhancement",
@@ -10373,7 +10341,7 @@
           "source": "github",
           "repo": "kenryu42/cc-safety-net",
           "path": "",
-          "sha": "02f8007344edf62bd464944c8c6bf746168b30bd"
+          "sha": "06a6639e3162486c4abd05656498d100262c3897"
         },
         "merged": true,
         "category": "enhancement",
@@ -10523,7 +10491,7 @@
           "source": "github",
           "repo": "SethGammon/Citadel",
           "path": "",
-          "sha": "3c317a0bf13f147efaa695db7c24117349119d07"
+          "sha": "cd0274b3f8eebf0c35966138fa1dbab8ae8ff3b9"
         },
         "merged": true,
         "category": "enhancement",
@@ -10574,7 +10542,7 @@
           "source": "github",
           "repo": "AgriciDaniel/claude-blog",
           "path": "",
-          "sha": "cb1e6b6006a902424e72820e25b5a5b37ab25825"
+          "sha": "3bb50bcca2e96dbee5dd8edcb7745df818fe4319"
         },
         "merged": true,
         "category": "science",
@@ -10755,7 +10723,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "",
-          "sha": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b"
+          "sha": "ab893657bfb100544d478895552490b9f8f52bcc"
         },
         "merged": true,
         "category": "coding",
@@ -11008,7 +10976,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "cowork",
-          "sha": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b"
+          "sha": "ab893657bfb100544d478895552490b9f8f52bcc"
         },
         "merged": true,
         "category": "enhancement",
@@ -11323,7 +11291,7 @@
           "source": "github",
           "repo": "chipfighter/context-attachment-manager",
           "path": "",
-          "sha": "d9fab85fca48938a33814a6f14b5628358d974c3"
+          "sha": "811ba382bc315eca28ec843b86768ac1c1d3ed9a"
         },
         "merged": true,
         "category": "enhancement",
@@ -11399,7 +11367,7 @@
           "source": "github",
           "repo": "artokun/comfyui-mcp",
           "path": "plugin",
-          "sha": "8cca55401fb2b217bddd2c43af3b0d25ed0d5323"
+          "sha": "11940686235eb0d282ca78648a5cb9294b229764"
         },
         "merged": true,
         "category": "coding",
@@ -11784,7 +11752,7 @@
           "source": "github",
           "repo": "shinpr/claude-code-workflows",
           "path": "dev-skills",
-          "sha": "afd922683c195fc29c367b3971d8426ad8cc5d51"
+          "sha": "4448ab19c7f1296bceb866066f515434b854f0fc"
         },
         "merged": true,
         "category": "coding",
@@ -11855,7 +11823,7 @@
           "source": "github",
           "repo": "shinpr/claude-code-workflows",
           "path": "dev-workflows",
-          "sha": "afd922683c195fc29c367b3971d8426ad8cc5d51"
+          "sha": "4448ab19c7f1296bceb866066f515434b854f0fc"
         },
         "merged": true,
         "category": "collaboration",
@@ -11924,7 +11892,7 @@
           "source": "github",
           "repo": "shinpr/claude-code-workflows",
           "path": "dev-workflows-frontend",
-          "sha": "afd922683c195fc29c367b3971d8426ad8cc5d51"
+          "sha": "4448ab19c7f1296bceb866066f515434b854f0fc"
         },
         "merged": true,
         "category": "coding",
@@ -12023,7 +11991,7 @@
           "source": "github",
           "repo": "shinpr/claude-code-workflows",
           "path": "dev-workflows-fullstack",
-          "sha": "afd922683c195fc29c367b3971d8426ad8cc5d51"
+          "sha": "4448ab19c7f1296bceb866066f515434b854f0fc"
         },
         "merged": true,
         "category": "coding",
@@ -12213,7 +12181,7 @@
           "source": "github",
           "repo": "google/elephant-goldfish-model",
           "path": "",
-          "sha": "68238d8db16af931b23c508c6d03bef6f8f16b07"
+          "sha": "0ea9ff6db731676878ede3385cf99a2e4fdf0c16"
         },
         "merged": true,
         "category": "office",
@@ -12479,7 +12447,7 @@
           "source": "github",
           "repo": "gmickel/flow-next",
           "path": "plugins/flow",
-          "sha": "e47f2b04bfa296d5743bd925b0700dc8185450f5"
+          "sha": "0dd3b0ac4a5a1c55891ebeb2c8be75a346ea5a86"
         },
         "merged": true,
         "category": "coding",
@@ -12520,7 +12488,7 @@
           "source": "github",
           "repo": "gmickel/flow-next",
           "path": "plugins/flow-next",
-          "sha": "e47f2b04bfa296d5743bd925b0700dc8185450f5"
+          "sha": "0dd3b0ac4a5a1c55891ebeb2c8be75a346ea5a86"
         },
         "merged": true,
         "category": "enhancement",
@@ -12619,7 +12587,7 @@
           "source": "github",
           "repo": "AThevon/genjutsu",
           "path": "",
-          "sha": "c3b9531583ae798fad773ce9a80fee417174a343"
+          "sha": "887575606c6165bf50a8947bd2d621e0d2b9d11e"
         },
         "merged": true,
         "category": "coding",
@@ -12822,7 +12790,7 @@
           "source": "github",
           "repo": "kitfunso/hippo-memory",
           "path": "extensions/claude-code-plugin",
-          "sha": "ee019938af2915158d867f4b005acebeed0476b0"
+          "sha": "717543c7295a366f63f332d5864e682f9be2148c"
         },
         "merged": true,
         "category": "enhancement",
@@ -13897,7 +13865,7 @@
           "source": "github",
           "repo": "Ikalus1988/MisakaNet",
           "path": "",
-          "sha": "8ce04d0f0f8af1b712f36f42cb9fd12c9144ff81"
+          "sha": "f856053e7ac60e34b09355f7a98ef77b157d175d"
         },
         "merged": true,
         "category": "enhancement",
@@ -14361,14 +14329,41 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "",
-          "sha": "39d7ef429f855fdad953046c0f47e2a83ed3d300"
+          "sha": "d4e69400ec307a580e76bcd59b96cde6811a93d1"
         },
         "merged": true,
-        "category": "enhancement",
-        "method": "fallback",
+        "category": "data",
+        "score": 1,
+        "matches": [
+          {
+            "keyword": "reporting",
+            "field": "description"
+          }
+        ],
+        "method": "keywords",
         "inputCategory": null,
-        "matches": [],
-        "reason": "No name or description keywords matched"
+        "candidates": [
+          {
+            "category": "data",
+            "score": 1,
+            "matches": [
+              {
+                "keyword": "reporting",
+                "field": "description"
+              }
+            ]
+          },
+          {
+            "category": "science",
+            "score": 1,
+            "matches": [
+              {
+                "keyword": "research",
+                "field": "description"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "community",
@@ -14436,7 +14431,7 @@
           "source": "github",
           "repo": "OpenOSINT/OpenOSINT",
           "path": "",
-          "sha": "11ecc14426307ef06f4cce70820fbba20293a7cf"
+          "sha": "63a07d582b8be42971d067684e548bd663c21486"
         },
         "merged": true,
         "category": "enhancement",
@@ -14988,7 +14983,7 @@
           "source": "github",
           "repo": "DietrichGebert/ponytail",
           "path": "",
-          "sha": "14f133a35df6c6e629faaec19135c0aa79d05665"
+          "sha": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
         },
         "merged": true,
         "category": "coding",
@@ -15342,7 +15337,7 @@
           "source": "github",
           "repo": "michael-denyer/pstack-claude",
           "path": "plugins/pstack",
-          "sha": "57e5f8db6fb5fa727f9f9d32a4dc56a385be22e4"
+          "sha": "3b19b39cf08c4767da2dc4e67a83db5becea3ccc"
         },
         "merged": true,
         "category": "coding",
@@ -16002,7 +15997,7 @@
           "source": "github",
           "repo": "sno-ai/sno-station-skills",
           "path": "",
-          "sha": "257764961a40e4c7cfd14379adcda2d03d189a07"
+          "sha": "9424bbe5b09fe291c233acf6ad01e45cac2e4422"
         },
         "merged": true,
         "category": "coding",
@@ -16055,7 +16050,7 @@
           "source": "github",
           "repo": "sno-ai/sno-station-skills",
           "path": "plugins/sno-station-standalone",
-          "sha": "257764961a40e4c7cfd14379adcda2d03d189a07"
+          "sha": "9424bbe5b09fe291c233acf6ad01e45cac2e4422"
         },
         "merged": true,
         "category": "coding",
@@ -16140,7 +16135,7 @@
           "source": "github",
           "repo": "Sunghwan0112/spritecast",
           "path": "",
-          "sha": "a1f170da387ac7e42f9b626c455682399b25c774"
+          "sha": "7f40a7e6bcf4b68ee58791a9bd5e30ba1115bdd3"
         },
         "merged": true,
         "category": "enhancement",
@@ -16217,7 +16212,7 @@
           "source": "github",
           "repo": "lennney/stop-that-shit",
           "path": "",
-          "sha": "a9b7f17e210fc3735b091b141ab47a78d2569084"
+          "sha": "acbb267723452d3b0c94eb60784f3fa508403aed"
         },
         "merged": true,
         "category": "coding",
@@ -16260,7 +16255,7 @@
           "source": "github",
           "repo": "danjdewhurst/story-skills",
           "path": "",
-          "sha": "8de43b6227a371dc1df3896932d29be8a285fa37"
+          "sha": "4003faa35ea01be3acf6594c561d00d748e84df0"
         },
         "merged": true,
         "category": "office",
@@ -16614,7 +16609,7 @@
           "source": "github",
           "repo": "zenbu-labs/terminal-browser",
           "path": "claude-code-plugin",
-          "sha": "d4ef7eb7fc9d05ac232299d1eafba1f30a29cfd3"
+          "sha": "d80c76b2b4703830e4d9f8ef3bb5dd0269390fa2"
         },
         "merged": true,
         "category": "enhancement",
@@ -16994,7 +16989,7 @@
           "source": "github",
           "repo": "quant-sentiment-ai/claude-equity-research",
           "path": "commands/trading-ideas",
-          "sha": "dab1eccf6c5e4178b36d9842264e849237beb059"
+          "sha": "93620cbe909b361332a45865b5a062348dc12f73"
         },
         "merged": true,
         "category": "science",
@@ -17027,7 +17022,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "vendors/ui-ux-pro-max-skill",
-          "sha": "39d7ef429f855fdad953046c0f47e2a83ed3d300"
+          "sha": "d4e69400ec307a580e76bcd59b96cde6811a93d1"
         },
         "merged": true,
         "category": "design",
@@ -17467,7 +17462,7 @@
           "source": "github",
           "repo": "wenlan-app/wenlan",
           "path": "plugin-codex",
-          "sha": "99eea59182a6cd1845bf2535eda5fcb1a42a9f83"
+          "sha": "64400c5cec71d9461abcba1ffd1c97489a07ff9f"
         },
         "merged": true,
         "category": "office",
@@ -17777,7 +17772,7 @@
     "Referenced website revision contains 9 external entries; requested 10. Missing entry requires a source; no placeholder was invented."
   ],
   "github": {
-    "requests": 250,
+    "requests": 249,
     "cacheHits": 506,
     "graphqlBatches": 61,
     "detailFallbacks": 0,
