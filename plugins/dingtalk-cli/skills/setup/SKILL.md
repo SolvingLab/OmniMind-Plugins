@@ -5,7 +5,7 @@ description: Check the pinned DingTalk Workspace CLI dws 1.0.64 and reuse or sta
 
 # 设置钉钉 dws（钉死 v1.0.64）
 
-这是原型「钉钉」的 functional_mapping，不是 Kimi 原包，也不是钉钉官方发布的 Omni 插件。没有 `dws mcp` 子命令。业务命令以 `../cli/SKILL.md` 和本机 `dws <product> --help` 为准。
+这是原型「钉钉」的 functional_mapping，不是 Kimi 原包，也不是钉钉官方发布的 SailX 插件。没有 `dws mcp` 子命令。业务命令以 `../cli/SKILL.md` 和本机 `dws <product> --help` 为准。
 
 上游 Z.ai setup 原文在 `provenance/skills/setup/SKILL.md`。原文的 shell 安装器指向 `main`，npm 备选是 `@latest`。本包装两者都不用。
 

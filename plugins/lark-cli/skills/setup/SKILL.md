@@ -5,7 +5,7 @@ description: Check the pinned Lark CLI 1.0.98, reuse an existing profile, or gui
 
 # 设置 Lark CLI（钉死 v1.0.98）
 
-这是原型「飞书」的 functional_mapping，不是 Kimi 原包，也不是飞书官方发布的 Omni 插件。没有 `lark-cli mcp` 子命令。业务命令以同目录 `../cli/SKILL.md` 和本机 `lark-cli <domain> --help` 为准。
+这是原型「飞书」的 functional_mapping，不是 Kimi 原包，也不是飞书官方发布的 SailX 插件。没有 `lark-cli mcp` 子命令。业务命令以同目录 `../cli/SKILL.md` 和本机 `lark-cli <domain> --help` 为准。
 
 上游 Z.ai setup 原文在 `provenance/skills/setup/SKILL.md`。原文使用 `npm install -g @larksuite/cli@latest`，本包装不采用 `@latest`。
 
