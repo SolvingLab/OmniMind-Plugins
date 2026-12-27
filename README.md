@@ -171,4 +171,4 @@ dist/report.json
 
 ## 许可证与范围
 
-聚合脚本使用 MIT License。插件内容始终受各自上游许可证约束。这里不镜像插件内容、不收录私有仓库、不修改 V2、SailX-Web 或 Euler。
+聚合脚本使用 MIT License。插件内容始终受各自上游许可证约束。这里不镜像插件内容、不收录私有仓库、不修改 SailX、SailX-Web 或其它产品仓库。
