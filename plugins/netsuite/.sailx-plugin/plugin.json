@@ -4,7 +4,7 @@
   "description": "连接 NetSuite ERP。用用户自己的 OAuth 2.0 客户端证书向账户专属 SuiteTalk REST 换取访问令牌，并读取 metadata-catalog。未配置时不发请求，不创建集成记录，不写 ERP。",
   "license": "Apache-2.0",
   "author": {
-    "name": "OmniMind catalog adapter"
+    "name": "SailX catalog adapter"
   },
   "homepage": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_1540391670.html",
   "keywords": [

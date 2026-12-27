@@ -1,6 +1,6 @@
 {
-  "name": "omnimind-ext-zcode",
-  "description": "OmniMind 公开插件目录：zcode",
+  "name": "sailx-ext-zcode",
+  "description": "SailX 公开插件目录：zcode",
   "plugins": [
     {
       "name": "alibaba-cloud-cli",
@@ -51,7 +51,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/alibaba-cloud-cli/.claude-plugin/plugin.json"
       },
@@ -106,7 +106,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/anet/.zcode-plugin/plugin.json"
       },
@@ -159,7 +159,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/autoresearch/.zcode-plugin/plugin.json"
       },
@@ -215,7 +215,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/blender/.claude-plugin/plugin.json"
       },
@@ -266,7 +266,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/cadcraft/.zcode-plugin/plugin.json"
       },
@@ -313,7 +313,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/cloudbase-skills/.claude-plugin/plugin.json"
       },
@@ -364,7 +364,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/deckcraft/.zcode-plugin/plugin.json"
       },
@@ -415,7 +415,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/designcraft/.zcode-plugin/plugin.json"
       },
@@ -470,7 +470,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/dingtalk-cli/.claude-plugin/plugin.json"
       },
@@ -515,7 +515,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/excalidraw/.zcode-plugin/plugin.json"
       },
@@ -574,7 +574,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/finance/.zcode-plugin/plugin.json"
       },
@@ -626,7 +626,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/finance-search/.zcode-plugin/plugin.json"
       },
@@ -677,7 +677,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/github/.claude-plugin/plugin.json"
       },
@@ -726,7 +726,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/gitlab/.claude-plugin/plugin.json"
       },
@@ -779,7 +779,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/godot/.zcode-plugin/plugin.json"
       },
@@ -830,7 +830,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/gridcraft/.zcode-plugin/plugin.json"
       },
@@ -883,7 +883,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/happyhorse-video/.zcode-plugin/plugin.json"
       },
@@ -934,7 +934,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/hexin/.zcode-plugin/plugin.json"
       },
@@ -993,7 +993,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/hi3d-3d/.zcode-plugin/plugin.json"
       },
@@ -1053,7 +1053,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/hyper3d-3d/.zcode-plugin/plugin.json"
       },
@@ -1108,7 +1108,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/hyper3d-rodin/.zcode-plugin/plugin.json"
       },
@@ -1160,7 +1160,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/image-generation/.zcode-plugin/plugin.json"
       },
@@ -1209,7 +1209,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/jev-decisions/.zcode-plugin/plugin.json"
       },
@@ -1254,7 +1254,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/jupyter-notebook/.zcode-plugin/plugin.json"
       },
@@ -1307,7 +1307,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/kicad/.zcode-plugin/plugin.json"
       },
@@ -1363,7 +1363,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/lark-cli/.claude-plugin/plugin.json"
       },
@@ -1414,7 +1414,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/libtv-cli/.claude-plugin/plugin.json"
       },
@@ -1476,7 +1476,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/meshy-3d/.zcode-plugin/plugin.json"
       },
@@ -1528,7 +1528,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/mimosa/.claude-plugin/plugin.json"
       },
@@ -1586,7 +1586,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/obsidian/.claude-plugin/plugin.json"
       },
@@ -1637,7 +1637,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/pdfcraft/.zcode-plugin/plugin.json"
       },
@@ -1688,7 +1688,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/photocraft/.zcode-plugin/plugin.json"
       },
@@ -1742,7 +1742,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/rfauto/.zcode-plugin/plugin.json"
       },
@@ -1795,7 +1795,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/ruic-card/.zcode-plugin/plugin.json"
       },
@@ -1848,7 +1848,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/sec-search/.zcode-plugin/plugin.json"
       },
@@ -1899,7 +1899,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/soundcraft/.zcode-plugin/plugin.json"
       },
@@ -1952,7 +1952,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/tencent-meeting-cli/.claude-plugin/plugin.json"
       },
@@ -2003,7 +2003,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/tianyancha/.zcode-plugin/plugin.json"
       },
@@ -2066,7 +2066,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/tripo-3d/.claude-plugin/plugin.json"
       },
@@ -2111,7 +2111,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/typst-workbench/.zcode-plugin/plugin.json"
       },
@@ -2157,7 +2157,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/unity/.zcode-plugin/plugin.json"
       },
@@ -2204,7 +2204,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/unreal-engine/.zcode-plugin/plugin.json"
       },
@@ -2255,7 +2255,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/vectorcraft/.zcode-plugin/plugin.json"
       },
@@ -2308,7 +2308,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/video-agent-kit/.claude-plugin/plugin.json"
       },
@@ -2360,7 +2360,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/video-generation/.zcode-plugin/plugin.json"
       },
@@ -2416,7 +2416,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/wecom-cli/.claude-plugin/plugin.json"
       },
@@ -2467,7 +2467,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/wind/.zcode-plugin/plugin.json"
       },
@@ -2518,7 +2518,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "external_plugins/wordcraft/.zcode-plugin/plugin.json"
       },
@@ -2558,7 +2558,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/zcode-mcp-app-dev/.zcode-plugin/plugin.json"
       },
@@ -2603,7 +2603,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "zcode",
         "manifestPath": "plugins/zotero/.zcode-plugin/plugin.json"
       },

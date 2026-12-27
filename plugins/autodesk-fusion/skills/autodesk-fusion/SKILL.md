@@ -28,7 +28,7 @@ http://127.0.0.1:8765/mcp
 ```text
 python scripts/launch.py probe
 python scripts/launch.py call get_viewport
-python scripts/launch.py call execute_python --allow-cad-write --args "{\"code\":\"...\",\"persistent\":false,\"session_id\":\"omnimind\"}"
+python scripts/launch.py call execute_python --allow-cad-write --args "{\"code\":\"...\",\"persistent\":false,\"session_id\":\"sailx\"}"
 ```
 
 URL 来自 `--url` 或环境变量 `FUSION_MCP_URL`。两者都空时退出码 2，打印 `setup_required`，不打开套接字。

@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   scan:
-    if: github.repository == 'SolvingLab/OmniMind-Plugins'
+    if: github.repository == 'SolvingLab/SailX-Plugins'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

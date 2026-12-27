@@ -27,7 +27,7 @@ MODEL_ID = "eleven_text_to_sound_v2"
 ENV_KEY = "ELEVENLABS_API_KEY"
 STABLE_ID = "proto:market:音频生成"
 MAX_AUDIO_BYTES = 25 * 1024 * 1024
-USER_AGENT = "omnimind-audio-generation/0.1.0"
+USER_AGENT = "sailx-audio-generation/0.1.0"
 
 Transport = Callable[[dict, str], tuple[int, str, bytes]]
 

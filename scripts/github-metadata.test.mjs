@@ -19,12 +19,12 @@ function plugin(path = 'plugins/demo') {
     source: source(path),
     category: 'coding',
     strict: true,
-    'x-omnimind': { sourceId: 'community', manifestPath: 'plugins/demo/.claude-plugin/plugin.json' },
+    'x-sailx': { sourceId: 'community', manifestPath: 'plugins/demo/.claude-plugin/plugin.json' },
   };
 }
 
 function market(plugins) {
-  return { name: 'omnimind-ext', plugins };
+  return { name: 'sailx-ext', plugins };
 }
 
 const metaFixture = {
@@ -108,8 +108,8 @@ test('catalog attachment prefers an explicit https homepage and keeps extension 
     meta: new Map([['acme/plugin', metaFixture]]),
   });
   assert.equal(record.plugin.links.docs, 'https://docs.example/guide');
-  assert.equal(record.plugin['x-omnimind'].sourceId, 'community');
-  assert.equal(Object.keys(record.plugin).at(-1), 'x-omnimind');
+  assert.equal(record.plugin['x-sailx'].sourceId, 'community');
+  assert.equal(Object.keys(record.plugin).at(-1), 'x-sailx');
 });
 
 test('no client still emits repository links and does not throw or write zero', () => {
@@ -392,7 +392,7 @@ function catalogPlugin(name, repo) {
     category: 'coding',
     strict: true,
     source: { source: 'github', repo, path: '', sha: SHA },
-    'x-omnimind': { sourceId: 'anthropic', manifestPath: '.claude-plugin/plugin.json' },
+    'x-sailx': { sourceId: 'anthropic', manifestPath: '.claude-plugin/plugin.json' },
   };
 }
 
@@ -527,7 +527,7 @@ test('partial detail errors warn once per repository without tokens or query URL
       assert.equal(/https?:\/\//i.test(warning), false);
     }
     const { mergeReportWarnings } = await import('./build.mjs');
-    const merged = mergeReportWarnings(['Featured plugin not found in built catalogs: demo@omnimind-ext-anthropic'], client);
+    const merged = mergeReportWarnings(['Featured plugin not found in built catalogs: demo@sailx-ext-anthropic'], client);
     assert.equal(merged.filter(warning => warning.includes('optional GitHub detail metadata partial')).length, 2);
   } finally {
     console.warn = originalWarn;

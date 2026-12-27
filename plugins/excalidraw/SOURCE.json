@@ -20,5 +20,5 @@
     "sourcePath": "assets/excalidraw/icon.png",
     "note": "Official plugin logo blob from the pinned commit. Not an account avatar. plugins/excalidraw has no logo file."
   },
-  "thinEntry": "Host args use existing OMNIMIND_PLUGIN_ROOT. Env maps existing host vars onto ZCODE_* names the server already reads. Original .zcode-plugin/plugin.json bytes are unchanged. No new server."
+  "thinEntry": "Host args use existing SAILX_PLUGIN_ROOT. Env maps existing host vars onto ZCODE_* names the server already reads. Original .zcode-plugin/plugin.json bytes are unchanged. No new server."
 }

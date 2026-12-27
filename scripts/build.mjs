@@ -16,7 +16,7 @@ import { validateMarketplace } from './validate-v2.mjs';
 
 export const SOURCE_ORDER = ['self-hosted', 'anthropic', 'openai', 'zcode', 'solvinglab', 'community'];
 const SCIENCE_NAMES = new Set(['ambertools', 'chembl', 'chembl-database', 'gromacs', 'materials-project', 'ncbi-blast', 'ncbi-blast-biopython', 'openbabel', 'oqmd', 'pdb', 'pdb-database', 'pubchem', 'pubchem-database', 'pubmed', 'pubmed-pmc-paper-lookup', 'scientific-database-lookup', 'uniprot', 'uniprot-database']);
-export const marketplaceName = id => `omnimind-ext-${id}`;
+export const marketplaceName = id => `sailx-ext-${id}`;
 
 export async function loadFeatured(file = resolve(ROOT, 'data/featured.yml')) {
   const entries = yaml.load(await readFile(file, 'utf8'));
@@ -100,7 +100,7 @@ export function createListing(record, loaded, mapping) {
     if (d && nonEmpty(d.name)) return [d.marketplace ? `${d.name}@${d.marketplace}` : d.name];
     return [];
   });
-  plugin['x-omnimind'] = { sourceId: id, manifestPath,
+  plugin['x-sailx'] = { sourceId: id, manifestPath,
     ...(entry.name && entry.name !== name ? { upstreamName: entry.name } : {}),
     ...(record.submission ? { submission: record.submission } : {}) };
   return { ...record, ...loaded, plugin, classification };
@@ -236,7 +236,7 @@ export async function retainPreviousEntries(client, catalogReuse, { state, now =
   for (const id of SOURCE_ORDER) {
     const previous = previousById.get(id) ?? { plugins: [] };
     if (id === 'self-hosted') continue;
-    if (id === 'solvinglab' || id === 'community') previous.plugins = previous.plugins.filter(p => p.source?.repo?.toLowerCase() !== 'solvinglab/omnimind-plugins');
+    if (id === 'solvinglab' || id === 'community') previous.plugins = previous.plugins.filter(p => p.source?.repo?.toLowerCase() !== 'solvinglab/sailx-plugins');
     if (catalogReuse.has(id)) {
       const { kept, dropped: removed } = selectCatalogFallbackPlugins(previous.plugins, { metaByRepo, decayEntries, sourceId: id, now });
       account(catalogReuse.get(id));
@@ -281,19 +281,19 @@ export function mergeMarkets(markets) {
   for (const id of SOURCE_ORDER) {
     markets[id].plugins = markets[id].plugins.filter(plugin => !SCIENCE_NAMES.has(plugin.name.toLowerCase()));
     for (const plugin of markets[id].plugins) {
-      if (plugin['x-omnimind']?.alternates) plugin['x-omnimind'].alternates = plugin['x-omnimind'].alternates.filter(a => !SCIENCE_NAMES.has(a.name?.toLowerCase()));
+      if (plugin['x-sailx']?.alternates) plugin['x-sailx'].alternates = plugin['x-sailx'].alternates.filter(a => !SCIENCE_NAMES.has(a.name?.toLowerCase()));
       if (!kept.has(plugin.name)) kept.set(plugin.name, { id, plugin: structuredClone(plugin) });
       else {
         const winner = kept.get(plugin.name);
         const alternate = { name: plugin.name, marketplace: marketplaceName(id), source: plugin.source };
-        (winner.plugin['x-omnimind'].alternates ??= []).push(alternate);
+        (winner.plugin['x-sailx'].alternates ??= []).push(alternate);
         if (!duplicates.has(plugin.name)) duplicates.set(plugin.name, { name: plugin.name, winner: marketplaceName(winner.id), keptSource: winner.plugin.source, alternates: [] });
         duplicates.get(plugin.name).alternates.push(alternate);
       }
     }
   }
   return {
-    market: { name: 'omnimind-ext', description: 'OmniMind 公开插件合并目录；同名按 self-hosted > anthropic > openai > zcode > solvinglab > community 保留', plugins: [...kept.values()].map(v => v.plugin).sort((a, b) => a.name.localeCompare(b.name, 'en')) },
+    market: { name: 'sailx-ext', description: 'SailX 公开插件合并目录；同名按 self-hosted > anthropic > openai > zcode > solvinglab > community 保留', plugins: [...kept.values()].map(v => v.plugin).sort((a, b) => a.name.localeCompare(b.name, 'en')) },
     duplicates: [...duplicates.values()].sort((a, b) => a.name.localeCompare(b.name, 'en')),
   };
 }
@@ -411,7 +411,7 @@ export async function build({ client = new GitHub(), now = new Date() } = {}) {
   const fallback = await retainPreviousEntries(client, catalogReuse, { state: decay.state, now, mapping });
   for (const record of fallback.records) recordAcceptedEntry(selected, seen, record);
   rejected.push(...fallback.dropped);
-  const markets = Object.fromEntries(SOURCE_ORDER.map(id => [id, { name: marketplaceName(id), description: `OmniMind 公开插件目录：${id}`, plugins: selected.filter(r => r.id === id).map(r => r.plugin) }]));
+  const markets = Object.fromEntries(SOURCE_ORDER.map(id => [id, { name: marketplaceName(id), description: `SailX 公开插件目录：${id}`, plugins: selected.filter(r => r.id === id).map(r => r.plugin) }]));
   rejected = rejected.filter(item => !(item.reason === 'metadata_unavailable' && item.repo && fallback.reused.has(item.repo.toLowerCase())));
   for (const market of Object.values(markets)) market.plugins = market.plugins.filter(plugin => !SCIENCE_NAMES.has(plugin.name.toLowerCase()));
   const warnings = mergeReportWarnings(applyFeatured(markets, featured), client);
@@ -426,7 +426,7 @@ export async function build({ client = new GitHub(), now = new Date() } = {}) {
   if (external.items.length !== external.provenance.expectedCount) warnings.push(`Referenced website revision contains ${external.items.length} external entries; requested ${external.provenance.expectedCount}. Missing entry requires a source; no placeholder was invented.`);
   const discardedPlugins = rejected.filter(x => x.scope !== 'repository');
   const rejectedRepositories = rejected.filter(x => x.scope === 'repository');
-  const mergedKeys = new Set(merged.market.plugins.map(plugin => `${plugin['x-omnimind'].sourceId}:${sourceKey(plugin.source)}:${plugin.name}`));
+  const mergedKeys = new Set(merged.market.plugins.map(plugin => `${plugin['x-sailx'].sourceId}:${sourceKey(plugin.source)}:${plugin.name}`));
   const assignments = selected.map(record => ({ id: record.id, name: record.plugin.name, source: record.source,
     merged: mergedKeys.has(`${record.id}:${sourceKey(record.source)}:${record.plugin.name}`), ...record.classification }));
   const report = {

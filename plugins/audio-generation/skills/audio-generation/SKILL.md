@@ -14,7 +14,7 @@ description: 根据文字描述生成音频。调用已固定的 ElevenLabs soun
 优先调用本包 MCP 工具 `generate_audio`。MCP 未启动时，运行：
 
 ```bash
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/generate_audio.py --text "<声音描述>" --output "<用户指定的音频文件>"
+python ${SAILX_PLUGIN_ROOT}/scripts/generate_audio.py --text "<声音描述>" --output "<用户指定的音频文件>"
 ```
 
 不要把 API key 放进参数、聊天或命令回显。只从环境变量 `ELEVENLABS_API_KEY` 或插件敏感配置 `api_key` 读取。
@@ -34,7 +34,7 @@ stdout 是一条 JSON。`status` 为 `success` 且 `ok` 为 true 时，`outputPa
 配置检查不会生成音频：
 
 ```bash
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/generate_audio.py --check-config
+python ${SAILX_PLUGIN_ROOT}/scripts/generate_audio.py --check-config
 ```
 
 `configured: true` 只说明 key 已设置，不是函数通过。

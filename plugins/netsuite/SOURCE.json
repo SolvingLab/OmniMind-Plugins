@@ -7,7 +7,7 @@
   "kimiOrigin": false,
   "oraclePublishedPlugin": false,
   "notOtherErp": true,
-  "adapterAuthor": "OmniMind catalog adapter",
+  "adapterAuthor": "SailX catalog adapter",
   "wrapperVersion": "0.1.0",
   "entrypoint": "node scripts/launch.mjs connect",
   "implemented": ["connect"],

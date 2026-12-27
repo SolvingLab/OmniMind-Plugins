@@ -11,7 +11,7 @@ description: Use the pinned community Inkscape stdio server at commit 15fb592. F
 
 ## 启动命令
 
-宿主读 `.mcp.json`，同名时以 `.omnimind-plugin/plugin.json` 的 `mcpServers` 为准。命令是：
+宿主读 `.mcp.json`，同名时以 `.sailx-plugin/plugin.json` 的 `mcpServers` 为准。命令是：
 
 ```text
 uvx --python 3.12 --from git+https://github.com/jjjsood/inkscape-mcp-server.git@15fb592dd392f3b8bf1f99389113cf94704e13e4 inkscape-mcp

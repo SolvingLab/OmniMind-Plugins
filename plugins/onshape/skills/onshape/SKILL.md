@@ -7,7 +7,7 @@ description: Onshape 云端 CAD。用用户自己的 API key 创建文档、零�
 
 原型行是「Onshape」，描述保持「Onshape 云端 CAD」。本目录是本地适配，不是 Onshape 或 PTC 发布的插件，也不是 lab-hardware-cad。
 
-上游：https://github.com/onshape-public/apikey ，commit `52b6af963bc9a5c75859c93ff414914d4664941d`。MIT 正文在本包 `LICENSE`，版权人是 PTC Inc.。适配作者是 OmniMind catalog adapter。本包没有官方图标；市场行继续用原型方块图标。
+上游：https://github.com/onshape-public/apikey ，commit `52b6af963bc9a5c75859c93ff414914d4664941d`。MIT 正文在本包 `LICENSE`，版权人是 PTC Inc.。适配作者是 SailX catalog adapter。本包没有官方图标；市场行继续用原型方块图标。
 
 ## 启动
 
@@ -22,9 +22,9 @@ description: Onshape 云端 CAD。用用户自己的 API key 创建文档、零�
 只读示例需要 OAuth2Read。创建、导入和特征编辑需要相应的写权限。成功时退出码为 0。非成功状态只打印状态码，退出码为 1。缺配置时退出码为 2，不发请求。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py documents --limit 1
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py mass-by-material --document <documentId> --workspace <workspaceId> --element <elementId>
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py export-stl --document <documentId> --workspace <workspaceId> --element <elementId>
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py documents --limit 1
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py mass-by-material --document <documentId> --workspace <workspaceId> --element <elementId>
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py export-stl --document <documentId> --workspace <workspaceId> --element <elementId>
 ```
 
 `documents` 对应 `Node/getDocuments.js` 的 `GET /api/documents`。允许的查询字段只有 `query`、`filter`、`owner`、`ownerType`、`sortColumn`、`sortOrder`、`offset`、`limit`。这个命令不跟随 307。
@@ -38,16 +38,16 @@ python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py export-stl --document <document
 当前官方契约是 2026-10-15 读取的 Onshape REST API OpenAPI `1.222.90730-c8d74e607a47`，服务器 `https://cad.onshape.com/api/v17`。建模命令走 `/api/v17`。不要自己拼别的路径。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py create-document --name "Bracket"
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py create-part-studio --document <documentId> --workspace <workspaceId> --name "Studio"
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py create-assembly --document <documentId> --workspace <workspaceId> --name "Assembly"
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py get-features --document <documentId> --workspace <workspaceId> --element <elementId>
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py add-feature --document <documentId> --workspace <workspaceId> --element <elementId> --body-file feature.json
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py update-feature --document <documentId> --workspace <workspaceId> --element <elementId> --feature <featureId> --body-file feature.json
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py import-file --document <documentId> --workspace <workspaceId> --file part.step --mime application/step --format STEP
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py upload-blob --document <documentId> --workspace <workspaceId> --file note.txt --mime text/plain
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py export-translation --document <documentId> --workspace <workspaceId> --element <elementId> --format STEP
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py specify-delete --document <documentId> --workspace <workspaceId> --element <elementId>
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py create-document --name "Bracket"
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py create-part-studio --document <documentId> --workspace <workspaceId> --name "Studio"
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py create-assembly --document <documentId> --workspace <workspaceId> --name "Assembly"
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py get-features --document <documentId> --workspace <workspaceId> --element <elementId>
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py add-feature --document <documentId> --workspace <workspaceId> --element <elementId> --body-file feature.json
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py update-feature --document <documentId> --workspace <workspaceId> --element <elementId> --feature <featureId> --body-file feature.json
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py import-file --document <documentId> --workspace <workspaceId> --file part.step --mime application/step --format STEP
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py upload-blob --document <documentId> --workspace <workspaceId> --file note.txt --mime text/plain
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py export-translation --document <documentId> --workspace <workspaceId> --element <elementId> --format STEP
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py specify-delete --document <documentId> --workspace <workspaceId> --element <elementId>
 ```
 
 `create-document` 对应 OpenAPI `createDocument`，也对应固定示例 `Client.new_document` 的字段 `name`、`isPublic`。未加 `--public` 时发送 `isPublic: false`。`--owner-type` 只接受示例写明的 0、1、2。

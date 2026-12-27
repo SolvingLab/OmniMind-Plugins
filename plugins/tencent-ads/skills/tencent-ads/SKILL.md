@@ -26,7 +26,7 @@ description: 调用腾讯广告 Marketing API v3.0 做智能投放读写。未�
 未配置时：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py status
+python ${SAILX_PLUGIN_ROOT}/scripts/tencent_ads.py status
 ```
 
 退出码 2，JSON `state` 为 `setup_required`，`available` 为 false。这不是已投放，也不是已连接账户。
@@ -54,13 +54,13 @@ v3 SDK `pkg/ads/v3/tencentadsV3.go` 在 Init 时把 host 设为 `api.e.qq.com`�
 查看钉选目标，不访问网络：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py goals
+python ${SAILX_PLUGIN_ROOT}/scripts/tencent_ads.py goals
 ```
 
 读取当前账户的营销单元。只有用户已经配置 token 和 account_id，并且明确要求查看投放时才运行：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-get
+python ${SAILX_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-get
 ```
 
 退出码 0 表示官方 JSON 的 `code` 为 0。`code` 非 0 时退出码 3，不要说投放已成功。
@@ -68,8 +68,8 @@ python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-get
 创建或更新必须同时有 `--body` 和 `--execute`，并且用户明确要求创建或修改这一条投放。没有 `--execute` 时退出码 2，`networkCalled` 为 false，不会创建广告。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-add --body body.json --execute
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-update --body body.json --execute
+python ${SAILX_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-add --body body.json --execute
+python ${SAILX_PLUGIN_ROOT}/scripts/tencent_ads.py adgroups-update --body body.json --execute
 ```
 
 不要运行删除。本包没有删除命令。

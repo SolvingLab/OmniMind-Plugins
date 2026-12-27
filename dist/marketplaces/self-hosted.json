@@ -1,12 +1,12 @@
 {
-  "name": "omnimind-ext-self-hosted",
-  "description": "OmniMind 公开插件目录：self-hosted",
+  "name": "sailx-ext-self-hosted",
+  "description": "SailX 公开插件目录：self-hosted",
   "plugins": [
     {
       "name": "audio-generation",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/audio-generation",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -17,7 +17,7 @@
       "displayName": "音频生成",
       "homepage": "https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert",
       "author": {
-        "name": "OmniMind"
+        "name": "SailX"
       },
       "displayName_i18n": {
         "en": "Audio Generation",
@@ -36,12 +36,12 @@
         "not-suno",
         "not-tts"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -50,17 +50,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/audio-generation/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/audio-generation/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/audio-generation/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/audio-generation/assets/icon.svg"
     },
     {
       "name": "autodesk-fusion",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/autodesk-fusion",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -82,12 +82,12 @@
         "en": "Drive a local Autodesk Fusion through the community AutodeskFusionMCP v1.6.0 add-in you started yourself; no connection, no install and no design writes until you configure it.",
         "zh-CN": "社区 MCP 操作本机 Fusion。连接用户已在本机 Autodesk Fusion 里启动的 AutodeskFusionMCP v1.6.0。未配置时不连接，不安装 Fusion，不写设计。"
       },
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/frankhommers/autodesk-fusion-mcp",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -96,17 +96,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/autodesk-fusion/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/autodesk-fusion/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/autodesk-fusion/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/autodesk-fusion/assets/icon.png"
     },
     {
       "name": "baidu-netdisk",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/baidu-netdisk",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -117,7 +117,7 @@
       "displayName": "百度网盘",
       "homepage": "https://pan.baidu.com/union/doc/",
       "author": {
-        "name": "OmniMind"
+        "name": "SailX"
       },
       "displayName_i18n": {
         "en": "Baidu Netdisk",
@@ -134,12 +134,12 @@
         "not-google-drive",
         "not-wps"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://pan.baidu.com/union/doc/",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -148,9 +148,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/baidu-netdisk/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/baidu-netdisk/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -158,7 +158,7 @@
       "name": "context7",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/context7",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -167,7 +167,7 @@
       "description": "查询最新文档的 Upstash Context7 MCP 服务，匿名连接 https://mcp.context7.com/mcp；去掉了会返回认证错误的 Claude Code 查询参数。",
       "version": "0.1.0",
       "displayName": "Context7",
-      "homepage": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "homepage": "https://github.com/SolvingLab/SailX-Plugins",
       "author": {
         "name": "Upstash"
       },
@@ -179,12 +179,12 @@
         "en": "Upstash Context7 MCP server for up-to-date documentation lookup. Connects anonymously to https://mcp.context7.com/mcp; the Claude Code client query is omitted because that URL returns authentication required.",
         "zh-CN": "查询最新文档的 Upstash Context7 MCP 服务，匿名连接 https://mcp.context7.com/mcp；去掉了会返回认证错误的 Claude Code 查询参数。"
       },
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
-        "docs": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/README.md",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "docs": "https://github.com/SolvingLab/SailX-Plugins/blob/main/README.md",
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -193,9 +193,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/context7/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/context7/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -203,7 +203,7 @@
       "name": "dingtalk-cli",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/dingtalk-cli",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -229,12 +229,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli/releases/tag/v1.0.64",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -243,9 +243,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/dingtalk-cli/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/dingtalk-cli/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -253,7 +253,7 @@
       "name": "docker",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/docker",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -280,12 +280,12 @@
         "not-kimi",
         "not-docker-inc"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/ckreiling/mcp-server-docker/tree/57a7df208fdc2362505835f670e53c66f3717c48",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -294,17 +294,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/docker/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/docker/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/docker/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/docker/assets/icon.svg"
     },
     {
       "name": "excalidraw",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/excalidraw",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -313,7 +313,7 @@
       "description": "让 Agent 生成图形，在对话侧栏用 Excalidraw 编辑、引用选区、继续修改并导出。",
       "version": "0.2.2",
       "displayName": "可交互架构图",
-      "homepage": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "homepage": "https://github.com/SolvingLab/SailX-Plugins",
       "author": {
         "name": "ZCode"
       },
@@ -325,12 +325,12 @@
         "en": "Let the agent draw diagrams, then edit them in an Excalidraw side panel: reference a selection, keep iterating, and export.",
         "zh-CN": "让 Agent 生成图形，在对话侧栏用 Excalidraw 编辑、引用选区、继续修改并导出。"
       },
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
-        "docs": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/README.md",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "docs": "https://github.com/SolvingLab/SailX-Plugins/blob/main/README.md",
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -339,17 +339,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/excalidraw/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/excalidraw/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/excalidraw/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/excalidraw/assets/icon.png"
     },
     {
       "name": "freecad",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/freecad",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -375,12 +375,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/neka-nat/freecad-mcp/tree/78bf0230a03324b56c9a0b7f55150fb5be2a0d42",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -389,9 +389,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/freecad/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/freecad/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -399,7 +399,7 @@
       "name": "himalaya",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/himalaya",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -426,12 +426,12 @@
         "not-kimi",
         "not-gmail"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/pimalaya/himalaya/tree/5b12b2a8c2c253b98f15c46610ad74cba2a182bc",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -440,9 +440,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/himalaya/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/himalaya/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -450,7 +450,7 @@
       "name": "inkscape",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/inkscape",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -477,12 +477,12 @@
         "not-kimi",
         "not-official-inkscape"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/jjjsood/inkscape-mcp-server/tree/15fb592dd392f3b8bf1f99389113cf94704e13e4",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -491,9 +491,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/inkscape/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/inkscape/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -501,7 +501,7 @@
       "name": "kicad",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/kicad",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -527,12 +527,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/ProductOfAmerica/mcp-server-kicad/tree/511a50d6bf6f1a0df1b2c965443efa674d2fe618",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -541,9 +541,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/kicad/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/kicad/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -551,7 +551,7 @@
       "name": "lark-cli",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/lark-cli",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -578,12 +578,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/larksuite/cli/releases/tag/v1.0.98",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -592,9 +592,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/lark-cli/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/lark-cli/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -602,7 +602,7 @@
       "name": "latex",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/latex",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -628,12 +628,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/elias-ramzi/WebLatexMCP",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -642,17 +642,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/latex/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/latex/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/latex/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/latex/assets/icon.svg"
     },
     {
       "name": "meeting-minutes-trace",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/meeting-minutes-trace",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -663,7 +663,7 @@
       "displayName": "会议纪要转写",
       "homepage": "https://www.assemblyai.com/docs/speech-understanding/summarization",
       "author": {
-        "name": "OmniMind"
+        "name": "SailX"
       },
       "displayName_i18n": {
         "en": "Meeting Minutes Trace",
@@ -681,12 +681,12 @@
         "not-tencent-meeting",
         "not-lark"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://www.assemblyai.com/docs/speech-understanding/summarization",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -695,9 +695,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/meeting-minutes-trace/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/meeting-minutes-trace/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -705,7 +705,7 @@
       "name": "moka",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/moka",
         "sha": "49bab132bac07879aa1a60e3454dd0b4fb9167fb"
       },
@@ -716,7 +716,7 @@
       "displayName": "Moka",
       "homepage": "https://open.mokahr.com/",
       "author": {
-        "name": "OmniMind"
+        "name": "SailX"
       },
       "displayName_i18n": {
         "en": "Moka",
@@ -732,12 +732,12 @@
         "workflow",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://open.mokahr.com/",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -746,17 +746,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/moka/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/moka/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/49bab132bac07879aa1a60e3454dd0b4fb9167fb/plugins/moka/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/49bab132bac07879aa1a60e3454dd0b4fb9167fb/plugins/moka/assets/icon.png"
     },
     {
       "name": "netsuite",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/netsuite",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -767,7 +767,7 @@
       "displayName": "NetSuite",
       "homepage": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_1540391670.html",
       "author": {
-        "name": "OmniMind catalog adapter"
+        "name": "SailX catalog adapter"
       },
       "displayName_i18n": {
         "en": "NetSuite",
@@ -783,12 +783,12 @@
         "not-oracle-published",
         "not-other-erp"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/chapter_1540391670.html",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -797,9 +797,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/netsuite/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/netsuite/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -807,7 +807,7 @@
       "name": "onshape",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/onshape",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -818,7 +818,7 @@
       "displayName": "Onshape",
       "homepage": "https://github.com/onshape-public/apikey/tree/52b6af963bc9a5c75859c93ff414914d4664941d",
       "author": {
-        "name": "OmniMind catalog adapter"
+        "name": "SailX catalog adapter"
       },
       "displayName_i18n": {
         "en": "Onshape",
@@ -834,12 +834,12 @@
         "not-ptc-published",
         "not-lab-hardware-cad"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/onshape-public/apikey/tree/52b6af963bc9a5c75859c93ff414914d4664941d",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -848,9 +848,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/onshape/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/onshape/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -858,7 +858,7 @@
       "name": "postgresql",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/postgresql",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -885,12 +885,12 @@
         "not-kimi",
         "not-neon"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/crystaldba/postgres-mcp/tree/15c8e33353546148acc2d8bd784551cf3905d1e2",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -899,17 +899,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/postgresql/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/postgresql/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/postgresql/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/postgresql/assets/icon.svg"
     },
     {
       "name": "rhino",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/rhino",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -936,12 +936,12 @@
         "not-kimi",
         "not-official-mcneel"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/EaseHee/rhino-mcp/tree/3e10efb9963be36ee1209f8f9ebd2cc6efcfcc46",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -950,17 +950,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/rhino/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/rhino/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/rhino/assets/icon.png"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/rhino/assets/icon.png"
     },
     {
       "name": "roblox-studio",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/roblox-studio",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -986,12 +986,12 @@
         "official-builtin",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/Roblox/creator-docs/blob/031b2f91d3d47274c255f3ed5691c29f792c181d/content/en-us/studio/mcp.md",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -1000,17 +1000,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/roblox-studio/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/roblox-studio/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/roblox-studio/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/roblox-studio/assets/icon.svg"
     },
     {
       "name": "rscript",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/rscript",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -1038,12 +1038,12 @@
         "not-kimi",
         "not-official-r"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/posit-dev/mcp-repl/tree/0c4fd352aff1f61273d048aa90d877897ce73315",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -1052,9 +1052,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/rscript/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/rscript/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -1062,7 +1062,7 @@
       "name": "ssh-remote-ops",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/ssh-remote-ops",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -1088,12 +1088,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/classfang/ssh-mcp-server",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -1102,17 +1102,17 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/ssh-remote-ops/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/ssh-remote-ops/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/ssh-remote-ops/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/ssh-remote-ops/assets/icon.svg"
     },
     {
       "name": "tencent-ads",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/tencent-ads",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -1140,12 +1140,12 @@
         "smart-delivery",
         "not-tiktok"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://github.com/TencentAd/marketing-api-go-sdk/tree/81d6cc04b58d7d5a5ec9ad0137e43b3b6c52fde9",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -1154,9 +1154,9 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/tencent-ads/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/tencent-ads/.sailx-plugin/plugin.json"
       },
       "icon": "https://github.com/SolvingLab.png"
     },
@@ -1164,7 +1164,7 @@
       "name": "tiktok-for-business",
       "source": {
         "source": "github",
-        "repo": "SolvingLab/OmniMind-Plugins",
+        "repo": "SolvingLab/SailX-Plugins",
         "path": "plugins/tiktok-for-business",
         "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
       },
@@ -1191,12 +1191,12 @@
         "functional-mapping",
         "not-kimi"
       ],
-      "repository": "https://github.com/SolvingLab/OmniMind-Plugins",
+      "repository": "https://github.com/SolvingLab/SailX-Plugins",
       "links": {
         "docs": "https://business-api.tiktok.com/portal/docs",
-        "releases": "https://github.com/SolvingLab/OmniMind-Plugins/releases",
-        "issues": "https://github.com/SolvingLab/OmniMind-Plugins/issues",
-        "contributing": "https://github.com/SolvingLab/OmniMind-Plugins/blob/main/contributing.md"
+        "releases": "https://github.com/SolvingLab/SailX-Plugins/releases",
+        "issues": "https://github.com/SolvingLab/SailX-Plugins/issues",
+        "contributing": "https://github.com/SolvingLab/SailX-Plugins/blob/main/contributing.md"
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T18:25:30.000Z",
@@ -1205,11 +1205,11 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "self-hosted",
-        "manifestPath": "plugins/tiktok-for-business/.omnimind-plugin/plugin.json"
+        "manifestPath": "plugins/tiktok-for-business/.sailx-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/tiktok-for-business/assets/icon.svg"
+      "icon": "https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/5c371521dd62f35c7bbff42232a35b1389f9185a/plugins/tiktok-for-business/assets/icon.svg"
     }
   ]
 }

@@ -8,7 +8,7 @@
 - stars ≥ 500，最近 180 天有 push，创建至少 30 天。
 - 公开、有 GitHub 能识别的 license、非 archived、非 fork。
 - 不是 awesome 列表，独立插件根目录数量不超过 20。
-- 指定目录在钉死版本上有有效 `.omnimind-plugin/plugin.json`、`.claude-plugin/plugin.json` 或 `.codex-plugin/plugin.json`，当前 HEAD 上也没有消失。
+- 指定目录在钉死版本上有有效 `.sailx-plugin/plugin.json`、`.claude-plugin/plugin.json` 或 `.codex-plugin/plugin.json`，当前 HEAD 上也没有消失。
 - manifest name 符合 `/^[a-z0-9][a-z0-9._-]{0,127}$/`。
 - category 必须是办公文档、编程开发、设计创作、数据分析、科学研究、协作管理、应用增强之一；summary 用中文准确描述功能，不宣称尚未验收的安装兼容性。
 
@@ -50,4 +50,4 @@ npm run validate
 
 仓库 archived、404、转私有或 manifest 消失时立即退出目录。push 超过 180 天或 stars < 400 时隐藏，保留 7 天的起始时间后标记移除；恢复达标会清除记录。修改分类映射必须覆盖全部真实上游值，不能把未知分类静默归入兜底类。
 
-目录聚合通过不代表插件已完成 OmniMind 安装或运行验收；安装验证在 V2 切片执行。不要在本仓库提交 token、插件源码副本、`node_modules/` 或 `.cache/`。
+目录聚合通过不代表插件已完成 SailX 安装或运行验收；安装验证在 V2 切片执行。不要在本仓库提交 token、插件源码副本、`node_modules/` 或 `.cache/`。

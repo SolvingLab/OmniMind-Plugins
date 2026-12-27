@@ -1,6 +1,6 @@
 {
-  "name": "omnimind-ext-anthropic",
-  "description": "OmniMind 公开插件目录：anthropic",
+  "name": "sailx-ext-anthropic",
+  "description": "SailX 公开插件目录：anthropic",
   "plugins": [
     {
       "name": "activecampaign",
@@ -41,7 +41,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -83,7 +83,7 @@
         "forks": 112,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/creative-cloud/adobe-for-creativity/.claude-plugin/plugin.json"
       },
@@ -118,7 +118,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/agent-sdk-dev/.claude-plugin/plugin.json"
       },
@@ -161,7 +161,7 @@
         "forks": 569,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/builder/agentforce-adlc/.claude-plugin/plugin.json"
       },
@@ -197,7 +197,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/ai/.claude-plugin/plugin.json",
         "upstreamName": "pydantic-ai"
@@ -246,7 +246,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -312,7 +312,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/airtable/.claude-plugin/plugin.json"
       },
@@ -359,7 +359,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/airwallex-agentos/.claude-plugin/plugin.json"
       },
@@ -408,7 +408,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -444,7 +444,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -480,7 +480,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -527,7 +527,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/altimate-code/.claude-plugin/plugin.json"
       },
@@ -577,7 +577,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/amazon-location-service/.claude-plugin/plugin.json"
       },
@@ -624,7 +624,7 @@
         "forks": 12,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -659,7 +659,7 @@
         "forks": 52,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "skills/.claude-plugin/plugin.json"
       },
@@ -694,7 +694,7 @@
         "forks": 13,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/amplitude/.claude-plugin/plugin.json"
       },
@@ -743,7 +743,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/api-security-testing/.claude-plugin/plugin.json",
         "upstreamName": "42crunch-api-security-testing"
@@ -789,7 +789,7 @@
         "forks": 15,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -841,7 +841,7 @@
         "forks": 16,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -883,7 +883,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -917,7 +917,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/asana/.claude-plugin/plugin.json"
       },
@@ -951,7 +951,7 @@
         "forks": 71,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "astronomer-data-agents"
@@ -1001,7 +1001,7 @@
         "forks": 31,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1037,7 +1037,7 @@
         "forks": 168,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1094,7 +1094,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1134,7 +1134,7 @@
         "forks": 572,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "claude-plugin/atomic-agents/.claude-plugin/plugin.json"
       },
@@ -1171,7 +1171,7 @@
         "forks": 32,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/auth0/.claude-plugin/plugin.json"
       },
@@ -1247,7 +1247,7 @@
         "forks": 523,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-agents/.claude-plugin/plugin.json"
       },
@@ -1321,7 +1321,7 @@
         "forks": 523,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-agents-for-devsecops/.claude-plugin/plugin.json"
       },
@@ -1368,7 +1368,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-amplify/.claude-plugin/plugin.json"
       },
@@ -1515,7 +1515,7 @@
         "forks": 523,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-core/.claude-plugin/plugin.json"
       },
@@ -1600,7 +1600,7 @@
         "forks": 523,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-data-analytics/.claude-plugin/plugin.json"
       },
@@ -1652,7 +1652,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-serverless/.claude-plugin/plugin.json"
       },
@@ -1778,7 +1778,7 @@
         "forks": 523,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-startup-advisor/.claude-plugin/plugin.json"
       },
@@ -1839,7 +1839,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/aws-transform/.claude-plugin/plugin.json"
       },
@@ -1885,7 +1885,7 @@
         "forks": 287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1931,7 +1931,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1977,7 +1977,7 @@
         "forks": 11,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "azure-sql-developer"
@@ -2026,7 +2026,7 @@
         "forks": 26,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2087,7 +2087,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/bigdata-com/.claude-plugin/plugin.json"
       },
@@ -2124,7 +2124,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2166,7 +2166,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2214,7 +2214,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/boltz/.claude-plugin/plugin.json"
       },
@@ -2256,7 +2256,7 @@
         "forks": 10,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2289,7 +2289,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "browser-use/.claude-plugin/plugin.json"
       },
@@ -2324,7 +2324,7 @@
         "forks": 11,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2359,7 +2359,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2406,7 +2406,7 @@
         "forks": 53,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/canva/.claude-plugin/plugin.json"
       },
@@ -2442,7 +2442,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2484,7 +2484,7 @@
         "forks": 17,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/carta-cap-table/.claude-plugin/plugin.json"
       },
@@ -2535,7 +2535,7 @@
         "forks": 17,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/carta-crm/.claude-plugin/plugin.json"
       },
@@ -2585,7 +2585,7 @@
         "forks": 17,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/carta-investors/.claude-plugin/plugin.json"
       },
@@ -2632,7 +2632,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2675,7 +2675,7 @@
         "forks": 20,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2717,7 +2717,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/champion-kit/.claude-plugin/plugin.json"
       },
@@ -2751,7 +2751,7 @@
         "forks": 5047,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2794,7 +2794,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2837,7 +2837,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2882,7 +2882,7 @@
         "forks": 63,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/circle/.claude-plugin/plugin.json",
         "upstreamName": "circle-skills"
@@ -2917,7 +2917,7 @@
         "forks": 5,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2974,7 +2974,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3009,7 +3009,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/clangd-lsp/.claude-plugin/plugin.json"
       },
@@ -3044,7 +3044,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/claude-code-setup/.claude-plugin/plugin.json"
       },
@@ -3080,7 +3080,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/claude-md-management/.claude-plugin/plugin.json"
       },
@@ -3127,7 +3127,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/claude-security/.claude-plugin/plugin.json"
       },
@@ -3162,7 +3162,7 @@
         "forks": 27,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "clay/.claude-plugin/plugin.json"
       },
@@ -3204,7 +3204,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3247,7 +3247,7 @@
         "forks": 40,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3283,7 +3283,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3319,7 +3319,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3355,7 +3355,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3404,7 +3404,7 @@
         "forks": 389,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3448,7 +3448,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3496,7 +3496,7 @@
         "forks": 5,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3531,7 +3531,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/code-modernization/.claude-plugin/plugin.json"
       },
@@ -3566,7 +3566,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/code-review/.claude-plugin/plugin.json"
       },
@@ -3601,7 +3601,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/code-simplifier/.claude-plugin/plugin.json"
       },
@@ -3646,7 +3646,7 @@
         "forks": 32,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3689,7 +3689,7 @@
         "forks": 36,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3724,7 +3724,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/commit-commands/.claude-plugin/plugin.json"
       },
@@ -3766,7 +3766,7 @@
         "forks": 10,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3803,7 +3803,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/context7/.claude-plugin/plugin.json"
       },
@@ -3851,7 +3851,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3896,7 +3896,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3931,7 +3931,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/csharp-lsp/.claude-plugin/plugin.json"
       },
@@ -3975,7 +3975,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/cwc-makers/.claude-plugin/plugin.json"
       },
@@ -4011,7 +4011,7 @@
         "forks": 85,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "data-agent-kit"
@@ -4054,7 +4054,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "dash0"
@@ -4107,7 +4107,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/databases-on-aws/.claude-plugin/plugin.json"
       },
@@ -4150,7 +4150,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4186,7 +4186,7 @@
         "forks": 99,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4222,7 +4222,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4259,7 +4259,7 @@
         "forks": 27,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4302,7 +4302,7 @@
         "forks": 69,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".github/plugins/dataverse/.claude-plugin/plugin.json"
       },
@@ -4348,7 +4348,7 @@
         "forks": 2416,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4396,7 +4396,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/deploy-on-aws/.claude-plugin/plugin.json"
       },
@@ -4443,7 +4443,7 @@
         "forks": 1317,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/claude/.claude-plugin/plugin.json"
       },
@@ -4481,7 +4481,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/discord/.claude-plugin/plugin.json"
       },
@@ -4529,7 +4529,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4590,7 +4590,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "claude/.claude-plugin/plugin.json"
       },
@@ -4644,7 +4644,7 @@
         "forks": 41,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4678,7 +4678,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4715,7 +4715,7 @@
         "forks": 49,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4750,7 +4750,7 @@
         "forks": 422,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4785,7 +4785,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/explanatory-output-style/.claude-plugin/plugin.json"
       },
@@ -4822,7 +4822,7 @@
         "forks": 298,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/expo/.claude-plugin/plugin.json"
       },
@@ -4862,7 +4862,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/fakechat/.claude-plugin/plugin.json"
       },
@@ -4905,7 +4905,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4940,7 +4940,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/feature-dev/.claude-plugin/plugin.json"
       },
@@ -4976,7 +4976,7 @@
         "forks": 11,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5010,7 +5010,7 @@
         "forks": 271,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5044,7 +5044,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/firebase/.claude-plugin/plugin.json"
       },
@@ -5080,7 +5080,7 @@
         "forks": 44,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5116,7 +5116,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5152,7 +5152,7 @@
         "forks": 18,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5187,7 +5187,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/frontend-design/.claude-plugin/plugin.json"
       },
@@ -5229,7 +5229,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5272,7 +5272,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5306,7 +5306,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/github/.claude-plugin/plugin.json"
       },
@@ -5341,7 +5341,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5375,7 +5375,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/gitlab/.claude-plugin/plugin.json"
       },
@@ -5411,7 +5411,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5446,7 +5446,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/gopls-lsp/.claude-plugin/plugin.json"
       },
@@ -5483,7 +5483,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5528,7 +5528,7 @@
         "forks": 9,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/grafana-cloud-mcp/.claude-plugin/plugin.json"
       },
@@ -5571,7 +5571,7 @@
         "forks": 9,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/grafana-mcp/.claude-plugin/plugin.json"
       },
@@ -5615,7 +5615,7 @@
         "forks": 50,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/greptile/.claude-plugin/plugin.json"
       },
@@ -5656,7 +5656,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5705,7 +5705,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "sap-hana-cli"
@@ -5750,7 +5750,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/hawkscan/.claude-plugin/plugin.json",
         "upstreamName": "stackhawk-hawkscan"
@@ -5797,7 +5797,7 @@
         "forks": 7,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "honeycomb/.claude-plugin/plugin.json"
       },
@@ -5832,7 +5832,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/hookify/.claude-plugin/plugin.json"
       },
@@ -5867,7 +5867,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5914,7 +5914,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "HubSpot-Sales/.claude-plugin/plugin.json"
       },
@@ -5958,7 +5958,7 @@
         "forks": 831,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6006,7 +6006,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6043,7 +6043,7 @@
         "forks": 9654,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6095,7 +6095,7 @@
         "forks": 5,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/idmp-plugin/.claude-plugin/plugin.json"
       },
@@ -6133,7 +6133,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/imessage/.claude-plugin/plugin.json"
       },
@@ -6177,7 +6177,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/incident-io/.claude-plugin/plugin.json"
       },
@@ -6213,7 +6213,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "informatica-for-claude-platform/.claude-plugin/plugin.json"
       },
@@ -6258,7 +6258,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6307,7 +6307,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6342,7 +6342,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/jdtls-lsp/.claude-plugin/plugin.json"
       },
@@ -6393,7 +6393,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6429,7 +6429,7 @@
         "forks": 7,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6464,7 +6464,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/kotlin-lsp/.claude-plugin/plugin.json"
       },
@@ -6509,7 +6509,7 @@
         "forks": 47,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6545,7 +6545,7 @@
         "forks": 63,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6579,7 +6579,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/laravel-boost/.claude-plugin/plugin.json"
       },
@@ -6626,7 +6626,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6661,7 +6661,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/learning-output-style/.claude-plugin/plugin.json"
       },
@@ -6696,7 +6696,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/linear/.claude-plugin/plugin.json"
       },
@@ -6732,7 +6732,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/linq-alpha/.claude-plugin/plugin.json"
       },
@@ -6768,7 +6768,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/logfire/.claude-plugin/plugin.json"
       },
@@ -6808,7 +6808,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/logrocket/.claude-plugin/plugin.json"
       },
@@ -6844,7 +6844,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6886,7 +6886,7 @@
         "forks": 10,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6921,7 +6921,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/lua-lsp/.claude-plugin/plugin.json"
       },
@@ -6963,7 +6963,7 @@
         "forks": 37,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7013,7 +7013,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7057,7 +7057,7 @@
         "forks": 19,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7091,7 +7091,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/math-olympiad/.claude-plugin/plugin.json"
       },
@@ -7126,7 +7126,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/math-proof/.claude-plugin/plugin.json"
       },
@@ -7172,7 +7172,7 @@
         "forks": 29418,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7216,7 +7216,7 @@
         "forks": 459,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mcp-apps/.claude-plugin/plugin.json"
       },
@@ -7250,7 +7250,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mcp-server-dev/.claude-plugin/plugin.json"
       },
@@ -7284,7 +7284,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mcp-tunnels/.claude-plugin/plugin.json"
       },
@@ -7326,7 +7326,7 @@
         "forks": 9,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "sap-mdk-server"
@@ -7379,7 +7379,7 @@
         "forks": 12,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7428,7 +7428,7 @@
         "forks": 299,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7517,7 +7517,7 @@
         "forks": 42,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "migrate/plugins/migration-to-aws/.claude-plugin/plugin.json"
       },
@@ -7548,7 +7548,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7622,7 +7622,7 @@
         "forks": 25,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "claude-plugins/miro/.claude-plugin/plugin.json"
       },
@@ -7658,7 +7658,7 @@
         "forks": 31,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7694,7 +7694,7 @@
         "forks": 1361,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7748,7 +7748,7 @@
         "forks": 108,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/monday-crm/.claude-plugin/plugin.json"
       },
@@ -7792,7 +7792,7 @@
         "forks": 48,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mongodb/.claude-plugin/plugin.json"
       },
@@ -7836,7 +7836,7 @@
         "forks": 48,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mongodb-atlas/.claude-plugin/plugin.json"
       },
@@ -7872,7 +7872,7 @@
         "forks": 22,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7907,7 +7907,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7951,7 +7951,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8004,7 +8004,7 @@
         "forks": 22,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8038,7 +8038,7 @@
         "forks": 15,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "src/.claude-plugin/plugin.json"
       },
@@ -8093,7 +8093,7 @@
         "forks": 617,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/nvidia-skills/.claude-plugin/plugin.json"
       },
@@ -8162,7 +8162,7 @@
         "forks": 47,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "ai/claude-code-plugins/oracle-ai-data-platform-workbench-databricks-migrator/.claude-plugin/plugin.json"
       },
@@ -8237,7 +8237,7 @@
         "forks": 47,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "ai/claude-code-plugins/oracle-ai-data-platform-workbench-engineer-agent/.claude-plugin/plugin.json"
       },
@@ -8308,7 +8308,7 @@
         "forks": 47,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "ai/claude-code-plugins/oracle-ai-data-platform-workbench-spark-connectors/.claude-plugin/plugin.json"
       },
@@ -8344,7 +8344,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8381,7 +8381,7 @@
         "forks": 16,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "coding_assistants/claude/plugins/outputai/.claude-plugin/plugin.json"
       },
@@ -8417,7 +8417,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8463,7 +8463,7 @@
         "forks": 14,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8505,7 +8505,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/pendo-analytics/.claude-plugin/plugin.json"
       },
@@ -8548,7 +8548,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/pendo-guides/.claude-plugin/plugin.json"
       },
@@ -8592,7 +8592,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/pendo-orchestrate/.claude-plugin/plugin.json"
       },
@@ -8627,7 +8627,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/php-lsp/.claude-plugin/plugin.json"
       },
@@ -8661,7 +8661,7 @@
         "forks": 12,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8713,7 +8713,7 @@
         "forks": 12,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8765,7 +8765,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8801,7 +8801,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8835,7 +8835,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/playground/.claude-plugin/plugin.json"
       },
@@ -8869,7 +8869,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/playwright/.claude-plugin/plugin.json"
       },
@@ -8904,7 +8904,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/plugin-dev/.claude-plugin/plugin.json"
       },
@@ -8950,7 +8950,7 @@
         "forks": 22,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9000,7 +9000,7 @@
         "forks": 138,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9048,7 +9048,7 @@
         "forks": 20,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9083,7 +9083,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/pr-review-toolkit/.claude-plugin/plugin.json"
       },
@@ -9129,7 +9129,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/preset-cli-skills/.claude-plugin/plugin.json"
       },
@@ -9162,7 +9162,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9196,7 +9196,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/project-artifact/.claude-plugin/plugin.json"
       },
@@ -9231,7 +9231,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/pyright-lsp/.claude-plugin/plugin.json"
       },
@@ -9267,7 +9267,7 @@
         "forks": 32,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "qdrant-skills"
@@ -9312,7 +9312,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "packages/qodo/.claude-plugin/plugin.json"
       },
@@ -9356,7 +9356,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "packages/qodo-standards/.claude-plugin/plugin.json"
       },
@@ -9391,7 +9391,7 @@
         "forks": 62,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9433,7 +9433,7 @@
         "forks": 26,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9468,7 +9468,7 @@
         "forks": 53,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/railway/.claude-plugin/plugin.json"
       },
@@ -9503,7 +9503,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/ralph-loop/.claude-plugin/plugin.json"
       },
@@ -9537,7 +9537,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/receipts/.claude-plugin/plugin.json"
       },
@@ -9581,7 +9581,7 @@
         "forks": 36,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/redis-development/.claude-plugin/plugin.json"
       },
@@ -9623,7 +9623,7 @@
         "forks": 65,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9666,7 +9666,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9708,7 +9708,7 @@
         "forks": 39,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9754,7 +9754,7 @@
         "forks": 10,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "revenuecat/.claude-plugin/plugin.json",
         "upstreamName": "rc"
@@ -9790,7 +9790,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9834,7 +9834,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -9869,7 +9869,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/ruby-lsp/.claude-plugin/plugin.json"
       },
@@ -9917,7 +9917,7 @@
         "forks": 21,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "claude/.claude-plugin/plugin.json"
       },
@@ -9952,7 +9952,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/rust-analyzer-lsp/.claude-plugin/plugin.json"
       },
@@ -10000,7 +10000,7 @@
         "forks": 186,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/sagemaker-ai/.claude-plugin/plugin.json"
       },
@@ -10045,7 +10045,7 @@
         "forks": 569,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/builder/salesforce-development/.claude-plugin/plugin.json"
       },
@@ -10090,7 +10090,7 @@
         "forks": 33,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10136,7 +10136,7 @@
         "forks": 72,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins-coding-agents/fiori/.claude-plugin/plugin.json"
       },
@@ -10179,7 +10179,7 @@
         "forks": 29,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -10243,7 +10243,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10278,7 +10278,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/security-guidance/.claude-plugin/plugin.json"
       },
@@ -10314,7 +10314,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -10355,7 +10355,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10392,7 +10392,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/serena/.claude-plugin/plugin.json"
       },
@@ -10433,7 +10433,7 @@
         "forks": 35,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "providers/claude/plugin/.claude-plugin/plugin.json"
       },
@@ -10467,7 +10467,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/session-report/.claude-plugin/plugin.json"
       },
@@ -10509,7 +10509,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/setup-agent-analytics/.claude-plugin/plugin.json"
       },
@@ -10551,7 +10551,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/setup-mcp-agent-analytics/.claude-plugin/plugin.json"
       },
@@ -10598,7 +10598,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "providers/claude/plugin/.claude-plugin/plugin.json"
       },
@@ -10632,7 +10632,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/skill-creator/.claude-plugin/plugin.json"
       },
@@ -10669,7 +10669,7 @@
         "forks": 50,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10711,7 +10711,7 @@
         "forks": 29,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/cortex-code/.claude-plugin/plugin.json"
       },
@@ -10752,7 +10752,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10786,7 +10786,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10820,7 +10820,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10856,7 +10856,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10900,7 +10900,7 @@
         "forks": 22,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -10945,7 +10945,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/api/.claude-plugin/plugin.json"
       },
@@ -10990,7 +10990,7 @@
         "forks": 407,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "providers/claude/plugin/.claude-plugin/plugin.json"
       },
@@ -11039,7 +11039,7 @@
         "forks": 29,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11094,7 +11094,7 @@
         "forks": 95,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11137,7 +11137,7 @@
         "forks": 30106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11173,7 +11173,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/swift-lsp/.claude-plugin/plugin.json"
       },
@@ -11217,7 +11217,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/synthflow/.claude-plugin/plugin.json"
       },
@@ -11262,7 +11262,7 @@
         "forks": 44,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11300,7 +11300,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/telegram/.claude-plugin/plugin.json"
       },
@@ -11334,7 +11334,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "external_plugins/terraform/.claude-plugin/plugin.json"
       },
@@ -11369,7 +11369,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/theme-examples/.claude-plugin/plugin.json"
       },
@@ -11415,7 +11415,7 @@
         "forks": 9,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11451,7 +11451,7 @@
         "forks": 19,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11486,7 +11486,7 @@
         "forks": 5287,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/typescript-lsp/.claude-plugin/plugin.json"
       },
@@ -11535,7 +11535,7 @@
         "forks": 78,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11570,7 +11570,7 @@
         "forks": 237,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11612,7 +11612,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -11655,7 +11655,7 @@
         "forks": 1,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11700,7 +11700,7 @@
         "forks": 92,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11734,7 +11734,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "vsql-extension-builder"
@@ -11787,7 +11787,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "vibe-prospecting"
@@ -11839,7 +11839,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -11884,7 +11884,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12015,7 +12015,7 @@
         "forks": 43,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12050,7 +12050,7 @@
         "forks": 7,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/workos/.claude-plugin/plugin.json"
       },
@@ -12101,7 +12101,7 @@
         "forks": 16,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "youdotcom-agent-skills"
@@ -12152,7 +12152,7 @@
         "forks": 84,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/zapier/.claude-plugin/plugin.json"
       },
@@ -12194,7 +12194,7 @@
         "forks": 3,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/zilliz/.claude-plugin/plugin.json"
       },
@@ -12239,7 +12239,7 @@
         "forks": 0,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12292,7 +12292,7 @@
         "forks": 2,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12394,7 +12394,7 @@
         "forks": 6,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12430,7 +12430,7 @@
         "forks": 34,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12464,7 +12464,7 @@
         "forks": 5,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12509,7 +12509,7 @@
         "forks": 5,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12582,7 +12582,7 @@
         "forks": 100,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/databricks/claude/.claude-plugin/plugin.json"
       },
@@ -12617,7 +12617,7 @@
         "forks": 0,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/legalzoom/.claude-plugin/plugin.json"
       },
@@ -12657,7 +12657,7 @@
         "forks": 7,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/liquid-lsp/.claude-plugin/plugin.json"
       },
@@ -12699,7 +12699,7 @@
         "forks": 7,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/liquid-skills/.claude-plugin/plugin.json"
       },
@@ -12753,7 +12753,7 @@
         "forks": 25,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/mercadopago/.claude-plugin/plugin.json"
       },
@@ -12798,7 +12798,7 @@
         "forks": 26,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": "plugins/neon-postgres/.claude-plugin/plugin.json"
       },
@@ -12842,7 +12842,7 @@
         "forks": 89,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json",
         "upstreamName": "shopify-ai-toolkit"
@@ -12879,7 +12879,7 @@
         "forks": 11,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -12921,7 +12921,7 @@
         "forks": 0,
         "fetchedAt": "2026-11-10T07:20:32.280Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "anthropic",
         "manifestPath": ".claude-plugin/plugin.json"
       },

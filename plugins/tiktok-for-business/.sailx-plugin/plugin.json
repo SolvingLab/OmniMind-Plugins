@@ -51,7 +51,7 @@
       "type": "stdio",
       "command": "python",
       "args": [
-        "${OMNIMIND_PLUGIN_ROOT}/scripts/tiktok_business.py",
+        "${SAILX_PLUGIN_ROOT}/scripts/tiktok_business.py",
         "mcp"
       ],
       "env": {

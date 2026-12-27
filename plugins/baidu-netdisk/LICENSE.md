@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 OmniMind closeout K-03
+Copyright (c) 2026 SailX closeout K-03
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this adapter and associated skill files (the "Software"), to deal in the

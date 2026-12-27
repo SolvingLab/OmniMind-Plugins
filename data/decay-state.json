@@ -35,7 +35,7 @@
               "payments",
               "checkout"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "plugins/airwallex-dev/.claude-plugin/plugin.json"
             }
@@ -120,7 +120,7 @@
               "deal-finder",
               "price-tracking"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": ".claude-plugin/plugin.json"
             }
@@ -170,7 +170,7 @@
               "bot-management",
               "challenge"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": ".claude-plugin/plugin.json"
             }
@@ -209,7 +209,7 @@
               "a2a",
               "cli"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "plugins/grafana-assistant/.claude-plugin/plugin.json"
             }
@@ -242,7 +242,7 @@
             "author": {
               "name": "JetBrains"
             },
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": ".claude-plugin/plugin.json"
             }
@@ -281,7 +281,7 @@
               "aiconnector",
               "mcp"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "anthropic/netsuite-ai-companion/.claude-plugin/plugin.json"
             }
@@ -320,7 +320,7 @@
               "finance",
               "mcp"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "anthropic/netsuite-finance-analyst/.claude-plugin/plugin.json"
             }
@@ -361,7 +361,7 @@
               "sdf",
               "uif"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "anthropic/netsuite-suitecloud/.claude-plugin/plugin.json"
             }
@@ -403,7 +403,7 @@
               "mcp",
               "fiori-elements"
             ],
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "anthropic",
               "manifestPath": "packages/fiori-mcp-server/.claude-plugin/plugin.json"
             }
@@ -461,7 +461,7 @@
               "forks": 142,
               "fetchedAt": "2026-11-18T11:48:29.083Z"
             },
-            "x-omnimind": {
+            "x-sailx": {
               "sourceId": "zcode",
               "manifestPath": "plugins/video2code/.claude-plugin/plugin.json"
             },

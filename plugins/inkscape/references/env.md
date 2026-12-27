@@ -7,7 +7,7 @@ Pinned commit `15fb592dd392f3b8bf1f99389113cf94704e13e4` of `jjjsood/inkscape-mc
 Not used:
 
 - `${WORKSPACE_ROOT}` is not a supported plugin variable.
-- A drive root, a user profile path, or `${OMNIMIND_PROJECT_DIR}` as a silent sandbox.
+- A drive root, a user profile path, or `${SAILX_PROJECT_DIR}` as a silent sandbox.
 
 | Variable | Upstream default | This package |
 |---|---|---|
