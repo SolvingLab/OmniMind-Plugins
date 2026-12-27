@@ -41,18 +41,6 @@ export const RULES = [
  */
 export const FROZEN_TREES = [
   { prefix: "scripts/brand-rename/", why: "改名清单和脚本自己" },
-  {
-    prefix: "plugins/context7/INSTALL.txt",
-    why: "context7 当初导入时的安装步骤记录，里面的目录和插件 ID 是当时的原文",
-  },
-  {
-    prefix: "plugins/context7/SOURCE.json",
-    why: "context7 的来源记录，install 一节是当时的导入步骤原文",
-  },
-  {
-    prefix: "plugins/context7/recipe.json",
-    why: "context7 当初导入用的配方记录，路径和插件 ID 是当时的原文",
-  },
 ];
 
 /** 冻结目录里仍要跟着改的现行文件。 */
