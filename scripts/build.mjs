@@ -94,7 +94,7 @@ export function createListing(record, loaded, mapping) {
   const tags = entry.tags ?? entry.keywords ?? manifest.keywords;
   if (Array.isArray(tags)) plugin.tags = tags.filter(t => typeof t === 'string');
   if (Array.isArray(entry.examplePrompts ?? ui.defaultPrompt)) plugin.examplePrompts = (entry.examplePrompts ?? ui.defaultPrompt).filter(p => typeof p === 'string');
-  // Retain qualified dependency references; normalization is the same as V2.
+  // Retain qualified dependency references; normalization is the same as in SailX.
   if (Array.isArray(entry.dependencies)) plugin.dependencies = entry.dependencies.flatMap(d => {
     if (typeof d === 'string') return [d.replace(/@\^[^@]*$/u, '')];
     if (d && nonEmpty(d.name)) return [d.marketplace ? `${d.name}@${d.marketplace}` : d.name];

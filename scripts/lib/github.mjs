@@ -48,7 +48,7 @@ export function parseGithubUrl(value) {
   return null;
 }
 
-// Only these fields are consumed by V2's github source resolver.
+// Only these fields are consumed by SailX's github source resolver.
 export function sourceParts(value, upstream) {
   if (typeof value === 'string' || value?.source === 'local') {
     if (!upstream) throw new Error('Local source needs an upstream repository');
