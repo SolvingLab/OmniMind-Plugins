@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:10:09.018Z",
+  "generatedAt": "2026-12-28T13:39:09.201Z",
   "sources": {
     "anthropic": {
       "marketplace": "sailx-ext-anthropic",
@@ -146,15 +146,14 @@
     },
     "community": {
       "marketplace": "sailx-ext-community",
-      "inspected": 144,
+      "inspected": 145,
       "inspectedUnit": "repositories",
       "candidates": 248,
-      "accepted": 227,
-      "dropped": 21,
+      "accepted": 228,
+      "dropped": 20,
       "rejectedRepositories": 23,
       "reasons": {
-        "duplicate_name_within_source": 20,
-        "unsupported_manifest": 1
+        "duplicate_name_within_source": 20
       },
       "repositoryReasons": {
         "aggregator_over_20": 4,
@@ -165,7 +164,7 @@
       "searches": [
         {
           "topic": "claude-code-plugin",
-          "repositories": 109
+          "repositories": 110
         },
         {
           "topic": "codex-plugin",
@@ -196,9 +195,9 @@
       "repositoryReasons": {}
     }
   },
-  "totalSourceEntries": 675,
-  "mergedEntries": 639,
-  "droppedPlugins": 42,
+  "totalSourceEntries": 676,
+  "mergedEntries": 640,
+  "droppedPlugins": 41,
   "rejectedRepositories": 35,
   "duplicates": {
     "upstreamDeclaredNameCount": 27,
@@ -1542,17 +1541,6 @@
     },
     {
       "id": "community",
-      "source": {
-        "source": "github",
-        "repo": "NahumLitvin/prismantis",
-        "path": "",
-        "sha": "13764cb212a194e3f8e3d3a8b562415f89fd0294"
-      },
-      "reason": "unsupported_manifest",
-      "detail": "no supported plugin.json"
-    },
-    {
-      "id": "community",
       "scope": "repository",
       "repo": "AMAP-ML/LongHorizon-Harness",
       "reason": "unsupported_manifest",
@@ -1589,7 +1577,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "claude-directory",
-        "sha": "acd947540c65ff7840444ee36a08e1fc8de1beaf"
+        "sha": "6335c5977787d85058cad46099098bd37fd43cd1"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1629,7 +1617,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "plugin",
-        "sha": "b997cf7f3b64baa51048b0a3183f8be502b8a97f"
+        "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1651,7 +1639,7 @@
         "source": "github",
         "repo": "chipfighter/context-attachment-manager",
         "path": "plugin",
-        "sha": "9519186a96e4051597ad091d68fa8da1c3424193"
+        "sha": "0d1d20b4037400449203dc7be7de6859154457e7"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1885,7 +1873,7 @@
         "source": "github",
         "repo": "lennney/stop-that-shit",
         "path": "codex-plugin",
-        "sha": "4aff0ed635797c085476b271228f7f87ad6dd8c3"
+        "sha": "d1e2763192997de45c39035b3de173b2ce64bf95"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1982,11 +1970,11 @@
     }
   ],
   "decay": {
-    "checked": 692,
-    "healthy": 683,
+    "checked": 693,
+    "healthy": 684,
     "hidden": 0,
     "removed": 9,
-    "recovered": 1,
+    "recovered": 0,
     "findings": [
       {
         "id": "anthropic",
@@ -2201,8 +2189,8 @@
         "design": 20,
         "data": 7,
         "science": 6,
-        "collaboration": 36,
-        "enhancement": 64
+        "collaboration": 35,
+        "enhancement": 66
       }
     },
     "mergedDistribution": {
@@ -2211,16 +2199,16 @@
       "design": 50,
       "data": 59,
       "science": 15,
-      "collaboration": 47,
-      "enhancement": 79
+      "collaboration": 46,
+      "enhancement": 81
     },
     "methods": {
       "upstream": 442,
       "keywords": 207,
-      "fallback": 26
+      "fallback": 27
     },
-    "fallbackCount": 26,
-    "mergedFallbackCount": 26,
+    "fallbackCount": 27,
+    "mergedFallbackCount": 27,
     "assignments": [
       {
         "id": "self-hosted",
@@ -10103,7 +10091,7 @@
           "source": "github",
           "repo": "tigerless-labs/autoharness",
           "path": "",
-          "sha": "0ee788b848e5f9b8e0466700665aef9ddc31c04d"
+          "sha": "8165c7b02d42073972e5ccb8c11a20ca69bcb802"
         },
         "merged": true,
         "category": "enhancement",
@@ -10647,7 +10635,7 @@
           "source": "github",
           "repo": "career-ops-hq/career-ops",
           "path": "",
-          "sha": "acd947540c65ff7840444ee36a08e1fc8de1beaf"
+          "sha": "6335c5977787d85058cad46099098bd37fd43cd1"
         },
         "merged": true,
         "category": "enhancement",
@@ -11175,7 +11163,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "",
-          "sha": "b997cf7f3b64baa51048b0a3183f8be502b8a97f"
+          "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
         },
         "merged": true,
         "category": "coding",
@@ -11494,7 +11482,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "cowork",
-          "sha": "b997cf7f3b64baa51048b0a3183f8be502b8a97f"
+          "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
         },
         "merged": true,
         "category": "enhancement",
@@ -11811,7 +11799,7 @@
           "source": "github",
           "repo": "chipfighter/context-attachment-manager",
           "path": "",
-          "sha": "9519186a96e4051597ad091d68fa8da1c3424193"
+          "sha": "0d1d20b4037400449203dc7be7de6859154457e7"
         },
         "merged": true,
         "category": "enhancement",
@@ -14005,6 +13993,39 @@
       },
       {
         "id": "community",
+        "name": "find-existing",
+        "source": {
+          "source": "github",
+          "repo": "r14dd/patent",
+          "path": "",
+          "sha": "f8ed04e6260e5d4bd86acdef8366169708b59648"
+        },
+        "merged": true,
+        "category": "enhancement",
+        "score": 1,
+        "matches": [
+          {
+            "keyword": "agent",
+            "field": "description"
+          }
+        ],
+        "method": "keywords",
+        "inputCategory": null,
+        "candidates": [
+          {
+            "category": "enhancement",
+            "score": 1,
+            "matches": [
+              {
+                "keyword": "agent",
+                "field": "description"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "community",
         "name": "floorplan",
         "source": {
           "source": "github",
@@ -14984,7 +15005,7 @@
           "source": "github",
           "repo": "oss-invisible/playwright_mcp",
           "path": "",
-          "sha": "7e6575c5b160c38a09c41f78581f8aa2af4faed4"
+          "sha": "74343e4d6b528e1f25dce91b6a5774be749bd8db"
         },
         "merged": true,
         "category": "enhancement",
@@ -15837,7 +15858,7 @@
           "source": "github",
           "repo": "Ikalus1988/MisakaNet",
           "path": "",
-          "sha": "88fe9d4a8560533a74f47e59333cee72fa9f1fe4"
+          "sha": "9b64a236cc1a5c9e9c368f967354048e1e8a2dec"
         },
         "merged": true,
         "category": "enhancement",
@@ -16360,31 +16381,14 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "",
-          "sha": "eb2b76857cc7450fbc88780b4c18e3ba1ba1ccb1"
+          "sha": "3f964667c42f0abee9a02adec0dbd042794104e1"
         },
         "merged": true,
-        "category": "collaboration",
-        "score": 1,
-        "matches": [
-          {
-            "keyword": "workflow",
-            "field": "description"
-          }
-        ],
-        "method": "keywords",
+        "category": "enhancement",
+        "method": "fallback",
         "inputCategory": null,
-        "candidates": [
-          {
-            "category": "collaboration",
-            "score": 1,
-            "matches": [
-              {
-                "keyword": "workflow",
-                "field": "description"
-              }
-            ]
-          }
-        ]
+        "matches": [],
+        "reason": "No name or description keywords matched"
       },
       {
         "id": "community",
@@ -17894,7 +17898,7 @@
           "source": "github",
           "repo": "erkamyaman/safe-anything",
           "path": "plugin",
-          "sha": "3b2f95c43429e9fe60bf7dd67962ae7232323eb2"
+          "sha": "b193712f62e50472aa77d1feefc55cb64408efe2"
         },
         "merged": true,
         "category": "enhancement",
@@ -18393,7 +18397,7 @@
           "source": "github",
           "repo": "lennney/stop-that-shit",
           "path": "",
-          "sha": "4aff0ed635797c085476b271228f7f87ad6dd8c3"
+          "sha": "d1e2763192997de45c39035b3de173b2ce64bf95"
         },
         "merged": true,
         "category": "coding",
@@ -19207,7 +19211,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "vendors/ui-ux-pro-max-skill",
-          "sha": "eb2b76857cc7450fbc88780b4c18e3ba1ba1ccb1"
+          "sha": "3f964667c42f0abee9a02adec0dbd042794104e1"
         },
         "merged": true,
         "category": "design",
@@ -20008,8 +20012,8 @@
     ]
   },
   "logos": {
-    "checked": 445,
-    "withIcon": 663
+    "checked": 446,
+    "withIcon": 664
   },
   "external": {
     "count": 9,
@@ -20065,9 +20069,9 @@
     "Referenced website revision contains 9 external entries; requested 10. Missing entry requires a source; no placeholder was invented."
   ],
   "github": {
-    "requests": 270,
-    "cacheHits": 578,
-    "graphqlBatches": 63,
+    "requests": 271,
+    "cacheHits": 1225,
+    "graphqlBatches": 59,
     "detailFallbacks": 0,
     "detailPartial": 0,
     "admissionUnavailable": 11
