@@ -22,25 +22,25 @@ description: 转写会议纪要，并一键回溯到官方返回的音频时间�
 写纪要。默认两次官方任务：先全文纪要，再带决议的待办。两次都会转写同一音频。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/minutes.py write --audio-url https://example.com/meeting.mp3 --out minutes.json --wait-seconds 600
+python ${SAILX_PLUGIN_ROOT}/scripts/minutes.py write --audio-url https://example.com/meeting.mp3 --out minutes.json --wait-seconds 600
 ```
 
 本地文件会先 `POST /v2/upload`，再用返回的 `upload_url`：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/minutes.py write --audio-file <path-to-audio-file> --out minutes.json --wait-seconds 600
+python ${SAILX_PLUGIN_ROOT}/scripts/minutes.py write --audio-file <path-to-audio-file> --out minutes.json --wait-seconds 600
 ```
 
 只要纪要摘要、不要第二次待办任务时加 `--skip-actions`。未完成时退出码 3，文件里有官方 transcript id。继续只轮询已有 id，不新开任务：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/minutes.py resume --minutes minutes.json --wait-seconds 600
+python ${SAILX_PLUGIN_ROOT}/scripts/minutes.py resume --minutes minutes.json --wait-seconds 600
 ```
 
 一键溯源不访问网络。`m1` 是第一条纪要，`a1` 是第一条待办：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/minutes.py trace --minutes minutes.json --id m1
+python ${SAILX_PLUGIN_ROOT}/scripts/minutes.py trace --minutes minutes.json --id m1
 ```
 
 没有密钥时，`write` 退出码为 2，状态是 `unavailable`，`network` 为 `not_sent`。这不是转写成功。

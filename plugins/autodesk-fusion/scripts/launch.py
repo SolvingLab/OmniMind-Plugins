@@ -32,7 +32,7 @@ META_VERSION = "io.modelcontextprotocol/protocolVersion"
 META_CAPABILITIES = "io.modelcontextprotocol/clientCapabilities"
 META_CLIENT = "io.modelcontextprotocol/clientInfo"
 META_SERVER = "io.modelcontextprotocol/serverInfo"
-CLIENT_INFO = {"name": "omnimind-autodesk-fusion", "version": "1.6.0"}
+CLIENT_INFO = {"name": "sailx-autodesk-fusion", "version": "1.6.0"}
 
 PINNED_TOOLS = (
     "call_autodesk_api",

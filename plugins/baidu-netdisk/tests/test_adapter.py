@@ -414,7 +414,7 @@ class AdapterTests(unittest.TestCase):
         self.assertFalse(payload["upstreamCalled"])
 
     def test_plugin_manifest_pins_official_mcp(self):
-        manifest = json.loads((ROOT / ".omnimind-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        manifest = json.loads((ROOT / ".sailx-plugin" / "plugin.json").read_text(encoding="utf-8"))
         server = manifest["mcpServers"]["baidu-netdisk"]
         self.assertEqual(server["type"], "sse")
         self.assertEqual(server["url"], api.OFFICIAL_MCP_SSE)

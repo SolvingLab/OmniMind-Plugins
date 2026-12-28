@@ -4,7 +4,7 @@
   "description": "转写会议纪要，并按纪要条目回溯到 AssemblyAI 返回的音频时间。未配置 ASSEMBLYAI_API_KEY 时不请求、不编造纪要。不是 Whisper，不是腾讯会议，不是飞书。",
   "license": "Apache-2.0",
   "author": {
-    "name": "OmniMind"
+    "name": "SailX"
   },
   "homepage": "https://www.assemblyai.com/docs/speech-understanding/summarization",
   "keywords": [

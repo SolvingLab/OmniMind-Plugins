@@ -7,7 +7,7 @@ export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const NAME_PATTERN = /^[a-z0-9][a-z0-9._-]{0,127}$/;
 export const SHA_PATTERN = /^[0-9a-f]{40}$/i;
 export const REPO_PATTERN = /^[A-Za-z0-9][A-Za-z0-9-]*\/[A-Za-z0-9_.-]+$/;
-export const MANIFESTS = ['.omnimind-plugin/plugin.json', '.claude-plugin/plugin.json', '.codex-plugin/plugin.json', '.zcode-plugin/plugin.json'];
+export const MANIFESTS = ['.sailx-plugin/plugin.json', '.claude-plugin/plugin.json', '.codex-plugin/plugin.json', '.zcode-plugin/plugin.json'];
 export const TOPICS = ['claude-code-plugin', 'codex-plugin', 'claude-plugin', 'zcode-plugin'];
 export const DAY = 86_400_000;
 
@@ -48,7 +48,7 @@ export function parseGithubUrl(value) {
   return null;
 }
 
-// Only these fields are consumed by V2's github source resolver.
+// Only these fields are consumed by SailX's github source resolver.
 export function sourceParts(value, upstream) {
   if (typeof value === 'string' || value?.source === 'local') {
     if (!upstream) throw new Error('Local source needs an upstream repository');
@@ -160,10 +160,10 @@ export function githubDetailFields(source, meta, { fetchedAt, homepage } = {}) {
 export function applyGithubDetails(plugin, source, meta, options) {
   const fields = githubDetailFields(source, meta, options);
   if (!Object.keys(fields).length) return plugin;
-  const ext = plugin['x-omnimind'];
-  if (ext) delete plugin['x-omnimind'];
+  const ext = plugin['x-sailx'];
+  if (ext) delete plugin['x-sailx'];
   Object.assign(plugin, fields);
-  if (ext) plugin['x-omnimind'] = ext;
+  if (ext) plugin['x-sailx'] = ext;
   return plugin;
 }
 
@@ -270,7 +270,7 @@ function applyOptionalDetails(value, node, errored) {
 export class GitHub {
   constructor({ token = process.env.GITHUB_TOKEN, cacheDir = resolve(ROOT, '.cache/github') } = {}) {
     this.token = typeof token === 'string' && token.trim() ? token : undefined;
-    this.headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'OmniMind-Plugins', ...(this.token ? { Authorization: `Bearer ${this.token}` } : {}) };
+    this.headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'SailX-Plugins', ...(this.token ? { Authorization: `Bearer ${this.token}` } : {}) };
     this.cacheDir = cacheDir;
     this.meta = new Map();
     this.pending = new Map();

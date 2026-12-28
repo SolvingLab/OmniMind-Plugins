@@ -6,78 +6,78 @@
 
 # office = 办公文档
 # anthropics/claude-plugins-official: 37637 stars; upstream order 20
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: asana
 # anthropics/claude-plugins-official: 37637 stars; upstream order 61
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: claude-code-setup
 # anthropics/claude-plugins-official: 37637 stars; upstream order 62
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: claude-md-management
 
 # coding = 编程开发
 # obra/superpowers: 297249 stars; upstream order 275
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: superpowers
 # mattpocock/skills: 284535 stars; upstream order 168
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: mattpocock-skills
 # DietrichGebert/ponytail: 160478 stars
-- marketplace: omnimind-ext-community
+- marketplace: sailx-ext-community
   name: ponytail
 
 # design = 设计创作
 # heygen-com/hyperframes: 60376 stars; upstream order 137
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: hyperframes
 # openai/plugins: 7377 stars; upstream order 31
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: remotion
 # openai/plugins: 7377 stars; upstream order 53
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: product-design
 
 # data = 数据分析
 # anthropics/claude-plugins-official: 37637 stars; upstream order 114
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: firebase
 # openai/plugins: 7377 stars; upstream order 43
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: mixpanel-headless
 # openai/plugins: 7377 stars; upstream order 54
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: data-analytics
 
 # science = 科学研究
 # anthropics/claude-plugins-official: 37637 stars; upstream order 107
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: explanatory-output-style
 # anthropics/claude-plugins-official: 37637 stars; upstream order 152
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: learning-output-style
 # anthropics/claude-plugins-official: 37637 stars; upstream order 166
-- marketplace: omnimind-ext-anthropic
+- marketplace: sailx-ext-anthropic
   name: math-olympiad
 
 # collaboration = 协作管理
 # coreyhaines31/marketingskills: 54071 stars
-- marketplace: omnimind-ext-community
+- marketplace: sailx-ext-community
   name: marketing-skills
 # openai/plugins: 7377 stars; upstream order 4
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: gmail
 # openai/plugins: 7377 stars; upstream order 6
-- marketplace: omnimind-ext-openai
+- marketplace: sailx-ext-openai
   name: teams
 
 # enhancement = 应用增强
 # thedotmack/claude-mem: 99269 stars
-- marketplace: omnimind-ext-community
+- marketplace: sailx-ext-community
   name: claude-mem
 # thedotmack/claude-mem: 99269 stars
-- marketplace: omnimind-ext-community
+- marketplace: sailx-ext-community
   name: claude-mem-cowork
 # tigerless-labs/autoharness: 10957 stars
-- marketplace: omnimind-ext-community
+- marketplace: sailx-ext-community
   name: autoharness
 

@@ -27,14 +27,14 @@ description: 创建、管理与分析 TikTok 广告。未配置 Access-Token 时
 先看本地状态，这不会访问网络：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tiktok_business.py status
+python ${SAILX_PLUGIN_ROOT}/scripts/tiktok_business.py status
 ```
 
 已安装且宿主能启动 MCP 时，用工具 `tiktok_business_status` 和 `tiktok_business_call`。不要把 `prepare` 的结果说成已经创建或分析了广告。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tiktok_business.py prepare campaign_get --query "{\"advertiser_id\":\"ADVERTISER_ID\"}"
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/tiktok_business.py call campaign_get --query "{\"advertiser_id\":\"ADVERTISER_ID\"}"
+python ${SAILX_PLUGIN_ROOT}/scripts/tiktok_business.py prepare campaign_get --query "{\"advertiser_id\":\"ADVERTISER_ID\"}"
+python ${SAILX_PLUGIN_ROOT}/scripts/tiktok_business.py call campaign_get --query "{\"advertiser_id\":\"ADVERTISER_ID\"}"
 ```
 
 `prepare` 只打印方法和路径，不发送请求。`call` 才会请求 `https://business-api.tiktok.com`。

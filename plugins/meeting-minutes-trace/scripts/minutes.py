@@ -26,7 +26,7 @@ ALLOWED_BASES = (
     "https://api.eu.assemblyai.com",
 )
 MAX_RESPONSE_BYTES = 8 * 1024 * 1024
-USER_AGENT = "omnimind-meeting-minutes-trace/0.1.0"
+USER_AGENT = "sailx-meeting-minutes-trace/0.1.0"
 
 
 class AdapterError(Exception):

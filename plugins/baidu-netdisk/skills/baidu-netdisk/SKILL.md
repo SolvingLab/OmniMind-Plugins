@@ -27,7 +27,7 @@ description: 管理用户自己的百度网盘云端文件与资料。未配置 
 个人使用官方 MCP 时，不需要自建应用。先打印官方授权页，让用户自己登录，再把地址栏里的 access_token 写入 user_config。不要把 token 写入仓库、日志或结果文件。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py authorize-url --mode official-mcp
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py authorize-url --mode official-mcp
 ```
 
 这条命令只打印 URL，不返回 token，也不连接网盘。
@@ -35,7 +35,7 @@ python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py authorize-url --mode official-
 ## 入口
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py status
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py status
 ```
 
 没有 token 时退出码为 2，`state` 为 `unavailable`，`upstreamCalled` 为 false。不要把这个结果说成已经列出文件。
@@ -47,10 +47,10 @@ python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py status
 用户明确要求查看自己的百度网盘时才运行：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py quota
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py list --dir /
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py search --key 资料 --dir / --category 4 --recursion
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py meta --fsid 123 --dlink
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py quota
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py list --dir /
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py search --key 资料 --dir / --category 4 --recursion
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py meta --fsid 123 --dlink
 ```
 
 `category` 4 是官方文档中的文档类型。搜索关键字最多 30 个字符。
@@ -62,15 +62,15 @@ python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py meta --fsid 123 --dlink
 官方说明第三方应用的管理、上传和下载范围在 `/apps/{应用名}`。不在该前缀下的变更会被本地拒绝。
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py mkdir --path /apps/示例/资料 --yes
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py upload --local 报告.pdf --path /apps/示例/报告.pdf --yes
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py download --fsid 123 --output 报告.pdf --yes
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py mkdir --path /apps/示例/资料 --yes
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py upload --local 报告.pdf --path /apps/示例/报告.pdf --yes
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py download --fsid 123 --output 报告.pdf --yes
 ```
 
 上传按官方预上传、分片上传、创建文件三步执行。普通用户分片固定为 4 MB，本包按 4 * 1024 * 1024 字节切分。只上传预上传返回的 `block_list` 序号，`partseq` 使用该序号。某一片失败、域名无效或返回的 MD5 与预上传 `block_list` 不一致时，不调用创建文件。续传使用同一次失败返回的 `uploadid`，不要另开任务：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/netdisk.py upload --local 报告.pdf --path /apps/示例/报告.pdf --uploadid <uploadid> --yes
+python ${SAILX_PLUGIN_ROOT}/scripts/netdisk.py upload --local 报告.pdf --path /apps/示例/报告.pdf --uploadid <uploadid> --yes
 ```
 
 同一次调用最多创建文件一次。没有 token 时上传仍是未连接，不是已验收。

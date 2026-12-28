@@ -1,6 +1,6 @@
 {
-  "name": "omnimind-ext-openai",
-  "description": "OmniMind 公开插件目录：openai",
+  "name": "sailx-ext-openai",
+  "description": "SailX 公开插件目录：openai",
   "plugins": [
     {
       "name": "adobe",
@@ -38,7 +38,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/adobe/.codex-plugin/plugin.json"
       },
@@ -79,7 +79,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/airtable/.codex-plugin/plugin.json"
       },
@@ -129,7 +129,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/atlassian-rovo/.codex-plugin/plugin.json"
       },
@@ -186,7 +186,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/boltz-api-cli/.codex-plugin/plugin.json"
       },
@@ -240,7 +240,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/build-ios-apps/.codex-plugin/plugin.json"
       },
@@ -294,7 +294,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/build-macos-apps/.codex-plugin/plugin.json"
       },
@@ -349,7 +349,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/build-web-apps/.codex-plugin/plugin.json"
       },
@@ -435,7 +435,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/build-web-data-visualization/.codex-plugin/plugin.json"
       },
@@ -477,7 +477,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/canva/.codex-plugin/plugin.json"
       },
@@ -531,7 +531,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/chatcut/.codex-plugin/plugin.json"
       },
@@ -579,7 +579,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/circleci/.codex-plugin/plugin.json"
       },
@@ -618,7 +618,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/clickup/.codex-plugin/plugin.json"
       },
@@ -671,7 +671,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/cloudflare/.codex-plugin/plugin.json"
       },
@@ -718,7 +718,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/coderabbit/.codex-plugin/plugin.json"
       },
@@ -767,7 +767,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/codex-security/.codex-plugin/plugin.json"
       },
@@ -809,7 +809,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/consensus/.codex-plugin/plugin.json"
       },
@@ -869,7 +869,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/creative-production/.codex-plugin/plugin.json"
       },
@@ -917,7 +917,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -962,7 +962,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1034,7 +1034,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/data-analytics/.codex-plugin/plugin.json"
       },
@@ -1077,7 +1077,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/datadog/.codex-plugin/plugin.json"
       },
@@ -1119,7 +1119,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/dropbox/.codex-plugin/plugin.json"
       },
@@ -1170,7 +1170,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/expo/.codex-plugin/plugin.json"
       },
@@ -1225,7 +1225,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/figma/.codex-plugin/plugin.json"
       },
@@ -1277,7 +1277,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/game-studio/.codex-plugin/plugin.json"
       },
@@ -1333,7 +1333,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/github/.codex-plugin/plugin.json"
       },
@@ -1384,7 +1384,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/gmail/.codex-plugin/plugin.json"
       },
@@ -1439,7 +1439,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/google-calendar/.codex-plugin/plugin.json"
       },
@@ -1494,7 +1494,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/google-drive/.codex-plugin/plugin.json"
       },
@@ -1536,7 +1536,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/granola/.codex-plugin/plugin.json"
       },
@@ -1578,7 +1578,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/higgsfield/.codex-plugin/plugin.json"
       },
@@ -1631,7 +1631,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/hyperframes/.codex-plugin/plugin.json"
       },
@@ -1690,7 +1690,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/life-science-research/.codex-plugin/plugin.json"
       },
@@ -1732,7 +1732,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/linear/.codex-plugin/plugin.json"
       },
@@ -1774,7 +1774,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/lovable/.codex-plugin/plugin.json"
       },
@@ -1825,7 +1825,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/magicpath/.codex-plugin/plugin.json"
       },
@@ -1879,7 +1879,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/mixpanel-headless/.codex-plugin/plugin.json"
       },
@@ -1920,7 +1920,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/monday-com/.codex-plugin/plugin.json"
       },
@@ -1978,7 +1978,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/ngs-analysis/.codex-plugin/plugin.json"
       },
@@ -2032,7 +2032,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/notion/.codex-plugin/plugin.json"
       },
@@ -2090,7 +2090,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/nvidia/.codex-plugin/plugin.json"
       },
@@ -2138,7 +2138,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/openai-ads-conversions/.codex-plugin/plugin.json"
       },
@@ -2192,7 +2192,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/openai-developers/.codex-plugin/plugin.json"
       },
@@ -2246,7 +2246,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/outlook-calendar/.codex-plugin/plugin.json"
       },
@@ -2298,7 +2298,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/outlook-email/.codex-plugin/plugin.json"
       },
@@ -2349,7 +2349,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/plugin-eval/.codex-plugin/plugin.json"
       },
@@ -2405,7 +2405,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/posthog/.codex-plugin/plugin.json"
       },
@@ -2465,7 +2465,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/product-design/.codex-plugin/plugin.json"
       },
@@ -2534,7 +2534,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/public-equity-investing/.codex-plugin/plugin.json"
       },
@@ -2586,7 +2586,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "codex-packages/qodo/.codex-plugin/plugin.json"
       },
@@ -2640,7 +2640,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/remotion/.codex-plugin/plugin.json"
       },
@@ -2687,7 +2687,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/sentry/.codex-plugin/plugin.json"
       },
@@ -2739,7 +2739,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/sharepoint/.codex-plugin/plugin.json"
       },
@@ -2781,7 +2781,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/shopify/.codex-plugin/plugin.json"
       },
@@ -2832,7 +2832,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/slack/.codex-plugin/plugin.json"
       },
@@ -2874,7 +2874,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/stripe/.codex-plugin/plugin.json"
       },
@@ -2924,7 +2924,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/supabase/.codex-plugin/plugin.json"
       },
@@ -2976,7 +2976,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/superpowers/.codex-plugin/plugin.json"
       },
@@ -3029,7 +3029,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/teams/.codex-plugin/plugin.json"
       },
@@ -3083,7 +3083,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/temporal/.codex-plugin/plugin.json"
       },
@@ -3138,7 +3138,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/test-android-apps/.codex-plugin/plugin.json"
       },
@@ -3199,7 +3199,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/twilio-developer-kit/.codex-plugin/plugin.json"
       },
@@ -3258,7 +3258,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/vercel/.codex-plugin/plugin.json"
       },
@@ -3315,7 +3315,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/zoom/.codex-plugin/plugin.json"
       },
@@ -3368,7 +3368,7 @@
         "forks": 1144,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "openai",
         "manifestPath": "plugins/zotero/.codex-plugin/plugin.json"
       },

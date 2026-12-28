@@ -857,7 +857,7 @@ def _md5(data: bytes) -> str:
 
 
 def _multipart(filename: str, content: bytes) -> tuple[bytes, str]:
-    boundary = "omnimind-baidu-netdisk-" + uuid.uuid4().hex
+    boundary = "sailx-baidu-netdisk-" + uuid.uuid4().hex
     head = (
         f"--{boundary}\r\n"
         f'Content-Disposition: form-data; name="file"; filename="{filename}"\r\n'

@@ -25,7 +25,7 @@ description: 连接 NetSuite ERP。用用户自己的 OAuth 2.0 客户端证书�
 本包不创建账户、集成记录、证书或令牌，也不读取连接配置文件。缺任一配置、主机与账户 ID 的官方变换不一致，或私钥与算法不匹配时，退出码为 2，打印 `setup_required`，不发请求。
 
 ```text
-node ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.mjs connect
+node ${SAILX_PLUGIN_ROOT}/scripts/launch.mjs connect
 ```
 
 成功时退出码为 0，stdout 是一行 JSON：`connected` 为 true，并带有 `recordTypeCount`。不打印 access token 或私钥。非 200、重定向或响应缺少官方 `items` 数组时退出码为 1，不跟随 Location，也不把令牌送到其他主机。

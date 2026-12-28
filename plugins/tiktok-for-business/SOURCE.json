@@ -63,8 +63,8 @@
   "entrypoint": "scripts/tiktok_business.py",
   "mcp": {
     "command": "python",
-    "args": ["${OMNIMIND_PLUGIN_ROOT}/scripts/tiktok_business.py", "mcp"],
-    "framing": "newline-delimited JSON-RPC, matching apps/omnimind-cli/packages/adapters/src/mcp/fixtures/lifecycle-server.mjs"
+    "args": ["${SAILX_PLUGIN_ROOT}/scripts/tiktok_business.py", "mcp"],
+    "framing": "newline-delimited JSON-RPC, matching apps/sailx-cli/packages/adapters/src/mcp/fixtures/lifecycle-server.mjs"
   },
   "credentials": {
     "accessTokenEnv": "TIKTOK_BUSINESS_ACCESS_TOKEN",

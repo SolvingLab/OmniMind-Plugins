@@ -1,6 +1,6 @@
 {
   "stableId": "proto:market:Context7",
-  "pluginId": "context7@omnimind-ext",
+  "pluginId": "context7@sailx-ext",
   "adapterVersion": "0.1.0",
   "previousInstallVersion": "0.0.0",
   "functionalDelta": "Remove ?client=claude-code-plugin from the hosted MCP URL. That query returns 401 Authentication required. https://mcp.context7.com/mcp answered resolve-library-id and query-docs anonymously.",
@@ -42,8 +42,8 @@
   ],
   "kimiPackage": "ABSENT",
   "install": [
-    "Copy this directory to plugin-sources/omnimind-ext/context7 in the candidate. Do not write the live cache and do not touch the integrator Context7 update fixture.",
-    "Install or update only context7@omnimind-ext from that directory at version 0.1.0.",
-    "Minimal mapping for this plugin only: name context7, version 0.1.0, source directory plugin-sources/omnimind-ext/context7. Do not refactor the marketplace."
+    "Copy this directory to plugin-sources/sailx-ext/context7 in the candidate. Do not write the live cache and do not touch the integrator Context7 update fixture.",
+    "Install or update only context7@sailx-ext from that directory at version 0.1.0.",
+    "Minimal mapping for this plugin only: name context7, version 0.1.0, source directory plugin-sources/sailx-ext/context7. Do not refactor the marketplace."
   ]
 }

@@ -1,6 +1,6 @@
-# OmniMind-Plugins
+# SailX-Plugins
 
-为 OmniMind V2 生成公开上游插件目录。目录只保存元数据与 GitHub commit pin，安装时由 V2 从上游获取插件内容。
+为 SailX 生成公开上游插件目录。目录只保存元数据与 GitHub commit pin，安装时由 SailX 从上游获取插件内容。
 
 ## 本地构建
 
@@ -26,23 +26,23 @@ npm.cmd run validate
 
 桌面端与官网直接读取本仓库的合并目录：
 
-`https://raw.githubusercontent.com/SolvingLab/OmniMind-Plugins/main/dist/plugins.json`
+`https://raw.githubusercontent.com/SolvingLab/SailX-Plugins/main/dist/plugins.json`
 
 桌面端显示全部条目；官网生态优先展示 `featured: true` 的精选插件，用户可再自行搜索其他插件。精选名单由维护者在 `data/featured.yml` 中按 `marketplace` + manifest `name` 人工增删，初版按七类各取 3 个；优先参考 GitHub stars，官方条目没有独立 stars 时参考上游 featured 与原始排序。build 在对应来源目录标记精选，合并目录继承胜出来源的标记；未找到的名单项写入 `dist/report.json` 的 `warnings`，不阻断构建。
 
-在 V2 Dev 的“添加插件市场”中也可填写本地 JSON 文件路径。V2 的实际安装兼容性验证属于切片 0b / 2。
+在 SailX Dev 的“添加插件市场”中也可填写本地 JSON 文件路径。SailX 的实际安装兼容性验证属于切片 0b / 2。
 
 | 文件 | 市场 name | 行为 |
 | --- | --- | --- |
-| `dist/plugins.json` | `omnimind-ext` | 单一合并目录；同名按 self-hosted > anthropic > openai > zcode > solvinglab > community 保留 |
-| `dist/marketplaces/self-hosted.json` | `omnimind-ext-self-hosted` | 按固定内容提交登记的自托管插件 |
-| `dist/marketplaces/anthropic.json` | `omnimind-ext-anthropic` | Anthropic 来源全部通过检查的条目 |
-| `dist/marketplaces/openai.json` | `omnimind-ext-openai` | OpenAI 来源全部通过检查的条目 |
-| `dist/marketplaces/zcode.json` | `omnimind-ext-zcode` | ZCode 来源中具有 V2 支持 manifest 的条目 |
-| `dist/marketplaces/solvinglab.json` | `omnimind-ext-solvinglab` | SolvingLab 公开仓库及子目录中发现的插件 |
-| `dist/marketplaces/community.json` | `omnimind-ext-community` | topic 发现及 YAML 收录的社区插件 |
+| `dist/plugins.json` | `sailx-ext` | 单一合并目录；同名按 self-hosted > anthropic > openai > zcode > solvinglab > community 保留 |
+| `dist/marketplaces/self-hosted.json` | `sailx-ext-self-hosted` | 按固定内容提交登记的自托管插件 |
+| `dist/marketplaces/anthropic.json` | `sailx-ext-anthropic` | Anthropic 来源全部通过检查的条目 |
+| `dist/marketplaces/openai.json` | `sailx-ext-openai` | OpenAI 来源全部通过检查的条目 |
+| `dist/marketplaces/zcode.json` | `sailx-ext-zcode` | ZCode 来源中具有 SailX 支持 manifest 的条目 |
+| `dist/marketplaces/solvinglab.json` | `sailx-ext-solvinglab` | SolvingLab 公开仓库及子目录中发现的插件 |
+| `dist/marketplaces/community.json` | `sailx-ext-community` | topic 发现及 YAML 收录的社区插件 |
 
-单一目录适合快速浏览，只能安装每个名字的优先来源。落选来源保存在条目的 `x-omnimind.alternates`，V2 在 `raw` 中保留它，不会自动把它变成独立可安装条目。按来源订阅适合需要选择来源的用户，例如 `github@omnimind-ext-anthropic` 与 `github@omnimind-ext-openai` 可以并存。
+单一目录适合快速浏览，只能安装每个名字的优先来源。落选来源保存在条目的 `x-sailx.alternates`，SailX 在 `raw` 中保留它，不会自动把它变成独立可安装条目。按来源订阅适合需要选择来源的用户，例如 `github@sailx-ext-anthropic` 与 `github@sailx-ext-openai` 可以并存。
 
 `dist/external.json` 是独立的外部获取链接数据，包含 `slug/name/publisher/summary/category/source/registry/homepage/action`，`registry` 在 GitHub 集合条目中为 `null`。它不是 marketplace，不能作为插件市场订阅。官网 `5798a8e34526dabc63005f83ea9e1f63ac9506ce` 的 `lib/ecosystem.ts` 实际有 **9** 条，与任务给定的 10 条不一致；本仓库保留真实的 9 条，并在报告中标记差异，待 Main 提供第 10 条的真实来源。
 
@@ -52,7 +52,7 @@ npm.cmd run validate
 
 三个上游目录分别读取 `anthropics/claude-plugins-official/.claude-plugin/marketplace.json`、`openai/plugins/.agents/plugins/marketplace.json`、`zai-org/zcode-plugins/marketplace.json` 的当前 HEAD。相对路径与 `local` 源转换为上游仓库的 HEAD sha；GitHub `url/git-subdir` 源保留完整 sha，未提供 sha 时解析 ref 或默认分支 HEAD。所有输出 source 严格为 `{source: "github", repo, path, sha}`。
 
-每个条目在钉死的 sha 下读取 plugin.json，按 V2 顺序识别 `.omnimind-plugin`、`.claude-plugin`、`.codex-plugin`。仅有 `.zcode-plugin` 的条目被排除。条目 name 使用 manifest 的真实 name，目录原名称不同则记录在 `nameCorrections` 与 `x-omnimind.upstreamName`，不会擅自给插件改名。同一来源内重名按 repo/path/sha 的稳定顺序保留第一条并记录拒绝原因；跨来源重名按照上述来源优先级合并。
+每个条目在钉死的 sha 下读取 plugin.json，按 SailX 顺序识别 `.sailx-plugin`、`.claude-plugin`、`.codex-plugin`。仅有 `.zcode-plugin` 的条目被排除。条目 name 使用 manifest 的真实 name，目录原名称不同则记录在 `nameCorrections` 与 `x-sailx.upstreamName`，不会擅自给插件改名。同一来源内重名按 repo/path/sha 的稳定顺序保留第一条并记录拒绝原因；跨来源重名按照上述来源优先级合并。
 
 GitHub repository 元数据使用每批 50 个仓库的 GraphQL 查询，全部来源先按仓库去重，每个仓库的准入字段只查一次。准入查询只含 stars、pushedAt、createdAt、license、archived、fork 以及钉扎所需的身份字段。可选详情（`forkCount`、`hasDiscussionsEnabled`、`homepageUrl`、`contributingGuidelines`、README）是另一次查询。manifest 每批 25 条查询。固定 sha 的公开文件与 tree 缓存在 `.cache/github/`；仓库状态和 HEAD 每次运行重新查询。明确的 404 会先通过 REST 确认以兼容仓库更名；403、429、网络失败与截断的 tree 会报错，不会伪装成仓库消失。详情查询失败或没有 token 时只省略 forks、discussions、contributing、`github.fetchedAt` 并警告，构建继续，不写 `0`。准入查询出错不会被当成 `missing_license` 静默排除：该仓库标记为 `metadata_unavailable`，上一版 dist 已有条目则沿用，否则本次跳过并在构建日志列出。
 
@@ -95,7 +95,7 @@ node scripts/validate-v2.mjs dist/plugins.json dist/marketplaces/*.json
 
 ## Actions 与提交边界
 
-`build.yml` 每日 `17 3 * * *`，`decay-scan.yml` 每周一 `41 4 * * 1`，cron 使用 UTC。两个任务构建和验证后把生成的 `dist/` 与衰减状态提交回默认分支，桌面端与官网读取上述 raw.githubusercontent.com 地址，不使用 CDN。精选名单的变更也触发默认分支构建。PR 任务只运行收录校验。每个 job 都限制 `github.repository == 'SolvingLab/OmniMind-Plugins'`。
+`build.yml` 每日 `17 3 * * *`，`decay-scan.yml` 每周一 `41 4 * * 1`，cron 使用 UTC。两个任务构建和验证后把生成的 `dist/` 与衰减状态提交回默认分支，桌面端与官网读取上述 raw.githubusercontent.com 地址，不使用 CDN。精选名单的变更也触发默认分支构建。PR 任务只运行收录校验。每个 job 都限制 `github.repository == 'SolvingLab/SailX-Plugins'`。
 
 本切片只准备本地文件，没有创建 GitHub 仓库、push、开 PR 或激活 Actions。Main 决定是否发布并激活定时任务；本地提交由 Main 在宿主完成。
 
@@ -171,4 +171,4 @@ dist/report.json
 
 ## 许可证与范围
 
-聚合脚本使用 MIT License。插件内容始终受各自上游许可证约束。这里不镜像插件内容、不收录私有仓库、不修改 V2、OmniMind-Web 或 Euler。
+聚合脚本使用 MIT License。插件内容始终受各自上游许可证约束。这里不镜像插件内容、不收录私有仓库、不修改 SailX、SailX-Web 或其它产品仓库。

@@ -20,7 +20,7 @@ description: 用用户已安装的 Himalaya 管理邮件。未配置 HIMALAYA_BI
 README 写明每个命令都有自己的 `--help`。查看语法、不读取邮箱的调用是：
 
 ```text
-python ${OMNIMIND_PLUGIN_ROOT}/scripts/launch.py envelope search --help
+python ${SAILX_PLUGIN_ROOT}/scripts/launch.py envelope search --help
 ```
 
 这不是已连接账户，也不是已发送邮件。

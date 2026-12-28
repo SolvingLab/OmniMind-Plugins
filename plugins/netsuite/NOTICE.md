@@ -1,5 +1,5 @@
 NetSuite connect adapter
-Copyright 2026 OmniMind catalog adapter
+Copyright 2026 SailX catalog adapter
 
 This adapter source is licensed under the Apache License, Version 2.0.
 The license text is LICENSE. It does not relicense Oracle documentation,

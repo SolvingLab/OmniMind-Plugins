@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-13T17:52:21.193Z",
   "sources": {
     "anthropic": {
-      "marketplace": "omnimind-ext-anthropic",
+      "marketplace": "sailx-ext-anthropic",
       "inspected": 316,
       "inspectedUnit": "marketplace_entries",
       "candidates": 316,
@@ -26,7 +26,7 @@
       }
     },
     "openai": {
-      "marketplace": "omnimind-ext-openai",
+      "marketplace": "sailx-ext-openai",
       "inspected": 65,
       "inspectedUnit": "marketplace_entries",
       "candidates": 65,
@@ -42,7 +42,7 @@
       }
     },
     "zcode": {
-      "marketplace": "omnimind-ext-zcode",
+      "marketplace": "sailx-ext-zcode",
       "inspected": 50,
       "inspectedUnit": "marketplace_entries",
       "candidates": 50,
@@ -58,7 +58,7 @@
       }
     },
     "solvinglab": {
-      "marketplace": "omnimind-ext-solvinglab",
+      "marketplace": "sailx-ext-solvinglab",
       "inspected": 12,
       "inspectedUnit": "repositories",
       "candidates": 0,
@@ -101,7 +101,7 @@
           "reason": "unsupported_manifest"
         },
         {
-          "repo": "SolvingLab/OmniMind-Releases",
+          "repo": "SolvingLab/SailX-Releases",
           "sha": "832f7bfd61064f1707ec5e4078a6358f7a7d6830",
           "roots": [],
           "reason": "unsupported_manifest"
@@ -145,7 +145,7 @@
       ]
     },
     "community": {
-      "marketplace": "omnimind-ext-community",
+      "marketplace": "sailx-ext-community",
       "inspected": 129,
       "inspectedUnit": "repositories",
       "candidates": 205,
@@ -185,7 +185,7 @@
       ]
     },
     "self-hosted": {
-      "marketplace": "omnimind-ext-self-hosted",
+      "marketplace": "sailx-ext-self-hosted",
       "inspected": 24,
       "inspectedUnit": "marketplace_entries",
       "candidates": 24,
@@ -236,7 +236,7 @@
     "retained": [
       {
         "name": "airtable",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "Airtable/skills",
@@ -246,7 +246,7 @@
         "alternates": [
           {
             "name": "airtable",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -258,7 +258,7 @@
       },
       {
         "name": "canva",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "canva-sdks/canva-skills",
@@ -268,7 +268,7 @@
         "alternates": [
           {
             "name": "canva",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -280,7 +280,7 @@
       },
       {
         "name": "chatcut",
-        "winner": "omnimind-ext-openai",
+        "winner": "sailx-ext-openai",
         "keptSource": {
           "source": "github",
           "repo": "openai/plugins",
@@ -290,7 +290,7 @@
         "alternates": [
           {
             "name": "chatcut",
-            "marketplace": "omnimind-ext-community",
+            "marketplace": "sailx-ext-community",
             "source": {
               "source": "github",
               "repo": "ChatCut-Inc/agent-plugin",
@@ -302,7 +302,7 @@
       },
       {
         "name": "cloudflare",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "cloudflare/skills",
@@ -312,7 +312,7 @@
         "alternates": [
           {
             "name": "cloudflare",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -324,7 +324,7 @@
       },
       {
         "name": "coderabbit",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "coderabbitai/skills",
@@ -334,7 +334,7 @@
         "alternates": [
           {
             "name": "coderabbit",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -346,17 +346,17 @@
       },
       {
         "name": "context7",
-        "winner": "omnimind-ext-self-hosted",
+        "winner": "sailx-ext-self-hosted",
         "keptSource": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/context7",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "alternates": [
           {
             "name": "context7",
-            "marketplace": "omnimind-ext-anthropic",
+            "marketplace": "sailx-ext-anthropic",
             "source": {
               "source": "github",
               "repo": "anthropics/claude-plugins-official",
@@ -368,7 +368,7 @@
       },
       {
         "name": "crowdstrike-falcon-foundry",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "CrowdStrike/foundry-skills",
@@ -378,7 +378,7 @@
         "alternates": [
           {
             "name": "crowdstrike-falcon-foundry",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "CrowdStrike/foundry-skills",
@@ -390,7 +390,7 @@
       },
       {
         "name": "crowdstrike-falcon-fusion",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "CrowdStrike/fusion-skills",
@@ -400,7 +400,7 @@
         "alternates": [
           {
             "name": "crowdstrike-falcon-fusion",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "CrowdStrike/fusion-skills",
@@ -412,7 +412,7 @@
       },
       {
         "name": "data-analytics",
-        "winner": "omnimind-ext-openai",
+        "winner": "sailx-ext-openai",
         "keptSource": {
           "source": "github",
           "repo": "openai/plugins",
@@ -422,7 +422,7 @@
         "alternates": [
           {
             "name": "data-analytics",
-            "marketplace": "omnimind-ext-community",
+            "marketplace": "sailx-ext-community",
             "source": {
               "source": "github",
               "repo": "cbrock84/headcount",
@@ -434,7 +434,7 @@
       },
       {
         "name": "datadog",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "datadog-labs/claude-code-plugin",
@@ -444,7 +444,7 @@
         "alternates": [
           {
             "name": "datadog",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -456,17 +456,17 @@
       },
       {
         "name": "dingtalk-cli",
-        "winner": "omnimind-ext-self-hosted",
+        "winner": "sailx-ext-self-hosted",
         "keptSource": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/dingtalk-cli",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "alternates": [
           {
             "name": "dingtalk-cli",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -478,7 +478,7 @@
       },
       {
         "name": "dropbox",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "dropbox/dropbox-ai-plugins",
@@ -488,7 +488,7 @@
         "alternates": [
           {
             "name": "dropbox",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -500,17 +500,17 @@
       },
       {
         "name": "excalidraw",
-        "winner": "omnimind-ext-self-hosted",
+        "winner": "sailx-ext-self-hosted",
         "keptSource": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/excalidraw",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "alternates": [
           {
             "name": "excalidraw",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -522,7 +522,7 @@
       },
       {
         "name": "expo",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "expo/skills",
@@ -532,7 +532,7 @@
         "alternates": [
           {
             "name": "expo",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -544,7 +544,7 @@
       },
       {
         "name": "figma",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "figma/mcp-server-guide",
@@ -554,7 +554,7 @@
         "alternates": [
           {
             "name": "figma",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -566,7 +566,7 @@
       },
       {
         "name": "finance",
-        "winner": "omnimind-ext-zcode",
+        "winner": "sailx-ext-zcode",
         "keptSource": {
           "source": "github",
           "repo": "zai-org/zcode-plugins",
@@ -576,7 +576,7 @@
         "alternates": [
           {
             "name": "finance",
-            "marketplace": "omnimind-ext-community",
+            "marketplace": "sailx-ext-community",
             "source": {
               "source": "github",
               "repo": "cbrock84/headcount",
@@ -588,7 +588,7 @@
       },
       {
         "name": "github",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "anthropics/claude-plugins-official",
@@ -598,7 +598,7 @@
         "alternates": [
           {
             "name": "github",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -608,7 +608,7 @@
           },
           {
             "name": "github",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -620,7 +620,7 @@
       },
       {
         "name": "gitlab",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "anthropics/claude-plugins-official",
@@ -630,7 +630,7 @@
         "alternates": [
           {
             "name": "gitlab",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -642,7 +642,7 @@
       },
       {
         "name": "hyperframes",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "heygen-com/hyperframes",
@@ -652,7 +652,7 @@
         "alternates": [
           {
             "name": "hyperframes",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -664,17 +664,17 @@
       },
       {
         "name": "kicad",
-        "winner": "omnimind-ext-self-hosted",
+        "winner": "sailx-ext-self-hosted",
         "keptSource": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/kicad",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "alternates": [
           {
             "name": "kicad",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -686,17 +686,17 @@
       },
       {
         "name": "lark-cli",
-        "winner": "omnimind-ext-self-hosted",
+        "winner": "sailx-ext-self-hosted",
         "keptSource": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/lark-cli",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "alternates": [
           {
             "name": "lark-cli",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -708,7 +708,7 @@
       },
       {
         "name": "linear",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "anthropics/claude-plugins-official",
@@ -718,7 +718,7 @@
         "alternates": [
           {
             "name": "linear",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -730,7 +730,7 @@
       },
       {
         "name": "lovable",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "lovablelabs/mcp",
@@ -740,7 +740,7 @@
         "alternates": [
           {
             "name": "lovable",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -752,7 +752,7 @@
       },
       {
         "name": "mcp-apps",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "modelcontextprotocol/ext-apps",
@@ -762,7 +762,7 @@
         "alternates": [
           {
             "name": "mcp-apps",
-            "marketplace": "omnimind-ext-community",
+            "marketplace": "sailx-ext-community",
             "source": {
               "source": "github",
               "repo": "microsoft/power-platform-skills",
@@ -774,7 +774,7 @@
       },
       {
         "name": "posthog",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "PostHog/ai-plugin",
@@ -784,7 +784,7 @@
         "alternates": [
           {
             "name": "posthog",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -796,7 +796,7 @@
       },
       {
         "name": "qodo",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "qodo-ai/qodo-skills",
@@ -806,7 +806,7 @@
         "alternates": [
           {
             "name": "qodo",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "qodo-ai/qodo-skills",
@@ -818,7 +818,7 @@
       },
       {
         "name": "sentry",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "getsentry/plugin-claude",
@@ -828,7 +828,7 @@
         "alternates": [
           {
             "name": "sentry",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -840,7 +840,7 @@
       },
       {
         "name": "slack",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "slackapi/slack-skills-plugin",
@@ -850,7 +850,7 @@
         "alternates": [
           {
             "name": "slack",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -862,7 +862,7 @@
       },
       {
         "name": "stripe",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "stripe/ai",
@@ -872,7 +872,7 @@
         "alternates": [
           {
             "name": "stripe",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -884,7 +884,7 @@
       },
       {
         "name": "supabase",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "supabase-community/supabase-plugin",
@@ -894,7 +894,7 @@
         "alternates": [
           {
             "name": "supabase",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -906,7 +906,7 @@
       },
       {
         "name": "superpowers",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "obra/superpowers",
@@ -916,7 +916,7 @@
         "alternates": [
           {
             "name": "superpowers",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -928,7 +928,7 @@
       },
       {
         "name": "twilio-developer-kit",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "twilio/ai",
@@ -938,7 +938,7 @@
         "alternates": [
           {
             "name": "twilio-developer-kit",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -950,7 +950,7 @@
       },
       {
         "name": "unity",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "Unity-Technologies/unity-agent-plugin",
@@ -960,7 +960,7 @@
         "alternates": [
           {
             "name": "unity",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -972,7 +972,7 @@
       },
       {
         "name": "vercel",
-        "winner": "omnimind-ext-anthropic",
+        "winner": "sailx-ext-anthropic",
         "keptSource": {
           "source": "github",
           "repo": "vercel/vercel-plugin",
@@ -982,7 +982,7 @@
         "alternates": [
           {
             "name": "vercel",
-            "marketplace": "omnimind-ext-openai",
+            "marketplace": "sailx-ext-openai",
             "source": {
               "source": "github",
               "repo": "openai/plugins",
@@ -994,7 +994,7 @@
       },
       {
         "name": "zotero",
-        "winner": "omnimind-ext-openai",
+        "winner": "sailx-ext-openai",
         "keptSource": {
           "source": "github",
           "repo": "openai/plugins",
@@ -1004,7 +1004,7 @@
         "alternates": [
           {
             "name": "zotero",
-            "marketplace": "omnimind-ext-zcode",
+            "marketplace": "sailx-ext-zcode",
             "source": {
               "source": "github",
               "repo": "zai-org/zcode-plugins",
@@ -1535,7 +1535,7 @@
     {
       "id": "solvinglab",
       "scope": "repository",
-      "repo": "SolvingLab/OmniMind-Releases",
+      "repo": "SolvingLab/SailX-Releases",
       "reason": "unsupported_manifest",
       "detail": "recursive public repository inventory; no supported plugin root"
     },
@@ -2255,9 +2255,9 @@
         "name": "audio-generation",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/audio-generation",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2270,9 +2270,9 @@
         "name": "autodesk-fusion",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/autodesk-fusion",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2285,9 +2285,9 @@
         "name": "baidu-netdisk",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/baidu-netdisk",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "office",
@@ -2300,9 +2300,9 @@
         "name": "context7",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/context7",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "enhancement",
@@ -2315,9 +2315,9 @@
         "name": "dingtalk-cli",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/dingtalk-cli",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -2330,9 +2330,9 @@
         "name": "docker",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/docker",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "coding",
@@ -2345,9 +2345,9 @@
         "name": "excalidraw",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/excalidraw",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2360,9 +2360,9 @@
         "name": "freecad",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/freecad",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2375,9 +2375,9 @@
         "name": "himalaya",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/himalaya",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "office",
@@ -2390,9 +2390,9 @@
         "name": "inkscape",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/inkscape",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2405,9 +2405,9 @@
         "name": "kicad",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/kicad",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2420,9 +2420,9 @@
         "name": "lark-cli",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/lark-cli",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -2435,9 +2435,9 @@
         "name": "latex",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/latex",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "office",
@@ -2450,9 +2450,9 @@
         "name": "meeting-minutes-trace",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/meeting-minutes-trace",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -2465,9 +2465,9 @@
         "name": "moka",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/moka",
-          "sha": "49bab132bac07879aa1a60e3454dd0b4fb9167fb"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -2480,9 +2480,9 @@
         "name": "netsuite",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/netsuite",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "data",
@@ -2495,9 +2495,9 @@
         "name": "onshape",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/onshape",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2510,9 +2510,9 @@
         "name": "postgresql",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/postgresql",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "data",
@@ -2525,9 +2525,9 @@
         "name": "rhino",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/rhino",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "design",
@@ -2540,9 +2540,9 @@
         "name": "roblox-studio",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/roblox-studio",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "coding",
@@ -2555,9 +2555,9 @@
         "name": "rscript",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/rscript",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "data",
@@ -2570,9 +2570,9 @@
         "name": "ssh-remote-ops",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/ssh-remote-ops",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "coding",
@@ -2585,9 +2585,9 @@
         "name": "tencent-ads",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/tencent-ads",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -2600,9 +2600,9 @@
         "name": "tiktok-for-business",
         "source": {
           "source": "github",
-          "repo": "SolvingLab/OmniMind-Plugins",
+          "repo": "SolvingLab/SailX-Plugins",
           "path": "plugins/tiktok-for-business",
-          "sha": "5c371521dd62f35c7bbff42232a35b1389f9185a"
+          "sha": "044e0df6e91932344277241da8d4a23838a9b81c"
         },
         "merged": true,
         "category": "collaboration",
@@ -17791,7 +17791,7 @@
     "count": 9,
     "expected": 10,
     "provenance": {
-      "repo": "SolvingLab/OmniMind-Web",
+      "repo": "SolvingLab/SailX-Web",
       "sha": "5798a8e34526dabc63005f83ea9e1f63ac9506ce",
       "path": "lib/ecosystem.ts",
       "expectedCount": 10,
@@ -17837,7 +17837,7 @@
     ]
   },
   "warnings": [
-    "Featured plugin not found in built catalogs: claude-mem-cowork@omnimind-ext-community",
+    "Featured plugin not found in built catalogs: claude-mem-cowork@sailx-ext-community",
     "Referenced website revision contains 9 external entries; requested 10. Missing entry requires a source; no placeholder was invented."
   ],
   "github": {

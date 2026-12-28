@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { ROOT, NAME_PATTERN, SHA_PATTERN } from '../lib/github.mjs';
 
-const repo = 'SolvingLab/OmniMind-Plugins';
+const repo = 'SolvingLab/SailX-Plugins';
 
 export default async function selfHosted(client, file = resolve(ROOT, 'data/self-hosted.json')) {
   const data = JSON.parse(await readFile(file, 'utf8'));

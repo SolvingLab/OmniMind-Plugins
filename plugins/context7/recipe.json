@@ -1,5 +1,5 @@
 {
-  "pluginId": "context7@omnimind-ext",
+  "pluginId": "context7@sailx-ext",
   "stableIdentity": "context7",
   "officialUpstream": {
     "repo": "anthropics/claude-plugins-official",
@@ -21,15 +21,15 @@
     "treat 0.1.0 as an Upstash or Anthropic release"
   ],
   "integratorApply": {
-    "copyFrom": "plugin-parity/wave-01/coding/overlay/plugin-sources/omnimind-ext/context7",
-    "copyTo": "plugin-sources/omnimind-ext/context7",
+    "copyFrom": "plugin-parity/wave-01/coding/overlay/plugin-sources/sailx-ext/context7",
+    "copyTo": "plugin-sources/sailx-ext/context7",
     "candidate": "f796a82a",
     "mapping": {
       "name": "context7",
       "version": "0.1.0",
       "source": {
         "source": "directory",
-        "path": "plugin-sources/omnimind-ext/context7"
+        "path": "plugin-sources/sailx-ext/context7"
       }
     }
   }

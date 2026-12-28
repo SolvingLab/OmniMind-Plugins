@@ -4,7 +4,7 @@
   "description": "根据文字描述生成音频。调用已固定的 ElevenLabs sound-generation 接口；未配置 ELEVENLABS_API_KEY 时保持待配置。不朗读文字，也不改用其它产品。",
   "license": "Apache-2.0",
   "author": {
-    "name": "OmniMind"
+    "name": "SailX"
   },
   "homepage": "https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert",
   "keywords": [
@@ -31,7 +31,7 @@
       "type": "stdio",
       "command": "python",
       "args": [
-        "${OMNIMIND_PLUGIN_ROOT}/scripts/mcp_server.py"
+        "${SAILX_PLUGIN_ROOT}/scripts/mcp_server.py"
       ],
       "env": {
         "ELEVENLABS_API_KEY": "${user_config.api_key}"

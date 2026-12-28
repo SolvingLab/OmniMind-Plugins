@@ -5,7 +5,7 @@
  * SuiteTalk REST metadata catalog. It does not create integration records,
  * does not sign TBA requests, and does not write ERP data.
  *
- * Copyright 2026 OmniMind catalog adapter. Apache-2.0. Not an Oracle product.
+ * Copyright 2026 SailX catalog adapter. Apache-2.0. Not an Oracle product.
  */
 
 import crypto from "node:crypto";

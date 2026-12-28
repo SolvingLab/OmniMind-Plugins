@@ -1,9 +1,9 @@
 {
-  "name": "omnimind-plugins",
+  "name": "sailx-plugins",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "为 OmniMind V2 聚合公开上游插件目录",
+  "description": "为 SailX 聚合公开上游插件目录",
   "license": "MIT",
   "engines": { "node": ">=22" },
   "scripts": {

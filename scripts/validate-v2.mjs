@@ -38,7 +38,7 @@ export function validateMarketplace(value, label = 'marketplace') {
     }
     if (!CATEGORIES.includes(entry.category)) errors.push(`${tag}: category must be one of the seven categories`);
     validateGithubDetails(entry, tag, errors);
-    for (const alternate of entry['x-omnimind']?.alternates ?? []) {
+    for (const alternate of entry['x-sailx']?.alternates ?? []) {
       if (alternate.name !== entry.name || !NAME_PATTERN.test(alternate.marketplace)) errors.push(`${tag}: invalid alternate identity`);
       if (alternate.source?.source !== 'github' || !SHA_PATTERN.test(alternate.source?.sha ?? '')) errors.push(`${tag}: invalid alternate pin`);
     }

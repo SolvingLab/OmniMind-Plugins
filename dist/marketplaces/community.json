@@ -1,6 +1,6 @@
 {
-  "name": "omnimind-ext-community",
-  "description": "OmniMind 公开插件目录：community",
+  "name": "sailx-ext-community",
+  "description": "SailX 公开插件目录：community",
   "plugins": [
     {
       "name": "adeck",
@@ -38,7 +38,7 @@
         "forks": 58,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -73,7 +73,7 @@
         "forks": 20,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "packages/codex/.codex-plugin/plugin.json"
       },
@@ -108,7 +108,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "agent-profiler/.claude-plugin/plugin.json"
       },
@@ -145,7 +145,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq/.claude-plugin/plugin.json"
       },
@@ -182,7 +182,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-custom-supervisor/.claude-plugin/plugin.json"
       },
@@ -219,7 +219,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-workspace/.claude-plugin/plugin.json"
       },
@@ -266,7 +266,7 @@
         "forks": 66,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -303,7 +303,7 @@
         "forks": 244,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -347,7 +347,7 @@
         "forks": 81,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -395,7 +395,7 @@
         "forks": 279,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -441,7 +441,7 @@
         "forks": 358,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/animate/.claude-plugin/plugin.json"
       },
@@ -489,7 +489,7 @@
         "forks": 63,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -537,7 +537,7 @@
         "forks": 76,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -600,7 +600,7 @@
         "forks": 110,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -635,7 +635,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "assumption-tracker/.claude-plugin/plugin.json"
       },
@@ -679,7 +679,7 @@
         "forks": 65,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/attention-span/.claude-plugin/plugin.json"
       },
@@ -716,7 +716,7 @@
         "forks": 659,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -771,7 +771,7 @@
         "forks": 260,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -819,7 +819,7 @@
         "forks": 111,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -876,7 +876,7 @@
         "forks": 161,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -911,7 +911,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "blast-radius/.claude-plugin/plugin.json"
       },
@@ -946,7 +946,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/brainstorm/.claude-plugin/plugin.json"
       },
@@ -980,7 +980,7 @@
         "forks": 124,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "packages/adapters/tasks/.claude-plugin/plugin.json"
       },
@@ -1026,7 +1026,7 @@
         "forks": 77,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1068,7 +1068,7 @@
         "forks": 220,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1114,7 +1114,7 @@
         "forks": 69,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1158,7 +1158,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/canvas-apps/.claude-plugin/plugin.json"
       },
@@ -1210,7 +1210,7 @@
         "forks": 175,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1258,7 +1258,7 @@
         "forks": 16051,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1303,7 +1303,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/catchup/.claude-plugin/plugin.json"
       },
@@ -1352,7 +1352,7 @@
         "forks": 106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1411,7 +1411,7 @@
         "forks": 99,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "claude/.claude-plugin/plugin.json"
       },
@@ -1475,7 +1475,7 @@
         "forks": 99,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "chatcut-desktop-codex-plugin/.codex-plugin/plugin.json"
       },
@@ -1525,7 +1525,7 @@
         "forks": 99,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "claude-directory/.claude-plugin/plugin.json"
       },
@@ -1563,7 +1563,7 @@
         "forks": 91,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1608,7 +1608,7 @@
         "forks": 84,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1684,7 +1684,7 @@
         "forks": 522,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1727,7 +1727,7 @@
         "forks": 44,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -1785,7 +1785,7 @@
         "forks": 113,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1834,7 +1834,7 @@
         "forks": 10741,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1888,7 +1888,7 @@
         "forks": 1673,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -1944,7 +1944,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -1991,7 +1991,7 @@
         "forks": 192,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2038,7 +2038,7 @@
         "forks": 89,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2083,7 +2083,7 @@
         "forks": 10741,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "cowork/.claude-plugin/plugin.json"
       },
@@ -2130,7 +2130,7 @@
         "forks": 255,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2177,7 +2177,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/code-apps/.claude-plugin/plugin.json"
       },
@@ -2236,7 +2236,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/code-craftsmanship/.codex-plugin/plugin.json"
       },
@@ -2284,7 +2284,7 @@
         "forks": 141,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/codeman/.claude-plugin/plugin.json"
       },
@@ -2332,7 +2332,7 @@
         "forks": 86,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2386,7 +2386,7 @@
         "forks": 90,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".codex-plugin/plugin.json"
       },
@@ -2429,7 +2429,7 @@
         "forks": 163,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -2464,7 +2464,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "command-shelf/.claude-plugin/plugin.json"
       },
@@ -2499,7 +2499,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "context-inspector/.claude-plugin/plugin.json"
       },
@@ -2543,7 +2543,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/corporate-strategy/.claude-plugin/plugin.json"
       },
@@ -2587,7 +2587,7 @@
         "forks": 53,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2631,7 +2631,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/customer-experience/.claude-plugin/plugin.json"
       },
@@ -2676,7 +2676,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/data-analytics/.claude-plugin/plugin.json"
       },
@@ -2711,7 +2711,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "decision-ledger/.claude-plugin/plugin.json"
       },
@@ -2756,7 +2756,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/demand-generation/.claude-plugin/plugin.json"
       },
@@ -2791,7 +2791,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "dependency-lens/.claude-plugin/plugin.json"
       },
@@ -2853,7 +2853,7 @@
         "forks": 440,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -2898,7 +2898,7 @@
         "forks": 106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "dev-skills/.claude-plugin/plugin.json"
       },
@@ -2945,7 +2945,7 @@
         "forks": 106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "dev-workflows/.claude-plugin/plugin.json"
       },
@@ -2992,7 +2992,7 @@
         "forks": 106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "dev-workflows-frontend/.claude-plugin/plugin.json"
       },
@@ -3043,7 +3043,7 @@
         "forks": 106,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "dev-workflows-fullstack/.claude-plugin/plugin.json"
       },
@@ -3144,7 +3144,7 @@
         "forks": 170,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3186,7 +3186,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/ecto/.claude-plugin/plugin.json"
       },
@@ -3229,7 +3229,7 @@
         "forks": 2015,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3263,7 +3263,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "targets/codex/.codex-plugin/plugin.json"
       },
@@ -3306,7 +3306,7 @@
         "forks": 110,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3341,7 +3341,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "env-doctor/.claude-plugin/plugin.json"
       },
@@ -3383,7 +3383,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/executive/.claude-plugin/plugin.json"
       },
@@ -3424,7 +3424,7 @@
         "forks": 95,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3467,7 +3467,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/finance/.claude-plugin/plugin.json"
       },
@@ -3513,7 +3513,7 @@
         "forks": 750,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3551,7 +3551,7 @@
         "forks": 64,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/flow/.claude-plugin/plugin.json"
       },
@@ -3596,7 +3596,7 @@
         "forks": 64,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/flow-next/.claude-plugin/plugin.json"
       },
@@ -3639,7 +3639,7 @@
         "forks": 99,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/fluent-korean/.claude-plugin/plugin.json"
       },
@@ -3683,7 +3683,7 @@
         "forks": 91,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3735,7 +3735,7 @@
         "forks": 72,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3783,7 +3783,7 @@
         "forks": 4,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3818,7 +3818,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "handoff-pack/.claude-plugin/plugin.json"
       },
@@ -3877,7 +3877,7 @@
         "forks": 1353,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -3914,7 +3914,7 @@
         "forks": 49,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "extensions/claude-code-plugin/.claude-plugin/plugin.json"
       },
@@ -3950,7 +3950,7 @@
         "forks": 197,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -3993,7 +3993,7 @@
         "forks": 112,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4038,7 +4038,7 @@
         "forks": 155,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4086,7 +4086,7 @@
         "forks": 538,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4124,7 +4124,7 @@
         "forks": 3915,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4172,7 +4172,7 @@
         "forks": 133,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4218,7 +4218,7 @@
         "forks": 60,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4265,7 +4265,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/it-operations/.claude-plugin/plugin.json"
       },
@@ -4311,7 +4311,7 @@
         "forks": 42,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -4356,7 +4356,7 @@
         "forks": 153,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4400,7 +4400,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/legal-risk/.claude-plugin/plugin.json"
       },
@@ -4434,7 +4434,7 @@
         "forks": 3886,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -4469,7 +4469,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "loop-detective/.claude-plugin/plugin.json"
       },
@@ -4516,7 +4516,7 @@
         "forks": 141,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4558,7 +4558,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/lv/.claude-plugin/plugin.json"
       },
@@ -4602,7 +4602,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/marketing/.claude-plugin/plugin.json"
       },
@@ -4648,7 +4648,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/marketing-cro/.codex-plugin/plugin.json"
       },
@@ -4685,7 +4685,7 @@
         "forks": 9856,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4735,7 +4735,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/mcp-apps/.claude-plugin/plugin.json"
       },
@@ -4781,7 +4781,7 @@
         "forks": 94,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4825,7 +4825,7 @@
         "forks": 310,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4879,7 +4879,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/metaskills/.codex-plugin/plugin.json"
       },
@@ -4927,7 +4927,7 @@
         "forks": 240,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -4975,7 +4975,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/mobile-apps/.claude-plugin/plugin.json"
       },
@@ -5024,7 +5024,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/model-apps/.claude-plugin/plugin.json"
       },
@@ -5059,7 +5059,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "model-effort-band/.claude-plugin/plugin.json"
       },
@@ -5093,7 +5093,7 @@
         "forks": 43,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5128,7 +5128,7 @@
         "forks": 886,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/nateherk-design/.claude-plugin/plugin.json"
       },
@@ -5166,7 +5166,7 @@
         "forks": 552,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5204,7 +5204,7 @@
         "forks": 685,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5256,7 +5256,7 @@
         "forks": 424,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5301,7 +5301,7 @@
         "forks": 83,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5347,7 +5347,7 @@
         "forks": 326,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5398,7 +5398,7 @@
         "forks": 109,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude-code/.claude-plugin/plugin.json"
       },
@@ -5441,7 +5441,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/operations/.claude-plugin/plugin.json"
       },
@@ -5478,7 +5478,7 @@
         "forks": 20,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "packages/claude-code/.claude-plugin/plugin.json"
       },
@@ -5527,7 +5527,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/pcf/.claude-plugin/plugin.json"
       },
@@ -5571,7 +5571,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/people/.claude-plugin/plugin.json"
       },
@@ -5616,7 +5616,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/elixir-phoenix/.claude-plugin/plugin.json"
       },
@@ -5651,7 +5651,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "pin-memo/.claude-plugin/plugin.json"
       },
@@ -5700,7 +5700,7 @@
         "forks": 1567,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -5735,7 +5735,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/planning/.claude-plugin/plugin.json"
       },
@@ -5779,7 +5779,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/pmo/.claude-plugin/plugin.json"
       },
@@ -5819,7 +5819,7 @@
         "forks": 12699,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json",
         "submission": "DietrichGebert__ponytail.yml"
@@ -5870,7 +5870,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/power-apps-mobile-extension/.claude-plugin/plugin.json"
       },
@@ -5915,7 +5915,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/power-automate/.claude-plugin/plugin.json"
       },
@@ -5984,7 +5984,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/power-pages/.claude-plugin/plugin.json"
       },
@@ -6017,7 +6017,7 @@
         "forks": 89,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".codex-plugin/plugin.json"
       },
@@ -6061,7 +6061,7 @@
         "forks": 252,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/process-intelligence/.claude-plugin/plugin.json"
       },
@@ -6105,7 +6105,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/product/.claude-plugin/plugin.json"
       },
@@ -6149,7 +6149,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/product-innovation/.codex-plugin/plugin.json"
       },
@@ -6198,7 +6198,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/product-strategy/.codex-plugin/plugin.json"
       },
@@ -6255,7 +6255,7 @@
         "forks": 540,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/pstack/.claude-plugin/plugin.json"
       },
@@ -6301,7 +6301,7 @@
         "forks": 49,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/ralph-speckit/.claude-plugin/plugin.json"
       },
@@ -6350,7 +6350,7 @@
         "forks": 49,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/ralph-specum-codex/.codex-plugin/plugin.json"
       },
@@ -6394,7 +6394,7 @@
         "forks": 46,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6438,7 +6438,7 @@
         "forks": 134,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -6473,7 +6473,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/release-tools/.claude-plugin/plugin.json"
       },
@@ -6517,7 +6517,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/revenue/.claude-plugin/plugin.json"
       },
@@ -6552,7 +6552,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/review/.claude-plugin/plugin.json"
       },
@@ -6587,7 +6587,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "review-queue/.claude-plugin/plugin.json"
       },
@@ -6640,7 +6640,7 @@
         "forks": 45,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/rewrite/.claude-plugin/plugin.json"
       },
@@ -6686,7 +6686,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/sales-influence/.codex-plugin/plugin.json"
       },
@@ -6721,7 +6721,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "scope-guard/.claude-plugin/plugin.json"
       },
@@ -6766,7 +6766,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/security/.claude-plugin/plugin.json"
       },
@@ -6812,7 +6812,7 @@
         "forks": 9,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin/.claude-plugin/plugin.json"
       },
@@ -6847,7 +6847,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/skill-eval/.claude-plugin/plugin.json"
       },
@@ -6891,7 +6891,7 @@
         "forks": 642,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".codex-plugin/plugin.json"
       },
@@ -6937,7 +6937,7 @@
         "forks": 642,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/sno-agent-skills-standalone/.claude-plugin/plugin.json"
       },
@@ -6985,7 +6985,7 @@
         "forks": 73,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7030,7 +7030,7 @@
         "forks": 71,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/start/.claude-plugin/plugin.json"
       },
@@ -7075,7 +7075,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7121,7 +7121,7 @@
         "forks": 87,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7170,7 +7170,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/strategy-growth/.codex-plugin/plugin.json"
       },
@@ -7220,7 +7220,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/systems-architecture/.codex-plugin/plugin.json"
       },
@@ -7259,7 +7259,7 @@
         "forks": 71,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/team/.claude-plugin/plugin.json"
       },
@@ -7307,7 +7307,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/team-motivation/.codex-plugin/plugin.json"
       },
@@ -7351,7 +7351,7 @@
         "forks": 434,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/technology/.claude-plugin/plugin.json"
       },
@@ -7390,7 +7390,7 @@
         "forks": 285,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "claude-code-plugin/.claude-plugin/plugin.json"
       },
@@ -7441,7 +7441,7 @@
         "forks": 109,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7476,7 +7476,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/thinking-tools/.claude-plugin/plugin.json"
       },
@@ -7511,7 +7511,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "time-machine/.claude-plugin/plugin.json"
       },
@@ -7551,7 +7551,7 @@
         "forks": 262,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "cowork/to-hook-probe/.claude-plugin/plugin.json"
       },
@@ -7594,7 +7594,7 @@
         "forks": 262,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7637,7 +7637,7 @@
         "forks": 262,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "cowork/token-optimizer/.claude-plugin/plugin.json"
       },
@@ -7672,7 +7672,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "token-run/.claude-plugin/plugin.json"
       },
@@ -7704,7 +7704,7 @@
         "forks": 94,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "commands/trading-ideas/.claude-plugin/plugin.json"
       },
@@ -7752,7 +7752,7 @@
         "forks": 424,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "vendors/ui-ux-pro-max-skill/.claude-plugin/plugin.json"
       },
@@ -7799,7 +7799,7 @@
         "forks": 94,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "integrations/claude-code/.claude-plugin/plugin.json"
       },
@@ -7849,7 +7849,7 @@
         "forks": 1156,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -7903,7 +7903,7 @@
         "forks": 337,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/ux-design/.codex-plugin/plugin.json"
       },
@@ -7938,7 +7938,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "verify-board/.claude-plugin/plugin.json"
       },
@@ -7978,7 +7978,7 @@
         "forks": 180,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8014,7 +8014,7 @@
         "forks": 120,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
@@ -8049,7 +8049,7 @@
         "forks": 121,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/vn-law-check/.claude-plugin/plugin.json"
       },
@@ -8103,7 +8103,7 @@
         "forks": 8,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin-codex/.codex-plugin/plugin.json"
       },
@@ -8138,7 +8138,7 @@
         "forks": 59,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/workflow/.claude-plugin/plugin.json"
       },
@@ -8182,7 +8182,7 @@
         "forks": 119,
         "fetchedAt": "2026-12-13T17:52:21.818Z"
       },
-      "x-omnimind": {
+      "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/xactions/.claude-plugin/plugin.json"
       },
