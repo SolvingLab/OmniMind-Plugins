@@ -494,18 +494,29 @@ export class GitHub {
     return { source: { source: 'github', repo: meta.repo, path: normalizePath(parts.path), sha: sha.toLowerCase() }, meta };
   }
 
+  /**
+   * Plugins of one repository ask for the same tree and files from parallel tasks. They share one
+   * load, so no task reads a cache file that another one is still writing.
+   */
+  shared(key, load) {
+    if (!this.pending.has(key)) this.pending.set(key, load().finally(() => this.pending.delete(key)));
+    return this.pending.get(key);
+  }
+
   async file(repo, sha, path) {
     const m = await this.repository(repo);
     if (m.private || m.notFound) return null;
     if (!SHA_PATTERN.test(sha)) throw new Error('File read must use a pinned sha');
     const key = `file:${m.repo}:${sha}:${normalizePath(path)}`;
-    const cached = await this.cache(key);
-    if (cached !== undefined) return cached;
-    const value = await this.request(`repos/${m.repo}/contents/${normalizePath(path).split('/').map(encodeURIComponent).join('/')}?ref=${sha}`, { allow404: true });
-    const text = value ? Buffer.from(value.content ?? '', 'base64').toString('utf8').replace(/^\uFEFF/, '') : null;
-    if (value && (value.type !== 'file' || value.encoding !== 'base64')) throw new Error(`Unsupported file response: ${repo}/${path}`);
-    await this.save(key, text);
-    return text;
+    return this.shared(key, async () => {
+      const cached = await this.cache(key);
+      if (cached !== undefined) return cached;
+      const value = await this.request(`repos/${m.repo}/contents/${normalizePath(path).split('/').map(encodeURIComponent).join('/')}?ref=${sha}`, { allow404: true });
+      const text = value ? Buffer.from(value.content ?? '', 'base64').toString('utf8').replace(/^\uFEFF/, '') : null;
+      if (value && (value.type !== 'file' || value.encoding !== 'base64')) throw new Error(`Unsupported file response: ${repo}/${path}`);
+      await this.save(key, text);
+      return text;
+    });
   }
 
   async tree(repo, sha) {
@@ -513,16 +524,18 @@ export class GitHub {
     const m = await this.repository(repo);
     if (m.private || m.notFound) return [];
     const key = `tree:${m.repo}:${sha}`;
-    const cached = await this.cache(key);
-    if (cached !== undefined) return cached;
-    const result = await this.request(`repos/${m.repo}/git/trees/${sha}?recursive=1`, { allow404: true });
-    // Empty repositories have no HEAD sha; a tree 404 at a known commit is
-    // inconclusive and must not be mistaken for an empty manifest inventory.
-    if (!result) throw new Error(`GitHub tree unavailable at pinned sha: ${m.repo}@${sha}`);
-    if (result.truncated) throw new Error(`GitHub tree truncated; cannot establish manifest inventory: ${m.repo}`);
-    const paths = result.tree.filter(t => t.type === 'blob').map(t => t.path);
-    await this.save(key, paths);
-    return paths;
+    return this.shared(key, async () => {
+      const cached = await this.cache(key);
+      if (cached !== undefined) return cached;
+      const result = await this.request(`repos/${m.repo}/git/trees/${sha}?recursive=1`, { allow404: true });
+      // Empty repositories have no HEAD sha; a tree 404 at a known commit is
+      // inconclusive and must not be mistaken for an empty manifest inventory.
+      if (!result) throw new Error(`GitHub tree unavailable at pinned sha: ${m.repo}@${sha}`);
+      if (result.truncated) throw new Error(`GitHub tree truncated; cannot establish manifest inventory: ${m.repo}`);
+      const paths = result.tree.filter(t => t.type === 'blob').map(t => t.path);
+      await this.save(key, paths);
+      return paths;
+    });
   }
 
   async manifests(sources) {
