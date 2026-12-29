@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:44:13.849Z",
+  "generatedAt": "2026-12-29T11:07:05.898Z",
   "sources": {
     "anthropic": {
       "marketplace": "sailx-ext-anthropic",
@@ -53,7 +53,7 @@
       "repositoryReasons": {},
       "upstream": {
         "repo": "zai-org/zcode-plugins",
-        "sha": "c95eafc47788ac03bc9470f472153d2526b226ee",
+        "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf",
         "path": "marketplace.json"
       }
     },
@@ -470,7 +470,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/dingtalk-cli",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -514,7 +514,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "external_plugins/excalidraw",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -570,7 +570,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/finance",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "alternates": [
           {
@@ -612,7 +612,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/github",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -634,7 +634,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/gitlab",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -678,7 +678,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "external_plugins/kicad",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -700,7 +700,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/lark-cli",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -766,7 +766,7 @@
               "source": "github",
               "repo": "microsoft/power-platform-skills",
               "path": "plugins/mcp-apps",
-              "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+              "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
             }
           }
         ]
@@ -964,7 +964,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/unity",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -1008,7 +1008,7 @@
               "source": "github",
               "repo": "zai-org/zcode-plugins",
               "path": "plugins/zotero",
-              "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+              "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
             }
           }
         ]
@@ -1599,7 +1599,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "claude-directory",
-        "sha": "5570847d9199c67d0a92a4885189b4a288b4b348"
+        "sha": "8ef71ce49c7e53756cb41bf7fd76f330bbfcc5be"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1639,7 +1639,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "plugin",
-        "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
+        "sha": "f59358e15ac9df8e87424adde26195a3d1d37b24"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1661,7 +1661,7 @@
         "source": "github",
         "repo": "chipfighter/context-attachment-manager",
         "path": "plugin",
-        "sha": "71ea281ea48218f7d6e8081d7f3bccab6cb62ca2"
+        "sha": "65b4630deaefdf5b9bff66b0c550fbe6dfb63a6f"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1966,7 +1966,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin",
-        "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
+        "sha": "1d4c0f0ae909d42038fc2e0b15c7551f0f9915d3"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1977,7 +1977,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "tooling/plugin-directory",
-        "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
+        "sha": "1d4c0f0ae909d42038fc2e0b15c7551f0f9915d3"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -8222,7 +8222,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/360tianyu",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8237,7 +8237,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/alibaba-cloud-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8252,7 +8252,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/anet",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8267,7 +8267,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/apify",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8282,7 +8282,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/autoresearch",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8297,7 +8297,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/blender",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8312,7 +8312,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/cadcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8327,7 +8327,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/carbonstop-ccdb",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8342,7 +8342,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/cloudbase-skills",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8357,7 +8357,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/cloudflare-clef",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8372,7 +8372,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/deckcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8387,7 +8387,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/designcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8402,7 +8402,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/dingtalk-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "office",
@@ -8417,7 +8417,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/excalidraw",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "office",
@@ -8432,7 +8432,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/fatianshi",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8447,7 +8447,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/finance",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8462,7 +8462,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/finance-search",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8477,7 +8477,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/github",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "coding",
@@ -8492,7 +8492,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/gitlab",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "coding",
@@ -8507,7 +8507,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/godot",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8522,7 +8522,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/gridcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8537,7 +8537,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/happyhorse-video",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "enhancement",
@@ -8552,7 +8552,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/hexin",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8567,7 +8567,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/hi3d-3d",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8582,7 +8582,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/hyper3d-3d",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8597,7 +8597,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/hyper3d-rodin",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8612,7 +8612,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/image-generation",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "enhancement",
@@ -8627,7 +8627,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/jev-decisions",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8642,7 +8642,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/jianwei",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8657,7 +8657,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/jupyter-notebook",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8672,7 +8672,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/kicad",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "coding",
@@ -8687,7 +8687,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/kling-ai",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8702,7 +8702,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/kling-ai-cn",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8717,7 +8717,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/lark-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "office",
@@ -8732,7 +8732,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/legal",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8747,7 +8747,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/libtv-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8762,7 +8762,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/matchsystems-aml",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8777,7 +8777,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/meshy-3d",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8792,7 +8792,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/mimosa",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8807,7 +8807,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/mozlen",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8822,7 +8822,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/namefi",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8837,7 +8837,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/obsidian",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8852,7 +8852,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/pdfcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8867,7 +8867,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/photocraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8882,7 +8882,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/pkulaw",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8897,7 +8897,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/rfauto",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -8912,7 +8912,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/ruic-card",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -8927,7 +8927,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/sec-search",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8942,7 +8942,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/soundcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8957,7 +8957,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/tencent-meeting-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -8972,7 +8972,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/tianyancha",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -8987,7 +8987,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/typst-workbench",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9002,7 +9002,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/unity",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "design",
@@ -9017,7 +9017,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/unreal-engine",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "design",
@@ -9032,7 +9032,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/vectorcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9047,7 +9047,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/video-agent-kit",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9062,7 +9062,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/video-generation",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "enhancement",
@@ -9077,7 +9077,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/wecom-cli",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9092,7 +9092,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/wind",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "data",
@@ -9107,7 +9107,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "external_plugins/wordcraft",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9122,7 +9122,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/yuandian",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9137,7 +9137,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/zcode-mcp-app-dev",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "coding",
@@ -9152,7 +9152,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/zhihuiya",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": true,
         "category": "office",
@@ -9167,7 +9167,7 @@
           "source": "github",
           "repo": "zai-org/zcode-plugins",
           "path": "plugins/zotero",
-          "sha": "c95eafc47788ac03bc9470f472153d2526b226ee"
+          "sha": "2eb1c009b9af62a996a57bcf126f0549053017cf"
         },
         "merged": false,
         "category": "office",
@@ -9225,7 +9225,7 @@
           "source": "github",
           "repo": "Innei/artideck",
           "path": "",
-          "sha": "52e51699b5aafe2e994e20707dd90fab185dc61e"
+          "sha": "6154fd7dfa906039f0ba637449bf7d661894ae6e"
         },
         "merged": true,
         "category": "office",
@@ -9433,7 +9433,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq",
-          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
+          "sha": "1f5bfce4745ab77b5fd65dab72eaabf8ab4dd765"
         },
         "merged": true,
         "category": "collaboration",
@@ -9476,7 +9476,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-custom-supervisor",
-          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
+          "sha": "1f5bfce4745ab77b5fd65dab72eaabf8ab4dd765"
         },
         "merged": true,
         "category": "collaboration",
@@ -9527,7 +9527,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-workspace",
-          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
+          "sha": "1f5bfce4745ab77b5fd65dab72eaabf8ab4dd765"
         },
         "merged": true,
         "category": "collaboration",
@@ -10556,7 +10556,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/canvas-apps",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "design",
@@ -10672,7 +10672,7 @@
           "source": "github",
           "repo": "career-ops-hq/career-ops",
           "path": "",
-          "sha": "5570847d9199c67d0a92a4885189b4a288b4b348"
+          "sha": "8ef71ce49c7e53756cb41bf7fd76f330bbfcc5be"
         },
         "merged": true,
         "category": "enhancement",
@@ -10798,7 +10798,7 @@
           "source": "github",
           "repo": "kenryu42/cc-safety-net",
           "path": "",
-          "sha": "20f3dae871e00a1a30f405a7f502adeafef8190d"
+          "sha": "e64d6cfb31af2d5144f4b68e12c967e9b1b92971"
         },
         "merged": true,
         "category": "enhancement",
@@ -11200,7 +11200,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "",
-          "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
+          "sha": "f59358e15ac9df8e87424adde26195a3d1d37b24"
         },
         "merged": true,
         "category": "coding",
@@ -11519,7 +11519,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "cowork",
-          "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
+          "sha": "f59358e15ac9df8e87424adde26195a3d1d37b24"
         },
         "merged": true,
         "category": "enhancement",
@@ -11623,7 +11623,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/code-apps",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "coding",
@@ -11836,7 +11836,7 @@
           "source": "github",
           "repo": "chipfighter/context-attachment-manager",
           "path": "",
-          "sha": "71ea281ea48218f7d6e8081d7f3bccab6cb62ca2"
+          "sha": "65b4630deaefdf5b9bff66b0c550fbe6dfb63a6f"
         },
         "merged": true,
         "category": "enhancement",
@@ -11938,7 +11938,7 @@
           "source": "github",
           "repo": "artokun/comfyui-mcp",
           "path": "plugin",
-          "sha": "47710c5125d72de6b8d4300e3003116e3f0a2e75"
+          "sha": "43db361143193c273e75378a9c38997a0ffbaf5a"
         },
         "merged": true,
         "category": "coding",
@@ -14035,7 +14035,7 @@
           "source": "github",
           "repo": "r14dd/patent",
           "path": "",
-          "sha": "f8ed04e6260e5d4bd86acdef8366169708b59648"
+          "sha": "cbaf1ebd660ee8f9818a6f6dae780498218a6dc5"
         },
         "merged": true,
         "category": "enhancement",
@@ -14640,7 +14640,7 @@
           "source": "github",
           "repo": "kitfunso/hippo-memory",
           "path": "extensions/claude-code-plugin",
-          "sha": "88f0682ab252c3077cd5d9be90b2865981f4a00a"
+          "sha": "14f7eaab17727225641605d1cf9f5d0cb8f2555c"
         },
         "merged": true,
         "category": "enhancement",
@@ -15427,7 +15427,7 @@
           "source": "github",
           "repo": "alexeyw/lot-map",
           "path": "",
-          "sha": "ff64fde9fd392127a00b5238927be3323ce63ba4"
+          "sha": "f98feb273c58a5b976da61bacffdb445c0d5a5e5"
         },
         "merged": true,
         "category": "enhancement",
@@ -15594,7 +15594,7 @@
           "source": "github",
           "repo": "coreyhaines31/marketingskills",
           "path": "",
-          "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+          "sha": "47035bbd89c1b472dc54c011189d234d68e9c234"
         },
         "merged": true,
         "category": "collaboration",
@@ -15655,7 +15655,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/mcp-apps",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": false,
         "category": "enhancement",
@@ -15895,7 +15895,7 @@
           "source": "github",
           "repo": "Ikalus1988/MisakaNet",
           "path": "",
-          "sha": "41965aa2e7ce2a75ca6e3624e3b4eb00322512c5"
+          "sha": "f08edc9d00acafcc72389cc1a171e3fbc5c9b3db"
         },
         "merged": true,
         "category": "enhancement",
@@ -15958,7 +15958,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/mobile-apps",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "coding",
@@ -15999,7 +15999,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/model-apps",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "coding",
@@ -16276,7 +16276,7 @@
           "source": "github",
           "repo": "nowork-studio/notfair-plugin",
           "path": "",
-          "sha": "18ae08f45078f42f26d902e9886bbd728412b06f"
+          "sha": "7aeeacf06512d8575ab4b38bb56a169d5e9a6978"
         },
         "merged": true,
         "category": "data",
@@ -16345,7 +16345,7 @@
           "source": "github",
           "repo": "eugeniughelbur/obsidian-second-brain",
           "path": "",
-          "sha": "98b2f8a7272cb4732c4058fb9020205431631381"
+          "sha": "2023b68b2ff808087ab39829d100b7414c1f16d6"
         },
         "merged": true,
         "category": "office",
@@ -16418,7 +16418,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "",
-          "sha": "2604a2364e158c3ff2860fe51f2a484faac5fce4"
+          "sha": "34029fdde106740e05f5007d2cb7c5281526047b"
         },
         "merged": true,
         "category": "enhancement",
@@ -16715,7 +16715,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/pcf",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "coding",
@@ -17060,7 +17060,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-apps-mobile-extension",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "enhancement",
@@ -17076,7 +17076,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-automate",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "enhancement",
@@ -17135,7 +17135,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/power-pages",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "coding",
@@ -17223,7 +17223,7 @@
           "source": "github",
           "repo": "microsoft/power-platform-skills",
           "path": "plugins/process-intelligence",
-          "sha": "0d81f031a58b778a07e185dd66a0ada2cd526ff2"
+          "sha": "f75dc8285bda58a05b7e77f09d0877d98383d6f4"
         },
         "merged": true,
         "category": "enhancement",
@@ -18835,7 +18835,7 @@
           "source": "github",
           "repo": "zenbu-labs/terminal-browser",
           "path": "claude-code-plugin",
-          "sha": "3f6021741d9d5d636fd089d8e17e2458e19b7d3d"
+          "sha": "3623f07c9928af75a7d6cc980fcc5d1148cecd51"
         },
         "merged": true,
         "category": "enhancement",
@@ -19248,7 +19248,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "vendors/ui-ux-pro-max-skill",
-          "sha": "2604a2364e158c3ff2860fe51f2a484faac5fce4"
+          "sha": "34029fdde106740e05f5007d2cb7c5281526047b"
         },
         "merged": true,
         "category": "design",
@@ -19705,7 +19705,7 @@
           "source": "github",
           "repo": "wenlan-app/wenlan",
           "path": "plugin-codex",
-          "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
+          "sha": "1d4c0f0ae909d42038fc2e0b15c7551f0f9915d3"
         },
         "merged": true,
         "category": "office",
@@ -20107,7 +20107,7 @@
   ],
   "github": {
     "requests": 262,
-    "cacheHits": 576,
+    "cacheHits": 579,
     "graphqlBatches": 63,
     "detailFallbacks": 0,
     "detailPartial": 0,
