@@ -358,10 +358,12 @@ export class GitHub {
           method, headers: { ...this.headers, ...(body ? { 'Content-Type': 'application/json' } : {}) },
           ...(body ? { body: JSON.stringify(body) } : {}), signal: AbortSignal.timeout(30_000),
         });
+        // Read the body here: a connection that drops halfway must be retried like one that never opened.
+        if (response.ok) return await response.json();
       } catch {
         if (attempt === 3) throw new Error(`GitHub network failure: ${method} ${path}`);
+        response = undefined;
       }
-      if (response?.ok) return response.json();
       if (response?.status === 404 && allow404) return null;
       const retryable = !response || [403, 429].includes(response.status) || response.status >= 500;
       if (!retryable || attempt === 3) throw new Error(`GitHub HTTP ${response?.status ?? 'network failure'}: ${method} ${path}`);
