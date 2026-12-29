@@ -592,3 +592,24 @@ test('a response that breaks off while its body is read is requested again', asy
     globalThis.fetch = original;
   }
 });
+
+test('parallel tasks share one load of the same repository tree', async () => {
+  const original = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => {
+    // Uneven response times: a later task reads the cache while an earlier one rewrites it.
+    await new Promise(done => setTimeout(done, calls++ * 3));
+    return Response.json({ tree: Array.from({ length: 5_000 }, (_, i) => ({ type: 'blob', path: `file-${i}.md` })) });
+  };
+  try {
+    const github = new GitHub({ cacheDir: mkdtempSync(join(tmpdir(), 'github-tree-')) });
+    github.meta.set('acme/plugin', metaFixture);
+    const trees = await Promise.all(Array.from({ length: 12 }, () => github.tree('acme/plugin', SHA)));
+    assert.ok(trees.every(tree => tree.length === 5_000));
+    assert.equal(calls, 1);
+    assert.equal((await github.tree('acme/plugin', SHA)).length, 5_000);
+    assert.equal(calls, 1, 'a later task reads the finished cache file');
+  } finally {
+    globalThis.fetch = original;
+  }
+});
