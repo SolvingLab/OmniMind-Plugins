@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:39:09.201Z",
+  "generatedAt": "2026-12-29T02:44:13.849Z",
   "sources": {
     "anthropic": {
       "marketplace": "sailx-ext-anthropic",
@@ -146,14 +146,14 @@
     },
     "community": {
       "marketplace": "sailx-ext-community",
-      "inspected": 145,
+      "inspected": 146,
       "inspectedUnit": "repositories",
-      "candidates": 248,
-      "accepted": 228,
-      "dropped": 20,
+      "candidates": 251,
+      "accepted": 229,
+      "dropped": 22,
       "rejectedRepositories": 23,
       "reasons": {
-        "duplicate_name_within_source": 20
+        "duplicate_name_within_source": 22
       },
       "repositoryReasons": {
         "aggregator_over_20": 4,
@@ -164,11 +164,11 @@
       "searches": [
         {
           "topic": "claude-code-plugin",
-          "repositories": 110
+          "repositories": 111
         },
         {
           "topic": "codex-plugin",
-          "repositories": 32
+          "repositories": 33
         },
         {
           "topic": "claude-plugin",
@@ -195,9 +195,9 @@
       "repositoryReasons": {}
     }
   },
-  "totalSourceEntries": 676,
-  "mergedEntries": 640,
-  "droppedPlugins": 41,
+  "totalSourceEntries": 677,
+  "mergedEntries": 641,
+  "droppedPlugins": 43,
   "rejectedRepositories": 35,
   "duplicates": {
     "upstreamDeclaredNameCount": 27,
@@ -1572,12 +1572,34 @@
     },
     {
       "id": "community",
+      "name": "avoid-ai-writing",
+      "source": {
+        "source": "github",
+        "repo": "conorbronsdon/avoid-ai-writing",
+        "path": "plugins/avoid-ai-writing-directory",
+        "sha": "96380cb5ef7fa0440499fd3641347949b52defa7"
+      },
+      "reason": "duplicate_name_within_source"
+    },
+    {
+      "id": "community",
+      "name": "avoid-ai-writing",
+      "source": {
+        "source": "github",
+        "repo": "conorbronsdon/avoid-ai-writing",
+        "path": "plugins/avoid-ai-writing",
+        "sha": "96380cb5ef7fa0440499fd3641347949b52defa7"
+      },
+      "reason": "duplicate_name_within_source"
+    },
+    {
+      "id": "community",
       "name": "career-ops",
       "source": {
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "claude-directory",
-        "sha": "6335c5977787d85058cad46099098bd37fd43cd1"
+        "sha": "5570847d9199c67d0a92a4885189b4a288b4b348"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1617,7 +1639,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "plugin",
-        "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
+        "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1639,7 +1661,7 @@
         "source": "github",
         "repo": "chipfighter/context-attachment-manager",
         "path": "plugin",
-        "sha": "0d1d20b4037400449203dc7be7de6859154457e7"
+        "sha": "71ea281ea48218f7d6e8081d7f3bccab6cb62ca2"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1933,7 +1955,7 @@
         "source": "github",
         "repo": "unbrowse-ai/unbrowse",
         "path": "integrations/codex/plugins/unbrowse",
-        "sha": "977ee5de01bbb51d4bf41a5ed1d5c201e550a580"
+        "sha": "8f3e2dcf9094f5c23a3393b5b54f50d748f180d3"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1944,7 +1966,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin",
-        "sha": "2b8708698a328e1c9e3f22365a06638cfae7556f"
+        "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1955,7 +1977,7 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "tooling/plugin-directory",
-        "sha": "2b8708698a328e1c9e3f22365a06638cfae7556f"
+        "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
       },
       "reason": "duplicate_name_within_source"
     },
@@ -1970,8 +1992,8 @@
     }
   ],
   "decay": {
-    "checked": 693,
-    "healthy": 684,
+    "checked": 696,
+    "healthy": 687,
     "hidden": 0,
     "removed": 9,
     "recovered": 0,
@@ -2184,7 +2206,7 @@
         "enhancement": 0
       },
       "community": {
-        "office": 14,
+        "office": 15,
         "coding": 80,
         "design": 20,
         "data": 7,
@@ -2194,7 +2216,7 @@
       }
     },
     "mergedDistribution": {
-      "office": 117,
+      "office": 118,
       "coding": 272,
       "design": 50,
       "data": 59,
@@ -2203,7 +2225,7 @@
       "enhancement": 81
     },
     "methods": {
-      "upstream": 442,
+      "upstream": 443,
       "keywords": 207,
       "fallback": 27
     },
@@ -9160,7 +9182,7 @@
           "source": "github",
           "repo": "jackson-cmd/claude-multi-desktop",
           "path": "plugins/account-handoff",
-          "sha": "a7d15f6d18d1fa6368465e4a6df13d823f06cf8a"
+          "sha": "67845d0ff7813d9c4a3ae3a58825164fc9da8cf7"
         },
         "merged": true,
         "category": "coding",
@@ -9203,7 +9225,7 @@
           "source": "github",
           "repo": "Innei/artideck",
           "path": "",
-          "sha": "def1504b4ca613cdf96e17fe64ecde52f7f5fa02"
+          "sha": "52e51699b5aafe2e994e20707dd90fab185dc61e"
         },
         "merged": true,
         "category": "office",
@@ -9411,7 +9433,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq",
-          "sha": "2cf4f246ecbc0ebcf7417a9c7910929635f46c37"
+          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
         },
         "merged": true,
         "category": "collaboration",
@@ -9454,7 +9476,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-custom-supervisor",
-          "sha": "2cf4f246ecbc0ebcf7417a9c7910929635f46c37"
+          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
         },
         "merged": true,
         "category": "collaboration",
@@ -9505,7 +9527,7 @@
           "source": "github",
           "repo": "agentrq/agentrq",
           "path": "plugins/claude/agentrq-workspace",
-          "sha": "2cf4f246ecbc0ebcf7417a9c7910929635f46c37"
+          "sha": "14b111bd1455e7a200962c8ed990d1731403028b"
         },
         "merged": true,
         "category": "collaboration",
@@ -9900,7 +9922,7 @@
           "source": "github",
           "repo": "yuting0624/antigravity-for-claude-code",
           "path": "",
-          "sha": "a55d572652ff6e093813423a96d1ead186f5dfa7"
+          "sha": "3d0a6c39f5ff0a520b7d253881ded540cf6d00e3"
         },
         "merged": true,
         "category": "coding",
@@ -10116,6 +10138,21 @@
             ]
           }
         ]
+      },
+      {
+        "id": "community",
+        "name": "avoid-ai-writing",
+        "source": {
+          "source": "github",
+          "repo": "conorbronsdon/avoid-ai-writing",
+          "path": "",
+          "sha": "96380cb5ef7fa0440499fd3641347949b52defa7"
+        },
+        "merged": true,
+        "category": "office",
+        "method": "upstream",
+        "inputCategory": "Productivity",
+        "matches": []
       },
       {
         "id": "community",
@@ -10635,7 +10672,7 @@
           "source": "github",
           "repo": "career-ops-hq/career-ops",
           "path": "",
-          "sha": "6335c5977787d85058cad46099098bd37fd43cd1"
+          "sha": "5570847d9199c67d0a92a4885189b4a288b4b348"
         },
         "merged": true,
         "category": "enhancement",
@@ -10761,7 +10798,7 @@
           "source": "github",
           "repo": "kenryu42/cc-safety-net",
           "path": "",
-          "sha": "8b0a38f6ee08fee789f6cc9bbf005f6ee6f9c731"
+          "sha": "20f3dae871e00a1a30f405a7f502adeafef8190d"
         },
         "merged": true,
         "category": "enhancement",
@@ -11163,7 +11200,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "",
-          "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
+          "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
         },
         "merged": true,
         "category": "coding",
@@ -11482,7 +11519,7 @@
           "source": "github",
           "repo": "thedotmack/claude-mem",
           "path": "cowork",
-          "sha": "f742f40c979a2cbbd0107a1b946d14e9e0d10327"
+          "sha": "62967731a9ac997ade89b7227073e1b871ae7247"
         },
         "merged": true,
         "category": "enhancement",
@@ -11744,7 +11781,7 @@
           "source": "github",
           "repo": "Ark0N/Codeman",
           "path": "plugins/codeman",
-          "sha": "1a0d11961c1fabc9e9b44f22e3bd18d32846b8d9"
+          "sha": "ca2fef06273b60986d2aadb4e740de75a9726d21"
         },
         "merged": true,
         "category": "coding",
@@ -11799,7 +11836,7 @@
           "source": "github",
           "repo": "chipfighter/context-attachment-manager",
           "path": "",
-          "sha": "0d1d20b4037400449203dc7be7de6859154457e7"
+          "sha": "71ea281ea48218f7d6e8081d7f3bccab6cb62ca2"
         },
         "merged": true,
         "category": "enhancement",
@@ -13732,7 +13769,7 @@
           "source": "github",
           "repo": "google/elephant-goldfish-model",
           "path": "",
-          "sha": "b60338cdfbccfd2783ada25473513f3b2a20ac5f"
+          "sha": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496"
         },
         "merged": true,
         "category": "office",
@@ -14603,7 +14640,7 @@
           "source": "github",
           "repo": "kitfunso/hippo-memory",
           "path": "extensions/claude-code-plugin",
-          "sha": "b40d0ec5e562ee68fe45b9f0a5a5ca966a6d7772"
+          "sha": "88f0682ab252c3077cd5d9be90b2865981f4a00a"
         },
         "merged": true,
         "category": "enhancement",
@@ -15005,7 +15042,7 @@
           "source": "github",
           "repo": "oss-invisible/playwright_mcp",
           "path": "",
-          "sha": "74343e4d6b528e1f25dce91b6a5774be749bd8db"
+          "sha": "df939046ab8c4d01e13418db04208dbc1b7302f8"
         },
         "merged": true,
         "category": "enhancement",
@@ -15858,7 +15895,7 @@
           "source": "github",
           "repo": "Ikalus1988/MisakaNet",
           "path": "",
-          "sha": "9b64a236cc1a5c9e9c368f967354048e1e8a2dec"
+          "sha": "41965aa2e7ce2a75ca6e3624e3b4eb00322512c5"
         },
         "merged": true,
         "category": "enhancement",
@@ -16239,7 +16276,7 @@
           "source": "github",
           "repo": "nowork-studio/notfair-plugin",
           "path": "",
-          "sha": "9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190"
+          "sha": "18ae08f45078f42f26d902e9886bbd728412b06f"
         },
         "merged": true,
         "category": "data",
@@ -16381,7 +16418,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "",
-          "sha": "3f964667c42f0abee9a02adec0dbd042794104e1"
+          "sha": "2604a2364e158c3ff2860fe51f2a484faac5fce4"
         },
         "merged": true,
         "category": "enhancement",
@@ -16456,7 +16493,7 @@
           "source": "github",
           "repo": "OpenOSINT/OpenOSINT",
           "path": "",
-          "sha": "6c50eb6e930853be5fd0d1f10da5dbbe273a1f05"
+          "sha": "09100396712290a1ae87e53b214616e798f00070"
         },
         "merged": true,
         "category": "enhancement",
@@ -17898,7 +17935,7 @@
           "source": "github",
           "repo": "erkamyaman/safe-anything",
           "path": "plugin",
-          "sha": "b193712f62e50472aa77d1feefc55cb64408efe2"
+          "sha": "71671777e19c422a615d75446ccf2ad816258afa"
         },
         "merged": true,
         "category": "enhancement",
@@ -18142,7 +18179,7 @@
           "source": "github",
           "repo": "sno-ai/agent-skills",
           "path": "",
-          "sha": "dacc6f50026f3f7c2a1b97acc2e1c4fcab0fd26b"
+          "sha": "59d760107edc2ac5898171008ba6047cb9b15b7f"
         },
         "merged": true,
         "category": "enhancement",
@@ -18211,7 +18248,7 @@
           "source": "github",
           "repo": "sno-ai/agent-skills",
           "path": "plugins/sno-agent-skills-standalone",
-          "sha": "dacc6f50026f3f7c2a1b97acc2e1c4fcab0fd26b"
+          "sha": "59d760107edc2ac5898171008ba6047cb9b15b7f"
         },
         "merged": true,
         "category": "coding",
@@ -18798,7 +18835,7 @@
           "source": "github",
           "repo": "zenbu-labs/terminal-browser",
           "path": "claude-code-plugin",
-          "sha": "58ab1146af047c0df276c2a8af2598c9b31bc5c8"
+          "sha": "3f6021741d9d5d636fd089d8e17e2458e19b7d3d"
         },
         "merged": true,
         "category": "enhancement",
@@ -19211,7 +19248,7 @@
           "source": "github",
           "repo": "nyldn/claude-octopus",
           "path": "vendors/ui-ux-pro-max-skill",
-          "sha": "3f964667c42f0abee9a02adec0dbd042794104e1"
+          "sha": "2604a2364e158c3ff2860fe51f2a484faac5fce4"
         },
         "merged": true,
         "category": "design",
@@ -19320,7 +19357,7 @@
           "source": "github",
           "repo": "unbrowse-ai/unbrowse",
           "path": "integrations/claude-code",
-          "sha": "977ee5de01bbb51d4bf41a5ed1d5c201e550a580"
+          "sha": "8f3e2dcf9094f5c23a3393b5b54f50d748f180d3"
         },
         "merged": true,
         "category": "enhancement",
@@ -19668,7 +19705,7 @@
           "source": "github",
           "repo": "wenlan-app/wenlan",
           "path": "plugin-codex",
-          "sha": "2b8708698a328e1c9e3f22365a06638cfae7556f"
+          "sha": "31b6118d62ba9f26166c04dffc7b3113ac75ae78"
         },
         "merged": true,
         "category": "office",
@@ -20012,8 +20049,8 @@
     ]
   },
   "logos": {
-    "checked": 446,
-    "withIcon": 664
+    "checked": 447,
+    "withIcon": 665
   },
   "external": {
     "count": 9,
@@ -20069,9 +20106,9 @@
     "Referenced website revision contains 9 external entries; requested 10. Missing entry requires a source; no placeholder was invented."
   ],
   "github": {
-    "requests": 271,
-    "cacheHits": 1225,
-    "graphqlBatches": 59,
+    "requests": 262,
+    "cacheHits": 576,
+    "graphqlBatches": 63,
     "detailFallbacks": 0,
     "detailPartial": 0,
     "admissionUnavailable": 11
