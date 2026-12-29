@@ -1,4 +1,7 @@
 import assert from 'node:assert/strict';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { test } from 'node:test';
 import { attachCatalogGithub, entriesRetainedAfterMetadataFailure } from './build.mjs';
 import { GitHub, applyGithubDetails, decayKey, detailMetadataQuery, githubDetailFields, metadataFields, metadataQuery } from './lib/github.mjs';
@@ -566,4 +569,26 @@ test('build passes this round decay state into catalog fallback', async () => {
   const { readFile } = await import('node:fs/promises');
   const text = await readFile(new URL('./build.mjs', import.meta.url), 'utf8');
   assert.match(text, /retainPreviousEntries\(client, catalogReuse, \{ state: decay\.state,/);
+});
+
+test('a response that breaks off while its body is read is requested again', async () => {
+  const original = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => {
+    calls++;
+    if (calls > 1) return Response.json({ ok: true });
+    return new Response(new ReadableStream({
+      start(controller) {
+        controller.enqueue(new TextEncoder().encode('{"ok":'));
+        controller.error(new TypeError('terminated'));
+      },
+    }));
+  };
+  try {
+    const github = new GitHub({ cacheDir: mkdtempSync(join(tmpdir(), 'github-retry-')) });
+    assert.deepEqual(await github.request('repos/acme/plugin'), { ok: true });
+    assert.equal(calls, 2);
+  } finally {
+    globalThis.fetch = original;
+  }
 });
