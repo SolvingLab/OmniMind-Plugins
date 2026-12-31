@@ -8,7 +8,7 @@
         "source": "github",
         "repo": "jackson-cmd/claude-multi-desktop",
         "path": "plugins/account-handoff",
-        "sha": "bd63a9ab3f22a4a9ff1c9984cd3a20baf395dd45"
+        "sha": "f0ea0fb64641540670c0a444ea3a7eaf3ec4e5c5"
       },
       "category": "coding",
       "strict": true,
@@ -36,17 +36,17 @@
         "discussions": "https://github.com/jackson-cmd/claude-multi-desktop/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-29T23:13:05.000Z",
+      "updatedAt": "2026-12-31T04:56:15.000Z",
       "github": {
-        "stars": 881,
+        "stars": 902,
         "forks": 34,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/account-handoff/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/jackson-cmd/claude-multi-desktop/bd63a9ab3f22a4a9ff1c9984cd3a20baf395dd45/plugins/account-handoff/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/jackson-cmd/claude-multi-desktop/f0ea0fb64641540670c0a444ea3a7eaf3ec4e5c5/plugins/account-handoff/.claude-plugin/icon.png"
     },
     {
       "name": "adeck",
@@ -54,12 +54,12 @@
         "source": "github",
         "repo": "Innei/artideck",
         "path": "",
-        "sha": "1752cd33274c8d2b90608c96ea85b69545a30420"
+        "sha": "e6da909de2977459155783903d22e8d71506a24e"
       },
       "category": "office",
       "strict": true,
       "description": "Artideck skills for coding agents, plus the artifacts workbench they design in: brainstorming, artboards, documents and TDD.",
-      "version": "2.3.27",
+      "version": "2.3.28",
       "homepage": "https://artideck.dev",
       "author": {
         "name": "Innei"
@@ -79,11 +79,11 @@
         "contributing": "https://github.com/Innei/.github/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:30:01.000Z",
+      "updatedAt": "2026-12-30T20:47:22.000Z",
       "github": {
         "stars": 1327,
         "forks": 62,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -116,9 +116,9 @@
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-27T16:38:35.000Z",
       "github": {
-        "stars": 548,
+        "stars": 549,
         "forks": 20,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -153,7 +153,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -199,9 +199,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T04:04:24.000Z",
       "github": {
-        "stars": 6555,
-        "forks": 5366,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6661,
+        "forks": 5395,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -215,7 +215,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq",
-        "sha": "c02caddef32e75e4ba7199c2b7264599df312f00"
+        "sha": "de0a6a855458a5008896a17a818195f06ddaa46d"
       },
       "category": "collaboration",
       "strict": true,
@@ -234,17 +234,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-30T10:39:45.000Z",
+      "updatedAt": "2026-12-31T10:23:54.000Z",
       "github": {
-        "stars": 1230,
-        "forks": 91,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1231,
+        "forks": 92,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/c02caddef32e75e4ba7199c2b7264599df312f00/plugins/claude/agentrq/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/de0a6a855458a5008896a17a818195f06ddaa46d/plugins/claude/agentrq/.claude-plugin/icon.png"
     },
     {
       "name": "agentrq-custom-supervisor",
@@ -252,7 +252,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq-custom-supervisor",
-        "sha": "c02caddef32e75e4ba7199c2b7264599df312f00"
+        "sha": "de0a6a855458a5008896a17a818195f06ddaa46d"
       },
       "category": "collaboration",
       "strict": true,
@@ -271,17 +271,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-30T10:39:45.000Z",
+      "updatedAt": "2026-12-31T10:23:54.000Z",
       "github": {
-        "stars": 1230,
-        "forks": 91,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1231,
+        "forks": 92,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-custom-supervisor/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/c02caddef32e75e4ba7199c2b7264599df312f00/plugins/claude/agentrq-custom-supervisor/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/de0a6a855458a5008896a17a818195f06ddaa46d/plugins/claude/agentrq-custom-supervisor/.claude-plugin/icon.png"
     },
     {
       "name": "agentrq-workspace",
@@ -289,7 +289,7 @@
         "source": "github",
         "repo": "agentrq/agentrq",
         "path": "plugins/claude/agentrq-workspace",
-        "sha": "c02caddef32e75e4ba7199c2b7264599df312f00"
+        "sha": "de0a6a855458a5008896a17a818195f06ddaa46d"
       },
       "category": "collaboration",
       "strict": true,
@@ -308,17 +308,17 @@
         "contributing": "https://github.com/agentrq/agentrq/blob/main/CONTRIBUTING.md"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-30T10:39:45.000Z",
+      "updatedAt": "2026-12-31T10:23:54.000Z",
       "github": {
-        "stars": 1230,
-        "forks": 91,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1231,
+        "forks": 92,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/claude/agentrq-workspace/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/c02caddef32e75e4ba7199c2b7264599df312f00/plugins/claude/agentrq-workspace/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/agentrq/agentrq/de0a6a855458a5008896a17a818195f06ddaa46d/plugins/claude/agentrq-workspace/.claude-plugin/icon.png"
     },
     {
       "name": "agy",
@@ -358,9 +358,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-19T20:20:16.000Z",
       "github": {
-        "stars": 987,
+        "stars": 988,
         "forks": 70,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -395,9 +395,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-05T03:22:33.000Z",
       "github": {
-        "stars": 772,
+        "stars": 776,
         "forks": 248,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -441,7 +441,7 @@
       "github": {
         "stars": 774,
         "forks": 81,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -483,9 +483,9 @@
       },
       "updatedAt": "2026-12-22T18:23:03.000Z",
       "github": {
-        "stars": 2251,
-        "forks": 250,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2301,
+        "forks": 258,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -531,9 +531,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-07T17:40:48.000Z",
       "github": {
-        "stars": 3483,
-        "forks": 317,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3493,
+        "forks": 322,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -577,9 +577,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-05T20:31:48.000Z",
       "github": {
-        "stars": 3209,
-        "forks": 385,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3222,
+        "forks": 391,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -623,9 +623,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-23T03:56:32.000Z",
       "github": {
-        "stars": 2673,
-        "forks": 180,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2719,
+        "forks": 185,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -671,9 +671,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T02:29:51.000Z",
       "github": {
-        "stars": 611,
+        "stars": 613,
         "forks": 63,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -719,9 +719,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-11-13T08:43:41.000Z",
       "github": {
-        "stars": 834,
-        "forks": 82,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 836,
+        "forks": 83,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -779,9 +779,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-26T14:01:56.000Z",
       "github": {
-        "stars": 759,
+        "stars": 762,
         "forks": 114,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -816,7 +816,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -858,9 +858,9 @@
       "license": "AGPL-3.0",
       "updatedAt": "2026-12-06T20:46:44.000Z",
       "github": {
-        "stars": 1685,
+        "stars": 1689,
         "forks": 66,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -895,9 +895,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-28T13:37:54.000Z",
       "github": {
-        "stars": 7996,
-        "forks": 585,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 8032,
+        "forks": 587,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -912,12 +912,12 @@
         "source": "github",
         "repo": "conorbronsdon/avoid-ai-writing",
         "path": "",
-        "sha": "96380cb5ef7fa0440499fd3641347949b52defa7"
+        "sha": "04bb695e6f7b3888a29fdb25fb6e5cfe88269483"
       },
       "category": "office",
       "strict": true,
       "description": "Audit AI-writing patterns, rewrite text while preserving voice and facts, edit files carefully, and verify that protected content survives the rewrite.",
-      "version": "3.44.1",
+      "version": "3.44.3",
       "displayName": "Avoid AI Writing",
       "homepage": "https://github.com/conorbronsdon/avoid-ai-writing",
       "privacyPolicy": "https://github.com/conorbronsdon/avoid-ai-writing/blob/main/PRIVACY.md",
@@ -949,17 +949,17 @@
         "contributing": "https://github.com/conorbronsdon/avoid-ai-writing/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T08:22:49.000Z",
+      "updatedAt": "2026-12-31T07:15:37.000Z",
       "github": {
-        "stars": 7115,
-        "forks": 615,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 7126,
+        "forks": 614,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".codex-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/conorbronsdon/avoid-ai-writing/96380cb5ef7fa0440499fd3641347949b52defa7/assets/logo-light.svg"
+      "icon": "https://raw.githubusercontent.com/conorbronsdon/avoid-ai-writing/04bb695e6f7b3888a29fdb25fb6e5cfe88269483/assets/logo-light.svg"
     },
     {
       "name": "bama",
@@ -1005,9 +1005,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-05T13:09:56.000Z",
       "github": {
-        "stars": 2377,
+        "stars": 2379,
         "forks": 265,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1053,9 +1053,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-11T02:04:47.000Z",
       "github": {
-        "stars": 2395,
-        "forks": 116,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2399,
+        "forks": 117,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1069,12 +1069,12 @@
         "source": "github",
         "repo": "bitwize-music-studio/claude-ai-music-skills",
         "path": "",
-        "sha": "f43666fb5885981e3a6bda3f40c59d3295124cea"
+        "sha": "9776c4cd31b9c43470ed660b27febb57f4b65b3f"
       },
       "category": "design",
       "strict": true,
       "description": "AI music generation workflow for Suno - album concepts, lyrics, prompts, mastering, release",
-      "version": "0.108.0",
+      "version": "0.109.0",
       "homepage": "https://github.com/bitwize-music-studio/claude-ai-music-skills#readme",
       "author": {
         "name": "bitwize-music"
@@ -1108,11 +1108,11 @@
         "contributing": "https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "CC0-1.0",
-      "updatedAt": "2026-12-30T01:45:54.000Z",
+      "updatedAt": "2026-12-30T21:44:45.000Z",
       "github": {
-        "stars": 814,
-        "forks": 167,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 816,
+        "forks": 169,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1147,7 +1147,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1181,8 +1181,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1214,9 +1214,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-01T17:01:59.000Z",
       "github": {
-        "stars": 1982,
+        "stars": 1983,
         "forks": 125,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1262,7 +1262,7 @@
       "github": {
         "stars": 1635,
         "forks": 77,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1302,9 +1302,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-21T05:22:53.000Z",
       "github": {
-        "stars": 1245,
-        "forks": 262,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1264,
+        "forks": 269,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1318,12 +1318,12 @@
         "source": "github",
         "repo": "karanb192/cache-tax",
         "path": "",
-        "sha": "8ccc1d7c02c3d4c0edf8831742e503bd0166effa"
+        "sha": "aa9398a3bc139702d56f6ddfcc0b7cd65007dae1"
       },
       "category": "coding",
       "strict": true,
       "description": "A Claude Code mod that keeps the one-hour prompt cache warm during breaks and asks before a cold send, showing its estimated rewrite cost. Warming uses model requests and costs tokens. Requires Claude Code 2.1.287+; a five-minute cache is followed from 2.1.337.",
-      "version": "2.8.0",
+      "version": "2.8.1",
       "homepage": "https://cachetax.aidojo.si/",
       "author": {
         "name": "Karan Bansal",
@@ -1346,11 +1346,11 @@
         "contributing": "https://github.com/karanb192/cache-tax/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-24T11:01:53.000Z",
+      "updatedAt": "2026-12-31T05:12:45.000Z",
       "github": {
-        "stars": 539,
+        "stars": 540,
         "forks": 77,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1390,11 +1390,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1444,9 +1444,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-28T09:50:16.000Z",
       "github": {
-        "stars": 1450,
-        "forks": 187,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1458,
+        "forks": 191,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1460,7 +1460,7 @@
         "source": "github",
         "repo": "career-ops-hq/career-ops",
         "path": "",
-        "sha": "9df449500510e78f79003d585a410c52d9c5f029"
+        "sha": "eef6f2f7e45c5d9da831f97a0e6795fb22da3d1a"
       },
       "category": "enhancement",
       "strict": true,
@@ -1490,11 +1490,11 @@
         "contributing": "https://github.com/career-ops-hq/career-ops/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:39:02.000Z",
+      "updatedAt": "2026-12-31T10:46:00.000Z",
       "github": {
-        "stars": 91670,
-        "forks": 16503,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 91889,
+        "forks": 16549,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1535,11 +1535,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1584,11 +1584,11 @@
         "contributing": "https://github.com/kenryu42/cc-safety-net/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T06:12:06.000Z",
+      "updatedAt": "2026-12-31T06:19:55.000Z",
       "github": {
-        "stars": 2330,
-        "forks": 112,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2335,
+        "forks": 114,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1629,9 +1629,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-26T09:59:53.000Z",
       "github": {
-        "stars": 905,
+        "stars": 904,
         "forks": 49,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1688,9 +1688,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-30T08:34:17.000Z",
       "github": {
-        "stars": 1245,
+        "stars": 1247,
         "forks": 109,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1752,9 +1752,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-30T08:34:17.000Z",
       "github": {
-        "stars": 1245,
+        "stars": 1247,
         "forks": 109,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1802,9 +1802,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-30T08:34:17.000Z",
       "github": {
-        "stars": 1245,
+        "stars": 1247,
         "forks": 109,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1868,9 +1868,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-30T08:34:17.000Z",
       "github": {
-        "stars": 1245,
+        "stars": 1247,
         "forks": 109,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1906,9 +1906,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-28T05:33:29.000Z",
       "github": {
-        "stars": 1408,
+        "stars": 1414,
         "forks": 94,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -1953,7 +1953,7 @@
       "github": {
         "stars": 947,
         "forks": 86,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2027,9 +2027,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-15T13:38:27.000Z",
       "github": {
-        "stars": 3263,
-        "forks": 554,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3268,
+        "forks": 556,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2087,7 +2087,7 @@
       "github": {
         "stars": 1017,
         "forks": 116,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2101,12 +2101,12 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "",
-        "sha": "14d5e9ca0a5082411104d6ad4c6ea953056739c2"
+        "sha": "8e020b696d2b47ed0532c46a983c13cc86abb4d6"
       },
       "category": "coding",
       "strict": true,
       "description": "Persistent memory for AI coding agents: the next session starts where the last one left off. Works with Claude Code, Codex, Cursor, OpenCode and more.",
-      "version": "18.3.0",
+      "version": "18.4.0",
       "homepage": "https://github.com/thedotmack/claude-mem#readme",
       "author": {
         "name": "Alex Newman"
@@ -2132,11 +2132,11 @@
         "discussions": "https://github.com/thedotmack/claude-mem/discussions"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T06:48:14.000Z",
+      "updatedAt": "2026-12-31T11:01:42.000Z",
       "github": {
-        "stars": 124615,
-        "forks": 11055,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 124736,
+        "forks": 11073,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2188,9 +2188,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-24T12:50:11.000Z",
       "github": {
-        "stars": 17403,
-        "forks": 1691,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 17421,
+        "forks": 1690,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2246,7 +2246,7 @@
       "github": {
         "stars": 810,
         "forks": 87,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2291,9 +2291,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-14T21:23:24.000Z",
       "github": {
-        "stars": 1727,
-        "forks": 218,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1737,
+        "forks": 219,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2338,9 +2338,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-10T19:51:27.000Z",
       "github": {
-        "stars": 763,
+        "stars": 764,
         "forks": 90,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2386,9 +2386,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T04:04:24.000Z",
       "github": {
-        "stars": 6555,
-        "forks": 5366,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6661,
+        "forks": 5395,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2434,9 +2434,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T04:04:24.000Z",
       "github": {
-        "stars": 6555,
-        "forks": 5366,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6661,
+        "forks": 5395,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2450,7 +2450,7 @@
         "source": "github",
         "repo": "thedotmack/claude-mem",
         "path": "cowork",
-        "sha": "14d5e9ca0a5082411104d6ad4c6ea953056739c2"
+        "sha": "8e020b696d2b47ed0532c46a983c13cc86abb4d6"
       },
       "category": "enhancement",
       "strict": true,
@@ -2477,11 +2477,11 @@
         "discussions": "https://github.com/thedotmack/claude-mem/discussions"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T06:48:14.000Z",
+      "updatedAt": "2026-12-31T11:01:42.000Z",
       "github": {
-        "stars": 124615,
-        "forks": 11055,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 124736,
+        "forks": 11073,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2526,9 +2526,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-23T20:09:29.000Z",
       "github": {
-        "stars": 3030,
-        "forks": 256,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3029,
+        "forks": 258,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2571,11 +2571,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2589,7 +2589,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/code-craftsmanship",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "coding",
       "strict": true,
@@ -2635,17 +2635,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/code-craftsmanship/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/code-craftsmanship/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/code-craftsmanship/.claude-plugin/icon.png"
     },
     {
       "name": "codeman",
@@ -2653,12 +2653,12 @@
         "source": "github",
         "repo": "Ark0N/Codeman",
         "path": "plugins/codeman",
-        "sha": "ca2fef06273b60986d2aadb4e740de75a9726d21"
+        "sha": "d091550d4833780269447c85bb11ceb13615398a"
       },
       "category": "coding",
       "strict": true,
       "description": "Drive Codeman, the self-hosted session manager for AI coding agents, from inside a Claude Code session: spawn worker sessions, prompt them, wait for them, read their answers, clean up. Acts inside a Codeman-managed session; outside one it only reads saved Codex conversations offline.",
-      "version": "1.54.0",
+      "version": "1.55.0",
       "homepage": "https://getcodeman.com",
       "author": {
         "name": "Ark0N",
@@ -2683,11 +2683,11 @@
         "contributing": "https://github.com/Ark0N/Codeman/blob/master/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T23:12:57.000Z",
+      "updatedAt": "2026-12-30T17:59:27.000Z",
       "github": {
         "stars": 877,
         "forks": 145,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2701,12 +2701,12 @@
         "source": "github",
         "repo": "chipfighter/context-attachment-manager",
         "path": "",
-        "sha": "3db0a7c674069feb93cfa9181c423a550d089f31"
+        "sha": "b830376e6a79c1897666571cd683f8d7b6d7b673"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Retrieve earlier images and PDF pages and continue a design review in a new chat. In the same project, automatic Codex handoff can send decisions and requested PNGs to the other provider. Project library access requires separate approval.",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "displayName": "Context Attachment Manager",
       "homepage": "https://github.com/chipfighter/context-attachment-manager",
       "author": {
@@ -2731,11 +2731,11 @@
         "contributing": "https://github.com/chipfighter/context-attachment-manager/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-29T14:28:10.000Z",
+      "updatedAt": "2026-12-31T08:01:43.000Z",
       "github": {
         "stars": 1045,
-        "forks": 97,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 98,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2788,8 +2788,8 @@
       "updatedAt": "2026-12-23T16:44:02.000Z",
       "github": {
         "stars": 854,
-        "forks": 90,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 91,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2838,8 +2838,8 @@
       "updatedAt": "2026-12-23T16:44:02.000Z",
       "github": {
         "stars": 854,
-        "forks": 90,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 91,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2893,7 +2893,7 @@
       "github": {
         "stars": 1025,
         "forks": 93,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2934,9 +2934,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T09:58:43.000Z",
       "github": {
-        "stars": 1062,
-        "forks": 178,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1065,
+        "forks": 181,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -2971,7 +2971,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3006,7 +3006,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3020,12 +3020,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/corporate-strategy",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "coding",
       "strict": true,
       "description": "Portfolio strategy, corporate development, strategic alliances, and scenario planning.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -3046,11 +3046,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3092,9 +3092,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-04T00:49:54.000Z",
       "github": {
-        "stars": 539,
+        "stars": 540,
         "forks": 54,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3138,9 +3138,9 @@
       },
       "updatedAt": "2026-11-23T18:07:48.000Z",
       "github": {
-        "stars": 603,
-        "forks": 33,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 604,
+        "forks": 34,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3154,12 +3154,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/customer-experience",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Support operations, escalation management, voice of customer, and self-service. Owns what the customer experiences after the sale.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -3180,11 +3180,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3198,12 +3198,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/data-analytics",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "data",
       "strict": true,
       "description": "Data governance, warehouse and semantic modeling, business intelligence, and AI/ML governance.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -3225,11 +3225,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3264,7 +3264,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3278,12 +3278,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/demand-generation",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Organic and paid acquisition, conversion, measurement, experimentation, lifecycle messaging, and distribution.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -3305,11 +3305,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3344,7 +3344,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3404,9 +3404,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-28T15:45:40.000Z",
       "github": {
-        "stars": 5443,
-        "forks": 447,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 5448,
+        "forks": 448,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3451,7 +3451,7 @@
       "github": {
         "stars": 729,
         "forks": 106,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3498,7 +3498,7 @@
       "github": {
         "stars": 729,
         "forks": 106,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3545,7 +3545,7 @@
       "github": {
         "stars": 729,
         "forks": 106,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3596,7 +3596,7 @@
       "github": {
         "stars": 729,
         "forks": 106,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3695,9 +3695,9 @@
       "license": "AGPL-3.0",
       "updatedAt": "2026-12-22T18:17:38.000Z",
       "github": {
-        "stars": 1056,
-        "forks": 176,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1059,
+        "forks": 177,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3711,12 +3711,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-code",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for writing, changing, and simplifying code.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Code",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3738,11 +3738,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3756,12 +3756,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-core",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Cross-project workflows for planning, implementation, review, verification, and delivery.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Core",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3783,11 +3783,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3801,12 +3801,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-design",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "design",
       "strict": true,
       "description": "DStack workflows for interface design, prototypes, and visual fidelity.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Design",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3828,11 +3828,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3846,12 +3846,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-git",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "Git workflows for commits, branches, GitHub pull requests, GitLab merge requests, review feedback, and issues.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Git",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3873,11 +3873,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3891,12 +3891,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-infra",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for CI, deployment, observability, cost, and infrastructure tooling.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Infra",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3918,11 +3918,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3936,12 +3936,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-knowledge",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for memory, session continuity, decision records, and retrospectives.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Knowledge",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -3963,11 +3963,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -3981,12 +3981,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-learn",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for teaching, explaining, and onboarding.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Learn",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4008,11 +4008,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4026,12 +4026,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-marketing",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for marketing and viral growth, from audience research to opportunity scouting.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Marketing",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4053,11 +4053,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4071,12 +4071,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-native",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for native systems, toolchains, and performance.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Native",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4098,11 +4098,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4116,12 +4116,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-performance",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for measured performance: hardware kernels, profilers, byte budgets, and optimization proof.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Performance",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4143,11 +4143,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4161,12 +4161,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-planning",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for shaping intent into approved plans, specs, and task lists.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Planning",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4188,11 +4188,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4206,12 +4206,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-research",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "science",
       "strict": true,
       "description": "DStack workflows for source-backed investigation, verification, and design rationale.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Research",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4233,11 +4233,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4251,12 +4251,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-review",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for reviewing diffs, branches, and implementations against their specs.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Review",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4278,11 +4278,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4296,12 +4296,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-run",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for executing plans, orchestrating subagents, and bounded autonomous loops.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Run",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4323,11 +4323,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4341,12 +4341,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-rust",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for Rust development: cargo, async, FFI, cross-compilation, debugging, and unsafe review.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Rust",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4368,11 +4368,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4386,12 +4386,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-security",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for security review, vulnerability triage, and defensive implementation.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Security",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4413,11 +4413,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4431,12 +4431,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-skills",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "collaboration",
       "strict": true,
       "description": "DStack workflows for authoring, auditing, benchmarking, and publishing agent skills.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Skills",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4458,11 +4458,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4476,12 +4476,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-testing",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for tests, properties, mutation, and behavioral verification.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Testing",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4503,11 +4503,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4521,12 +4521,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-typescript",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "coding",
       "strict": true,
       "description": "DStack workflows for modern TypeScript development.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack TypeScript",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4548,11 +4548,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4566,12 +4566,12 @@
         "source": "github",
         "repo": "gosuda/The-Dalcom-Skills",
         "path": "plugins/dstack-writing",
-        "sha": "7ac38a249acb7f5a6e32538a433efb3fc61d4ac1"
+        "sha": "e119f695b9ee418b20f96fec9bb4fc21f5c34e20"
       },
       "category": "office",
       "strict": true,
       "description": "DStack workflows for documentation, editorial prose, and copy.",
-      "version": "3.1.12",
+      "version": "3.1.13",
       "displayName": "DStack Writing",
       "homepage": "https://github.com/gosuda/The-Dalcom-Skills",
       "author": {
@@ -4593,11 +4593,11 @@
         "contributing": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T09:21:34.000Z",
+      "updatedAt": "2026-12-30T18:53:09.000Z",
       "github": {
         "stars": 946,
         "forks": 2,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4635,11 +4635,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4653,7 +4653,7 @@
         "source": "github",
         "repo": "google/elephant-goldfish-model",
         "path": "",
-        "sha": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496"
+        "sha": "74cb79cc3eaf0a0061aaeede6444529af1acfde0"
       },
       "category": "office",
       "strict": true,
@@ -4678,17 +4678,17 @@
         "contributing": "https://github.com/google/elephant-goldfish-model/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T02:26:46.000Z",
+      "updatedAt": "2026-12-30T17:39:02.000Z",
       "github": {
-        "stars": 28702,
-        "forks": 2157,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 28770,
+        "forks": 2165,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/google/elephant-goldfish-model/b3f67f34b64fa86fee6fb5998915a2f1fb5cb496/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/google/elephant-goldfish-model/74cb79cc3eaf0a0061aaeede6444529af1acfde0/.claude-plugin/icon.png"
     },
     {
       "name": "elixir-phoenix",
@@ -4712,11 +4712,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4758,7 +4758,7 @@
       "github": {
         "stars": 1512,
         "forks": 110,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4793,7 +4793,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4807,12 +4807,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/executive",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Direction, capital and attention allocation, cross-functional arbitration, strategy validation, and the method for structuring the organization itself.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -4831,11 +4831,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4849,12 +4849,12 @@
         "source": "github",
         "repo": "EL4CTEO/fast-anything",
         "path": "",
-        "sha": "36630542c4b1325336e7cb7f14457fc0bec46750"
+        "sha": "09f68256db183b3892a46a2b9145d6cd53992c70"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Profile real workloads, check for memory leaks, reduce CPU or GPU costs and verify changes in private copies.",
-      "version": "4.0.1",
+      "version": "4.5.0",
       "homepage": "https://github.com/EL4CTEO/fast-anything",
       "author": {
         "name": "EL4CTEO"
@@ -4873,11 +4873,11 @@
         "discussions": "https://github.com/EL4CTEO/fast-anything/discussions"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T12:33:42.000Z",
+      "updatedAt": "2026-12-30T21:03:41.000Z",
       "github": {
-        "stars": 8634,
-        "forks": 688,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 8729,
+        "forks": 698,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4916,9 +4916,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-30T08:03:23.000Z",
       "github": {
-        "stars": 585,
+        "stars": 588,
         "forks": 102,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4932,12 +4932,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/finance",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "data",
       "strict": true,
       "description": "Financial modeling, budgeting and forecasting, unit economics, and financial decision support.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -4957,11 +4957,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -4997,7 +4997,7 @@
       "github": {
         "stars": 570,
         "forks": 24,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5041,9 +5041,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-16T16:57:59.000Z",
       "github": {
-        "stars": 8776,
-        "forks": 832,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 8789,
+        "forks": 831,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5081,7 +5081,7 @@
       "github": {
         "stars": 739,
         "forks": 64,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5126,7 +5126,7 @@
       "github": {
         "stars": 739,
         "forks": 64,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5167,9 +5167,9 @@
       "license": "MIT",
       "updatedAt": "2026-08-23T01:09:21.000Z",
       "github": {
-        "stars": 1615,
-        "forks": 102,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1618,
+        "forks": 103,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5211,9 +5211,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-22T07:08:20.000Z",
       "github": {
-        "stars": 1107,
+        "stars": 1109,
         "forks": 99,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5227,7 +5227,7 @@
         "source": "github",
         "repo": "AThevon/genjutsu",
         "path": "",
-        "sha": "49f988cbb1a81b83ce9637debc15b025e660a179"
+        "sha": "f42b9ab8bfe094df825a4c2d11def049ee9cd8a6"
       },
       "category": "coding",
       "strict": true,
@@ -5261,17 +5261,17 @@
         "discussions": "https://github.com/AThevon/genjutsu/discussions",
         "contributing": "https://github.com/AThevon/genjutsu/blob/main/CONTRIBUTING.md"
       },
-      "updatedAt": "2026-12-23T03:04:37.000Z",
+      "updatedAt": "2026-12-30T18:13:54.000Z",
       "github": {
-        "stars": 1082,
+        "stars": 1085,
         "forks": 80,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": ".claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/AThevon/genjutsu/49f988cbb1a81b83ce9637debc15b025e660a179/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/AThevon/genjutsu/f42b9ab8bfe094df825a4c2d11def049ee9cd8a6/.claude-plugin/icon.png"
     },
     {
       "name": "gtrk",
@@ -5311,9 +5311,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-23T18:04:45.000Z",
       "github": {
-        "stars": 863,
+        "stars": 864,
         "forks": 4,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5348,7 +5348,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5405,9 +5405,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-15T19:45:23.000Z",
       "github": {
-        "stars": 9488,
+        "stars": 9492,
         "forks": 1359,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5421,12 +5421,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "claude-directory/headcount-go-to-market",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "48 Headcount skills for marketing, demand generation, revenue, and customer experience.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "displayName": "Headcount: Go-to-Market",
       "homepage": "https://cbrock84.github.io/headcount/skills/",
       "author": {
@@ -5448,11 +5448,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5466,12 +5466,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "claude-directory/headcount-leadership",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "office",
       "strict": true,
       "description": "38 Headcount skills for the CEO's office, strategy, program office, legal and risk, and security.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "displayName": "Headcount: Leadership & Risk",
       "homepage": "https://cbrock84.github.io/headcount/skills/",
       "author": {
@@ -5494,11 +5494,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5512,12 +5512,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "claude-directory/headcount-operations",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "44 Headcount skills for finance, operations, people, and data and analytics.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "displayName": "Headcount: Finance, People & Ops",
       "homepage": "https://cbrock84.github.io/headcount/skills/",
       "author": {
@@ -5539,11 +5539,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5557,12 +5557,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "claude-directory/headcount-product-technology",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "42 Headcount skills for product, technology, and IT operations.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "displayName": "Headcount: Product & Technology",
       "homepage": "https://cbrock84.github.io/headcount/skills/",
       "author": {
@@ -5584,11 +5584,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5602,12 +5602,12 @@
         "source": "github",
         "repo": "kitfunso/hippo-memory",
         "path": "extensions/claude-code-plugin",
-        "sha": "f408454c1db0c2eda4c3ea1ec6eed2c265d17d36"
+        "sha": "6174fdd39435d2ecf85fe7dce67705433a720360"
       },
       "category": "enhancement",
       "strict": true,
       "description": "One memory for every agent you'll ever use. Hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store.",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "homepage": "https://github.com/kitfunso/hippo-memory",
       "author": {
         "name": "Keith So",
@@ -5621,11 +5621,11 @@
         "contributing": "https://github.com/kitfunso/hippo-memory/blob/master/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:46:28.000Z",
+      "updatedAt": "2026-12-31T11:04:33.000Z",
       "github": {
-        "stars": 811,
+        "stars": 812,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5659,9 +5659,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-20T03:26:07.000Z",
       "github": {
-        "stars": 2565,
-        "forks": 358,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2638,
+        "forks": 367,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5702,9 +5702,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-16T07:42:05.000Z",
       "github": {
-        "stars": 1685,
+        "stars": 1686,
         "forks": 112,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5747,9 +5747,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T11:19:37.000Z",
       "github": {
-        "stars": 802,
+        "stars": 803,
         "forks": 177,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5795,9 +5795,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-08T19:05:10.000Z",
       "github": {
-        "stars": 5577,
-        "forks": 563,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 5595,
+        "forks": 566,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5833,9 +5833,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-10T06:09:59.000Z",
       "github": {
-        "stars": 68193,
-        "forks": 4023,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 68292,
+        "forks": 4032,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5890,9 +5890,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-15T13:01:46.000Z",
       "github": {
-        "stars": 2742,
+        "stars": 2747,
         "forks": 290,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5938,9 +5938,9 @@
       },
       "updatedAt": "2026-12-25T15:59:12.000Z",
       "github": {
-        "stars": 7394,
+        "stars": 7398,
         "forks": 135,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -5984,9 +5984,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T01:11:09.000Z",
       "github": {
-        "stars": 571,
+        "stars": 573,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6000,12 +6000,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/it-operations",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Corporate IT: service desk, systems and network administration, virtualization and cloud, telephony and conferencing, endpoints, assets, identity lifecycle, and backup and recovery.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -6029,11 +6029,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6075,11 +6075,11 @@
         "issues": "https://github.com/fcakyon/labrat/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-29T13:05:50.000Z",
+      "updatedAt": "2026-12-30T12:18:11.000Z",
       "github": {
         "stars": 515,
         "forks": 42,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6093,7 +6093,7 @@
         "source": "github",
         "repo": "mvanhorn/last30days-skill",
         "path": "",
-        "sha": "9e8da8e096b8c15d1e93406d649b7ca80a78f94c"
+        "sha": "9b89f81a79a0669066d2fcb3345424435c377040"
       },
       "category": "coding",
       "strict": true,
@@ -6129,11 +6129,11 @@
         "contributing": "https://github.com/mvanhorn/last30days-skill/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T06:27:53.000Z",
+      "updatedAt": "2026-12-31T06:29:41.000Z",
       "github": {
-        "stars": 88911,
-        "forks": 7909,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 89102,
+        "forks": 7940,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6176,9 +6176,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-08T18:01:56.000Z",
       "github": {
-        "stars": 1820,
+        "stars": 1832,
         "forks": 155,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6220,7 +6220,7 @@
       "github": {
         "stars": 512,
         "forks": 24,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6234,12 +6234,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/legal-risk",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "data",
       "strict": true,
       "description": "Contract review, privacy and data protection, enterprise risk, corporate governance, compliance, and audit readiness. Reviewer-class: its findings are not overrulable by the department under review.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -6260,11 +6260,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6304,9 +6304,9 @@
       },
       "updatedAt": "2026-11-23T04:53:46.000Z",
       "github": {
-        "stars": 781,
+        "stars": 791,
         "forks": 83,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6338,9 +6338,9 @@
       },
       "updatedAt": "2026-11-26T09:48:06.000Z",
       "github": {
-        "stars": 34571,
-        "forks": 4589,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 34815,
+        "forks": 4625,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6375,7 +6375,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6420,9 +6420,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T03:59:16.000Z",
       "github": {
-        "stars": 1320,
+        "stars": 1322,
         "forks": 139,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6460,11 +6460,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6478,12 +6478,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/marketing",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Positioning, content strategy and production, social and video, brand voice, copywriting, PR, and partnerships.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -6504,11 +6504,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6522,7 +6522,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/marketing-cro",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "collaboration",
       "strict": true,
@@ -6555,17 +6555,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/marketing-cro/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/marketing-cro/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/marketing-cro/.claude-plugin/icon.png"
     },
     {
       "name": "marketing-skills",
@@ -6594,9 +6594,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T08:53:44.000Z",
       "github": {
-        "stars": 69554,
-        "forks": 10439,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 70261,
+        "forks": 10519,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6642,11 +6642,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6690,9 +6690,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-22T07:11:22.000Z",
       "github": {
-        "stars": 526,
+        "stars": 527,
         "forks": 97,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6734,9 +6734,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-09T17:04:21.000Z",
       "github": {
-        "stars": 2524,
-        "forks": 327,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2532,
+        "forks": 326,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6750,7 +6750,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/metaskills",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "collaboration",
       "strict": true,
@@ -6795,17 +6795,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/metaskills/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/metaskills/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/metaskills/.claude-plugin/icon.png"
     },
     {
       "name": "misakanet",
@@ -6813,12 +6813,12 @@
         "source": "github",
         "repo": "Ikalus1988/MisakaNet",
         "path": "",
-        "sha": "f6702e1d59382b49c19fbc44d5f8d7162d59657e"
+        "sha": "a14e78858c1cac0c1e083665c3af3d92b5ad12a6"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Failure-memory network for AI coding agents: search evidence-rated failure lessons before re-debugging, and turn new failures into shared knowledge.",
-      "version": "3.63.0",
+      "version": "3.69.3",
       "homepage": "https://misakanet.org",
       "author": {
         "name": "Ikalus1988",
@@ -6843,11 +6843,11 @@
         "contributing": "https://github.com/Ikalus1988/MisakaNet/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T10:36:46.000Z",
+      "updatedAt": "2026-12-31T10:55:56.000Z",
       "github": {
         "stars": 549,
-        "forks": 236,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 238,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6891,11 +6891,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6940,11 +6940,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -6979,7 +6979,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7013,7 +7013,7 @@
       "github": {
         "stars": 726,
         "forks": 44,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7059,7 +7059,7 @@
       "github": {
         "stars": 1385,
         "forks": 0,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7092,9 +7092,9 @@
       "license": "MIT",
       "updatedAt": "2026-09-30T13:31:42.000Z",
       "github": {
-        "stars": 6812,
-        "forks": 958,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6838,
+        "forks": 962,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7130,9 +7130,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-29T08:00:33.000Z",
       "github": {
-        "stars": 4462,
-        "forks": 557,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4464,
+        "forks": 558,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7146,7 +7146,7 @@
         "source": "github",
         "repo": "eugeniughelbur/obsidian-second-brain",
         "path": "",
-        "sha": "e03135a382ec21e38d6168be1d9f96de901c9e28"
+        "sha": "3da4918ff6f05d97ac8a89d65c239b8cf693cc72"
       },
       "category": "office",
       "strict": true,
@@ -7166,11 +7166,11 @@
         "contributing": "https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-29T14:34:52.000Z",
+      "updatedAt": "2026-12-30T23:56:59.000Z",
       "github": {
-        "stars": 5826,
-        "forks": 712,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 5831,
+        "forks": 716,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7184,12 +7184,12 @@
         "source": "github",
         "repo": "nyldn/claude-octopus",
         "path": "",
-        "sha": "7bf642a26a6a23bb0c16681d6dd1674e9ef11125"
+        "sha": "b25d49ef5d730b7c48f2aa8a1ec757adcfec7075"
       },
-      "category": "office",
+      "category": "enhancement",
       "strict": true,
-      "description": "v12.3.12 — Check saved decision-list structure and require moderator notes in blinded Debate. Run /octo:setup.",
-      "version": "12.3.12",
+      "description": "v12.3.16 — Staged Review verifies the saved diff and checks both required intent sections. Run /octo:setup.",
+      "version": "12.3.16",
       "homepage": "https://github.com/nyldn/claude-octopus",
       "author": {
         "name": "nyldn",
@@ -7218,11 +7218,11 @@
         "contributing": "https://github.com/nyldn/claude-octopus/blob/main/docs/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:32:12.000Z",
+      "updatedAt": "2026-12-31T10:52:18.000Z",
       "github": {
-        "stars": 4626,
-        "forks": 428,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4628,
+        "forks": 431,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7265,9 +7265,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-02T19:53:30.000Z",
       "github": {
-        "stars": 494,
+        "stars": 493,
         "forks": 81,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7281,12 +7281,12 @@
         "source": "github",
         "repo": "OpenOSINT/OpenOSINT",
         "path": "",
-        "sha": "09100396712290a1ae87e53b214616e798f00070"
+        "sha": "05bc5a31eda6d3bfcd0222e426b47448e42abb8a"
       },
       "category": "enhancement",
       "strict": true,
       "description": "Passive OSINT and external exposure checks for domains, IPs and organizations: skills /osint and /exposure plus the OpenOSINT MCP server (passive mode).",
-      "version": "2.43.3",
+      "version": "2.44.0",
       "homepage": "https://openosint.tech",
       "author": {
         "name": "OpenOSINT",
@@ -7309,11 +7309,11 @@
         "contributing": "https://github.com/OpenOSINT/OpenOSINT/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T15:07:49.000Z",
+      "updatedAt": "2026-12-31T11:00:16.000Z",
       "github": {
-        "stars": 2163,
+        "stars": 2164,
         "forks": 338,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7362,9 +7362,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-30T06:50:22.000Z",
       "github": {
-        "stars": 1698,
-        "forks": 119,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1699,
+        "forks": 121,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7378,12 +7378,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/operations",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Program management, process design, vendor and supplier management, and operational delivery.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -7403,11 +7403,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7442,9 +7442,9 @@
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-27T16:38:35.000Z",
       "github": {
-        "stars": 548,
+        "stars": 549,
         "forks": 20,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7489,11 +7489,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7507,12 +7507,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/people",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Org design, hiring and interviewing, compensation and leveling, and workforce planning.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -7533,11 +7533,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7578,11 +7578,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7617,7 +7617,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7664,9 +7664,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-13T08:43:39.000Z",
       "github": {
-        "stars": 14592,
-        "forks": 1814,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 14677,
+        "forks": 1824,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7700,8 +7700,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7715,12 +7715,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/pmo",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Enterprise program management office: portfolio governance, program and project delivery, dependencies and delivery risk, benefits realization, and adoption.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -7741,11 +7741,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7783,9 +7783,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-14T17:44:57.000Z",
       "github": {
-        "stars": 222249,
-        "forks": 13245,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 222959,
+        "forks": 13302,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7832,11 +7832,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7877,11 +7877,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7946,11 +7946,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -7964,7 +7964,7 @@
         "source": "github",
         "repo": "NahumLitvin/prismantis",
         "path": "codex",
-        "sha": "d5638e6688b131dc0dd63f009321ab3b76fdd87a"
+        "sha": "55088f18c89fbc588549e93560e09bcdbbf13f86"
       },
       "category": "coding",
       "strict": true,
@@ -7979,11 +7979,11 @@
         "contributing": "https://github.com/NahumLitvin/prismantis/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T06:44:33.000Z",
+      "updatedAt": "2026-12-30T14:27:08.000Z",
       "github": {
-        "stars": 593,
+        "stars": 595,
         "forks": 96,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8023,11 +8023,11 @@
         "contributing": "https://github.com/microsoft/power-platform-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:09.000Z",
+      "updatedAt": "2026-12-31T04:35:02.000Z",
       "github": {
-        "stars": 1272,
-        "forks": 259,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1277,
+        "forks": 260,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8041,12 +8041,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/product",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "design",
       "strict": true,
       "description": "Product strategy, UX and usability audit, design systems, interface craft, brand expression, and visual direction.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -8067,11 +8067,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8085,7 +8085,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/product-innovation",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "coding",
       "strict": true,
@@ -8116,17 +8116,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/product-innovation/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/product-innovation/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/product-innovation/.claude-plugin/icon.png"
     },
     {
       "name": "product-strategy",
@@ -8134,7 +8134,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/product-strategy",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "coding",
       "strict": true,
@@ -8170,17 +8170,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/product-strategy/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/product-strategy/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/product-strategy/.claude-plugin/icon.png"
     },
     {
       "name": "pstack",
@@ -8188,12 +8188,12 @@
         "source": "github",
         "repo": "michael-denyer/pstack-claude",
         "path": "plugins/pstack",
-        "sha": "7a08148e166b5a0f1596f831bfb7aa66234489c5"
+        "sha": "eeeed4acaf1d6b6cf4680b48c3d1510f659b8a68"
       },
       "category": "coding",
       "strict": true,
       "description": "If you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence. Ported from cursor/plugins/pstack to Claude Code. Original pstack by Lauren Tan (poteto).",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "displayName": "pstack (Claude Code port)",
       "homepage": "https://github.com/michael-denyer/pstack-claude",
       "author": {
@@ -8227,11 +8227,11 @@
         "contributing": "https://github.com/michael-denyer/pstack-claude/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T07:04:58.000Z",
+      "updatedAt": "2026-12-30T16:21:24.000Z",
       "github": {
-        "stars": 5953,
+        "stars": 5969,
         "forks": 571,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8277,7 +8277,7 @@
       "github": {
         "stars": 568,
         "forks": 48,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8326,7 +8326,7 @@
       "github": {
         "stars": 568,
         "forks": 48,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8370,7 +8370,7 @@
       "github": {
         "stars": 779,
         "forks": 46,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8414,9 +8414,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T04:04:24.000Z",
       "github": {
-        "stars": 6555,
-        "forks": 5366,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6661,
+        "forks": 5395,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8458,9 +8458,9 @@
       "license": "MIT",
       "updatedAt": "2026-11-19T16:36:37.000Z",
       "github": {
-        "stars": 2805,
-        "forks": 154,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 2818,
+        "forks": 155,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8494,8 +8494,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8509,12 +8509,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/revenue",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "collaboration",
       "strict": true,
       "description": "Outbound, sales enablement, revenue operations, pricing and packaging, activation, retention, and referrals.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -8535,11 +8535,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8573,8 +8573,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8609,7 +8609,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8658,11 +8658,11 @@
         "discussions": "https://github.com/oliver-kriska/claude-elixir-phoenix/discussions"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-23T10:11:01.000Z",
+      "updatedAt": "2026-12-30T16:28:36.000Z",
       "github": {
         "stars": 584,
         "forks": 47,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8676,7 +8676,7 @@
         "source": "github",
         "repo": "erkamyaman/safe-anything",
         "path": "plugin",
-        "sha": "1511444ab64bbaa2b94d200d3dd483afc68de36d"
+        "sha": "f5e7ab06d9978a273c83b39b82eb19087efcefb8"
       },
       "category": "enhancement",
       "strict": true,
@@ -8703,11 +8703,11 @@
         "contributing": "https://github.com/erkamyaman/safe-anything/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:41:44.000Z",
+      "updatedAt": "2026-12-31T08:58:01.000Z",
       "github": {
-        "stars": 1405,
-        "forks": 192,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 1408,
+        "forks": 193,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8721,7 +8721,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/sales-influence",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "collaboration",
       "strict": true,
@@ -8754,17 +8754,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/sales-influence/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/sales-influence/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/sales-influence/.claude-plugin/icon.png"
     },
     {
       "name": "scope-guard",
@@ -8793,7 +8793,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8807,12 +8807,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/security",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "coding",
       "strict": true,
       "description": "Threat modeling, security architecture review, incident response, vulnerability management, and access and identity. Reviewer-class: blocking findings are not overrulable by the department under review.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -8834,11 +8834,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8882,9 +8882,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-17T02:54:42.000Z",
       "github": {
-        "stars": 1150,
+        "stars": 1151,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8918,8 +8918,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8933,7 +8933,7 @@
         "source": "github",
         "repo": "sno-ai/agent-skills",
         "path": "",
-        "sha": "5a0f3331ed79857f6cd07206a879c78081ba93ac"
+        "sha": "3163edffcf6f25f2f452ed9d357d41f8ddfaccd8"
       },
       "category": "enhancement",
       "strict": true,
@@ -8959,11 +8959,11 @@
         "contributing": "https://github.com/sno-ai/agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T00:16:06.000Z",
+      "updatedAt": "2026-12-30T16:07:22.000Z",
       "github": {
-        "stars": 892,
-        "forks": 668,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 893,
+        "forks": 670,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -8977,7 +8977,7 @@
         "source": "github",
         "repo": "sno-ai/agent-skills",
         "path": "plugins/sno-agent-skills-standalone",
-        "sha": "5a0f3331ed79857f6cd07206a879c78081ba93ac"
+        "sha": "3163edffcf6f25f2f452ed9d357d41f8ddfaccd8"
       },
       "category": "coding",
       "strict": true,
@@ -9005,11 +9005,11 @@
         "contributing": "https://github.com/sno-ai/agent-skills/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T00:16:06.000Z",
+      "updatedAt": "2026-12-30T16:07:22.000Z",
       "github": {
-        "stars": 892,
-        "forks": 668,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 893,
+        "forks": 670,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9055,9 +9055,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-20T07:20:15.000Z",
       "github": {
-        "stars": 707,
-        "forks": 80,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 710,
+        "forks": 83,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9100,9 +9100,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-14T07:40:45.000Z",
       "github": {
-        "stars": 590,
+        "stars": 589,
         "forks": 72,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9139,9 +9139,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-14T07:40:45.000Z",
       "github": {
-        "stars": 590,
+        "stars": 589,
         "forks": 72,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9184,9 +9184,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-28T13:09:37.000Z",
       "github": {
-        "stars": 4291,
+        "stars": 4292,
         "forks": 90,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9231,8 +9231,8 @@
       "updatedAt": "2026-12-27T13:39:12.000Z",
       "github": {
         "stars": 605,
-        "forks": 106,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 108,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9246,7 +9246,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/strategy-growth",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "collaboration",
       "strict": true,
@@ -9282,17 +9282,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/strategy-growth/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/strategy-growth/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/strategy-growth/.claude-plugin/icon.png"
     },
     {
       "name": "systems-architecture",
@@ -9300,7 +9300,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/systems-architecture",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "data",
       "strict": true,
@@ -9337,17 +9337,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/systems-architecture/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/systems-architecture/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/systems-architecture/.claude-plugin/icon.png"
     },
     {
       "name": "team",
@@ -9378,9 +9378,9 @@
       "license": "MIT",
       "updatedAt": "2026-12-14T07:40:45.000Z",
       "github": {
-        "stars": 590,
+        "stars": 589,
         "forks": 72,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9394,7 +9394,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/team-motivation",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "collaboration",
       "strict": true,
@@ -9429,17 +9429,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/team-motivation/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/team-motivation/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/team-motivation/.claude-plugin/icon.png"
     },
     {
       "name": "technology",
@@ -9447,12 +9447,12 @@
         "source": "github",
         "repo": "cbrock84/headcount",
         "path": "plugins/technology",
-        "sha": "9111bbded5f48551257eb3230888e11ca4ec0111"
+        "sha": "c2eca3d9161c76da7769a821add87e3637345d46"
       },
       "category": "coding",
       "strict": true,
       "description": "Architecture, engineering delivery, development discipline, debugging, review, and AI and automation systems.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/cbrock84/headcount",
       "author": {
         "name": "Chris Brock"
@@ -9473,11 +9473,11 @@
         "contributing": "https://github.com/cbrock84/headcount/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T10:30:09.000Z",
+      "updatedAt": "2026-12-31T07:15:14.000Z",
       "github": {
-        "stars": 2667,
+        "stars": 2671,
         "forks": 438,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9491,7 +9491,7 @@
         "source": "github",
         "repo": "zenbu-labs/terminal-browser",
         "path": "claude-code-plugin",
-        "sha": "9148a6164bcb04114e99a6e2cf0f0c5a493d794a"
+        "sha": "4cf3a4cf1c08c21935958e1341e276e6552adb0b"
       },
       "category": "enhancement",
       "strict": true,
@@ -9512,11 +9512,11 @@
         "issues": "https://github.com/zenbu-labs/terminal-browser/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:42:49.000Z",
+      "updatedAt": "2026-12-31T10:33:21.000Z",
       "github": {
-        "stars": 5532,
-        "forks": 297,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 5536,
+        "forks": 299,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9567,7 +9567,7 @@
       "github": {
         "stars": 613,
         "forks": 113,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9601,8 +9601,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9637,7 +9637,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9651,7 +9651,7 @@
         "source": "github",
         "repo": "alexgreensh/token-optimizer",
         "path": "cowork/to-hook-probe",
-        "sha": "201e8ab6c545a3d83bb42ff7f8490c73c5627fb7"
+        "sha": "90d67d36773a48fa304f7159c33c32f4b9f3a1c3"
       },
       "category": "enhancement",
       "strict": true,
@@ -9673,11 +9673,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-30T06:45:03.000Z",
+      "updatedAt": "2026-12-31T10:36:52.000Z",
       "github": {
-        "stars": 3431,
-        "forks": 270,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3437,
+        "forks": 273,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9691,12 +9691,12 @@
         "source": "github",
         "repo": "alexgreensh/token-optimizer",
         "path": "",
-        "sha": "201e8ab6c545a3d83bb42ff7f8490c73c5627fb7"
+        "sha": "90d67d36773a48fa304f7159c33c32f4b9f3a1c3"
       },
       "category": "coding",
       "strict": true,
       "description": "Audit, fix, and monitor Claude Code context window usage. Find the ghost tokens.",
-      "version": "5.13.90",
+      "version": "5.13.91",
       "homepage": "https://github.com/alexgreensh/token-optimizer",
       "author": {
         "name": "Alex Greenshpun",
@@ -9716,11 +9716,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-30T06:45:03.000Z",
+      "updatedAt": "2026-12-31T10:36:52.000Z",
       "github": {
-        "stars": 3431,
-        "forks": 270,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3437,
+        "forks": 273,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9734,12 +9734,12 @@
         "source": "github",
         "repo": "alexgreensh/token-optimizer",
         "path": "cowork/token-optimizer",
-        "sha": "201e8ab6c545a3d83bb42ff7f8490c73c5627fb7"
+        "sha": "90d67d36773a48fa304f7159c33c32f4b9f3a1c3"
       },
       "category": "coding",
       "strict": true,
       "description": "Token Optimizer for Claude Cowork: self-contained plugin with full skills and Cowork-native hooks (UserPromptSubmit, PreToolUse, PostToolUse, Stop). Install THIS in Cowork; the standard token-optimizer entry is for desktop Claude Code.",
-      "version": "5.13.90",
+      "version": "5.13.91",
       "homepage": "https://github.com/alexgreensh/token-optimizer",
       "author": {
         "name": "Alex Greenshpun",
@@ -9759,11 +9759,11 @@
         "releases": "https://github.com/alexgreensh/token-optimizer/releases",
         "issues": "https://github.com/alexgreensh/token-optimizer/issues"
       },
-      "updatedAt": "2026-12-30T06:45:03.000Z",
+      "updatedAt": "2026-12-31T10:36:52.000Z",
       "github": {
-        "stars": 3431,
-        "forks": 270,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 3437,
+        "forks": 273,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9798,7 +9798,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9830,7 +9830,7 @@
       "github": {
         "stars": 784,
         "forks": 94,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9844,7 +9844,7 @@
         "source": "github",
         "repo": "nyldn/claude-octopus",
         "path": "vendors/ui-ux-pro-max-skill",
-        "sha": "7bf642a26a6a23bb0c16681d6dd1674e9ef11125"
+        "sha": "b25d49ef5d730b7c48f2aa8a1ec757adcfec7075"
       },
       "category": "design",
       "strict": true,
@@ -9874,11 +9874,11 @@
         "contributing": "https://github.com/nyldn/claude-octopus/blob/main/docs/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:32:12.000Z",
+      "updatedAt": "2026-12-31T10:52:18.000Z",
       "github": {
-        "stars": 4626,
-        "forks": 428,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4628,
+        "forks": 431,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9923,9 +9923,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T14:25:05.000Z",
       "github": {
-        "stars": 1014,
+        "stars": 1015,
         "forks": 98,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9971,11 +9971,11 @@
         "contributing": "https://github.com/rehan-remade/universal-modder/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-30T06:26:57.000Z",
+      "updatedAt": "2026-12-31T06:27:53.000Z",
       "github": {
-        "stars": 10412,
-        "forks": 1193,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 10426,
+        "forks": 1198,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -9989,7 +9989,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/ux-design",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "design",
       "strict": true,
@@ -10030,17 +10030,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/ux-design/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/ux-design/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/ux-design/.claude-plugin/icon.png"
     },
     {
       "name": "verify-board",
@@ -10069,7 +10069,7 @@
       "github": {
         "stars": 769,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -10107,9 +10107,9 @@
       "license": "MIT",
       "updatedAt": "2026-10-09T09:37:21.000Z",
       "github": {
-        "stars": 4551,
-        "forks": 183,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4552,
+        "forks": 182,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -10123,12 +10123,12 @@
         "source": "github",
         "repo": "zenstory-ai/video-recap-skills",
         "path": "",
-        "sha": "d52e6f6d6498503f13ae60861ce51587e015f872"
+        "sha": "9f0a3c6591493e9bb409e5e0053f37002b7bec32"
       },
       "category": "design",
       "strict": true,
       "description": "Four-layer AI video editing and recap skill pack across 4 playbooks (montage, dialogue fastcut, commentary short, long-form recap), atomic CLIs (tighten, separate, beats, reframe, kinetic text, dual-layer QA), local open-source ONNX models, and timeline.json v3. 四层体系化 AI 视频剪辑与解说技能包：四大片型 Playbook、极简拉片、去空隙精剪/人声分离/BGM卡点/横转竖/通用花字原子 CLI、全维度双层质检与剪映导出。",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "homepage": "https://github.com/zenstory-ai/video-recap-skills",
       "author": {
         "name": "PiteChen"
@@ -10141,11 +10141,11 @@
         "contributing": "https://github.com/zenstory-ai/.github/blob/main/CONTRIBUTING.md"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T04:04:45.000Z",
+      "updatedAt": "2026-12-31T05:36:00.000Z",
       "github": {
-        "stars": 744,
-        "forks": 126,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 747,
+        "forks": 127,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -10181,7 +10181,7 @@
       "github": {
         "stars": 553,
         "forks": 123,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -10227,9 +10227,9 @@
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T04:04:24.000Z",
       "github": {
-        "stars": 6555,
-        "forks": 5366,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 6661,
+        "forks": 5395,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
@@ -10243,12 +10243,12 @@
         "source": "github",
         "repo": "wenlan-app/wenlan",
         "path": "plugin-codex",
-        "sha": "a0c1f66576b58d048b1034d621e2ffd4fed8dea8"
+        "sha": "5d10fd4562dedb06764e79627fdc6c99a1f25033"
       },
       "category": "office",
       "strict": true,
       "description": "Tell one agent, and the others know it. Wenlan remembers your decisions, keeps docs current with sources, and syncs rules and skills to your agents. Open source, and works with your existing Obsidian vault.",
-      "version": "0.24.8+codex",
+      "version": "0.24.9+codex",
       "displayName": "Wenlan",
       "homepage": "https://wenlan.app",
       "author": {
@@ -10279,17 +10279,17 @@
         "contributing": "https://github.com/wenlan-app/wenlan/blob/main/.github/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T10:48:00.000Z",
+      "updatedAt": "2026-12-31T11:04:17.000Z",
       "github": {
         "stars": 471,
         "forks": 9,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugin-codex/.codex-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wenlan-app/wenlan/a0c1f66576b58d048b1034d621e2ffd4fed8dea8/plugin-codex/assets/logo.svg"
+      "icon": "https://raw.githubusercontent.com/wenlan-app/wenlan/5d10fd4562dedb06764e79627fdc6c99a1f25033/plugin-codex/assets/logo.svg"
     },
     {
       "name": "wondelai-skills",
@@ -10297,7 +10297,7 @@
         "source": "github",
         "repo": "wondelai/skills",
         "path": "plugins/wondelai-skills",
-        "sha": "5702729f134fbaeb290d59ef438f561826affcb1"
+        "sha": "cb46751d664d186b3137c5401e196e177b1401f1"
       },
       "category": "coding",
       "strict": true,
@@ -10316,17 +10316,17 @@
         "issues": "https://github.com/wondelai/skills/issues"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:49:36.000Z",
+      "updatedAt": "2026-12-30T19:44:59.000Z",
       "github": {
-        "stars": 4718,
-        "forks": 433,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 4865,
+        "forks": 445,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",
         "manifestPath": "plugins/wondelai-skills/.claude-plugin/plugin.json"
       },
-      "icon": "https://raw.githubusercontent.com/wondelai/skills/5702729f134fbaeb290d59ef438f561826affcb1/plugins/wondelai-skills/.claude-plugin/icon.png"
+      "icon": "https://raw.githubusercontent.com/wondelai/skills/cb46751d664d186b3137c5401e196e177b1401f1/plugins/wondelai-skills/.claude-plugin/icon.png"
     },
     {
       "name": "workflow",
@@ -10354,8 +10354,8 @@
       "updatedAt": "2026-12-24T18:56:23.000Z",
       "github": {
         "stars": 505,
-        "forks": 60,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "forks": 59,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "community",

@@ -8,7 +8,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/360tianyu",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -38,11 +38,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -56,7 +56,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/alibaba-cloud-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -95,11 +95,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -113,7 +113,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/anet",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -150,11 +150,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -168,7 +168,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/apify",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -197,11 +197,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -215,7 +215,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/autoresearch",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -250,11 +250,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -268,12 +268,12 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/blender",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
-      "description": "Use the official Blender CLI to install or locate Blender, model in visible desktop iterations, and inspect images before refining the same project.",
-      "version": "0.4.1",
+      "description": "Use the official Blender CLI to install or locate Blender, model via bpy, and showcase finished 3D models (.glb, .gltf, .blend) in ZCode's interactive 3D viewer panel.",
+      "version": "0.5.2",
       "displayName": "Blender",
       "homepage": "https://www.blender.org",
       "privacyPolicy": "https://www.blender.org/privacy-policy/",
@@ -287,15 +287,17 @@
         "zh-CN": "Blender"
       },
       "description_i18n": {
-        "en": "Use the official Blender CLI to install or locate Blender, model in visible desktop iterations, and inspect images before refining the same project.",
-        "zh-CN": "引导安装和使用官方 Blender CLI，逐轮打开界面建模，实际看图后调整同一项目。"
+        "en": "Use the official Blender CLI to install or locate Blender, model via bpy, and showcase finished 3D models (.glb, .gltf, .blend) in ZCode's interactive 3D viewer panel.",
+        "zh-CN": "引导安装和使用官方 Blender CLI 建模，并在 ZCode 侧栏通过轻量化 3D 预览面板交互展示 .glb / .gltf / .blend 成品模型。"
       },
       "tags": [
         "blender",
         "blender-cli",
         "3d",
+        "viewer",
         "render",
         "bpy",
+        "glb",
         "gltf",
         "batch",
         "automation"
@@ -308,11 +310,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -326,7 +328,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/cadcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -359,11 +361,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -377,7 +379,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/carbonstop-ccdb",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -416,11 +418,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -434,7 +436,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/cloudbase-skills",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -463,11 +465,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -481,7 +483,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/cloudflare-clef",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -517,11 +519,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -535,7 +537,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/deckcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -568,11 +570,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -586,7 +588,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/designcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -619,11 +621,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -637,7 +639,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/dingtalk-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -676,11 +678,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -694,7 +696,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/excalidraw",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -721,11 +723,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -739,7 +741,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/fatianshi",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -774,11 +776,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -792,7 +794,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/finance",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -833,11 +835,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -851,7 +853,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/finance-search",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -887,11 +889,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -905,7 +907,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/github",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -938,11 +940,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -956,7 +958,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/gitlab",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -987,11 +989,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1005,7 +1007,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/godot",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -1040,11 +1042,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1058,7 +1060,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/gridcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1091,11 +1093,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1109,7 +1111,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/happyhorse-video",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "enhancement",
       "strict": true,
@@ -1144,11 +1146,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1162,7 +1164,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hexin",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -1197,11 +1199,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1215,7 +1217,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hi3d-3d",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -1256,11 +1258,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1274,7 +1276,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hyper3d-3d",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -1316,11 +1318,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1334,7 +1336,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/hyper3d-rodin",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -1371,11 +1373,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1389,7 +1391,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/image-generation",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "enhancement",
       "strict": true,
@@ -1423,11 +1425,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1441,7 +1443,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/jev-decisions",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -1472,11 +1474,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1490,7 +1492,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/jianwei",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -1525,11 +1527,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1543,7 +1545,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/jupyter-notebook",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -1570,11 +1572,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1588,7 +1590,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/kicad",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -1623,11 +1625,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1641,7 +1643,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/kling-ai",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1680,11 +1682,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1698,7 +1700,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/kling-ai-cn",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1739,11 +1741,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1757,7 +1759,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/lark-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1797,11 +1799,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1815,7 +1817,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/legal",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1862,11 +1864,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1880,7 +1882,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/libtv-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -1913,11 +1915,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1931,7 +1933,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/matchsystems-aml",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -1973,11 +1975,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -1991,7 +1993,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/meshy-3d",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -2035,11 +2037,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2053,7 +2055,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/mimosa",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -2087,11 +2089,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2105,7 +2107,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/mozlen",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2142,11 +2144,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2160,7 +2162,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/namefi",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2202,11 +2204,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2220,7 +2222,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/obsidian",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2260,11 +2262,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2278,7 +2280,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/pdfcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2311,11 +2313,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2329,7 +2331,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/photocraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2362,11 +2364,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2380,7 +2382,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/pkulaw",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2416,11 +2418,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2434,7 +2436,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/rfauto",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -2470,11 +2472,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2488,7 +2490,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/ruic-card",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -2523,11 +2525,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2541,7 +2543,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/sec-search",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -2576,11 +2578,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2594,7 +2596,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/soundcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2627,11 +2629,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2645,7 +2647,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/tencent-meeting-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2682,11 +2684,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2700,7 +2702,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/tianyancha",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -2735,11 +2737,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2753,7 +2755,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/typst-workbench",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2780,11 +2782,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2798,7 +2800,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/unity",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -2826,11 +2828,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2844,7 +2846,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/unreal-engine",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "design",
       "strict": true,
@@ -2873,11 +2875,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2891,7 +2893,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/vectorcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2924,11 +2926,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2942,7 +2944,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/video-agent-kit",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -2977,11 +2979,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -2995,7 +2997,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/video-generation",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "enhancement",
       "strict": true,
@@ -3029,11 +3031,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3047,7 +3049,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/wecom-cli",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -3087,11 +3089,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3105,7 +3107,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/wind",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "data",
       "strict": true,
@@ -3140,11 +3142,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3158,7 +3160,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "external_plugins/wordcraft",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -3191,11 +3193,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3209,7 +3211,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/yuandian",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -3245,11 +3247,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3258,12 +3260,65 @@
       "icon": "https://cdn-zcode.z.ai/zcode/official-plugin/assets/yuandian/icon.png"
     },
     {
+      "name": "z-devtools",
+      "source": {
+        "source": "github",
+        "repo": "zai-org/zcode-plugins",
+        "path": "plugins/z-devtools",
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
+      },
+      "category": "coding",
+      "strict": true,
+      "description": "Debug a session from the inside: configurable composer footer metric slots, interactive trace waterfall with subagent trees, HTTP request status and request IDs, v5 protocol state/collections/live diff inspector, context breakdown, cache hit per step with likely causes of drops, tools, hooks, subagents, errors, and diagnostic bundle export.",
+      "version": "0.3.2",
+      "displayName": "Z DevTools",
+      "homepage": "https://github.com/zai-org/zcode-plugins",
+      "author": {
+        "name": "Z.ai",
+        "url": "https://z.ai"
+      },
+      "displayName_i18n": {
+        "en": "Z DevTools",
+        "zh-CN": "Z DevTools"
+      },
+      "description_i18n": {
+        "en": "Debug a session from the inside: configurable composer footer metric slots, interactive trace waterfall with subagent trees, HTTP request status and request IDs, v5 protocol state/collections/live diff inspector, context breakdown, cache hit per step with likely causes of drops, tools, hooks, subagents, errors, and diagnostic bundle export.",
+        "zh-CN": "从内部 debug 一个会话：可配置的输入框底部多指标插槽、可交互树形 Trace 瀑布图（含子代理嵌套、失败重试与回放）、模型 HTTP 状态与 Request ID 检查、v5 协议状态/集合与实时变更 Diff 检查器、上下文分布与变化、每步缓存命中与骤降诊断、工具、Hook、子代理、错误及诊断包导出。"
+      },
+      "tags": [
+        "devtools",
+        "debug",
+        "context",
+        "cache",
+        "extension"
+      ],
+      "repository": "https://github.com/zai-org/zcode-plugins",
+      "links": {
+        "docs": "https://github.com/zai-org/zcode-plugins/blob/main/README.md",
+        "releases": "https://github.com/zai-org/zcode-plugins/releases",
+        "issues": "https://github.com/zai-org/zcode-plugins/issues",
+        "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
+      "github": {
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
+      },
+      "x-sailx": {
+        "sourceId": "zcode",
+        "manifestPath": "plugins/z-devtools/.zcode-plugin/plugin.json"
+      },
+      "icon": "https://github.com/zai-org.png"
+    },
+    {
       "name": "zcode-mcp-app-dev",
       "source": {
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/zcode-mcp-app-dev",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "coding",
       "strict": true,
@@ -3285,11 +3340,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3303,7 +3358,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/zhihuiya",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -3341,11 +3396,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
@@ -3359,7 +3414,7 @@
         "source": "github",
         "repo": "zai-org/zcode-plugins",
         "path": "plugins/zotero",
-        "sha": "2c95357cad7c765d667ce344b1d408a269754303"
+        "sha": "aee31e3cdb35aa9135be60cfa2d4bf386581b000"
       },
       "category": "office",
       "strict": true,
@@ -3386,11 +3441,11 @@
         "contributing": "https://github.com/zai-org/zcode-plugins/blob/main/CONTRIBUTING.md"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-30T05:23:33.000Z",
+      "updatedAt": "2026-12-31T09:44:37.000Z",
       "github": {
-        "stars": 177,
-        "forks": 208,
-        "fetchedAt": "2026-12-30T10:50:26.686Z"
+        "stars": 178,
+        "forks": 211,
+        "fetchedAt": "2026-12-31T11:04:06.606Z"
       },
       "x-sailx": {
         "sourceId": "zcode",
